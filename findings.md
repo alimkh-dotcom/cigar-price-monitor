@@ -4321,3 +4321,23 @@ previous run 2026-11-28T00:02:37+00:00 · 35,944 variants tracked
 
 ## ⚑ Standing watch  (1)
 - **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Opus X Rare Black Diadema 54 Ultimate Bundle 3-Box Set (28-Cigars) — $1,948.00
+
+
+---
+
+# Cigar price monitor — 2026-11-28T22:02:26+00:00
+previous run 2026-11-28T12:02:28+00:00 · 35,946 variants tracked
+
+## ⚑ Standing watch  (5)
+- **OpusX** — back IN STOCK: `greenwich` FUENTE FUENTE OPUS X OXO ORO OSCURO ROBUSTO 5-PACK 5-Pack = $42.00/stick — $210.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X Society Pack of 5 = $130.00/stick — $650.00
+- **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Fuente Opus X Angel's Share Reserva D'Chateau Tin of 3 = $61.67/stick — $185.00
+- **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Fuente Opus X Angel's Share Robusto Tin of 3 = $51.67/stick — $155.00
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Scorpio Maduro Box of 10 = $75.00/stick — $750.00
+
+## Price drops ≥20%  (1)
+- **78%** **BIG** `tobaccoreserve` Opus X Hemingway [5-Pack] = $45.00/stick — $1,000.00 → **$225.00** _(out of stock)_
+
+## New variants on existing products  (2)
+- `greenwich` Fuente Fuente Opus X Angel's Share Robusto [Box of 29] = $44.89/stick — $1,301.95 _(out of stock)_
+- `greenwich` Fuente Fuente Opus X Angel's Share Robusto [5-Pack] = $45.89/stick — $229.45 _(out of stock)_

@@ -39,39 +39,39 @@
   "variant": "5 Pack"
  },
  "Alma del Cielo Celeste Robusto": {
-  "fair": 20.06,
+  "fair": 20.08,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 75.0,
   "ps": 15.0,
   "q": 5,
-  "ratio": 0.748,
+  "ratio": 0.747,
   "rival": 20.19,
   "saving": 0.257,
   "site": "sunofagun",
   "variant": "5 Pack"
  },
  "Anejo Reserva No. 48": {
-  "fair": 22.0,
+  "fair": 17.21,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 58.0,
   "ps": 11.6,
   "q": 5,
-  "ratio": 0.527,
-  "rival": 21.99,
-  "saving": 0.472,
-  "site": "sunofagun",
+  "ratio": 0.674,
+  "rival": 16.06,
+  "saving": 0.278,
+  "site": "greenwich",
   "variant": "5 Pack"
  },
  "Avo XO Intermezzo": {
-  "fair": 11.71,
+  "fair": 11.73,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 159.0,
   "ps": 7.95,
   "q": 20,
-  "ratio": 0.679,
+  "ratio": 0.678,
   "rival": 11.79,
   "saving": 0.326,
   "site": "sunofagun",
@@ -104,7 +104,7 @@
   "variant": "Box of 25"
  },
  "Colorado Claro Special R": {
-  "fair": 29.63,
+  "fair": 29.67,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 90.0,
@@ -117,7 +117,7 @@
   "variant": "5 Pack"
  },
  "Davidoff Signature 1000": {
-  "fair": 13.34,
+  "fair": 13.36,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 46.0,
@@ -156,20 +156,20 @@
   "variant": "5 Pack"
  },
  "Escurio Gran Perfecto": {
-  "fair": 20.03,
+  "fair": 20.05,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 74.0,
   "ps": 14.8,
   "q": 5,
-  "ratio": 0.739,
+  "ratio": 0.738,
   "rival": 20.16,
   "saving": 0.266,
   "site": "sunofagun",
   "variant": "5 Pack"
  },
  "Jaime Garcia Reserva Especial Toro Gordo": {
-  "fair": 11.71,
+  "fair": 11.73,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 109.0,
@@ -220,19 +220,6 @@
   "site": "tccigar",
   "variant": "5 Pack"
  },
- "Liga Privada No.9 Belicoso": {
-  "fair": 17.55,
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-11-28",
-  "price": 58.0,
-  "ps": 11.6,
-  "q": 5,
-  "ratio": 0.661,
-  "rival": 17.66,
-  "saving": 0.343,
-  "site": "sunofagun",
-  "variant": "5 Pack"
- },
  "Liga Privada No.9 Robusto": {
   "fair": 16.22,
   "first_seen": "2026-11-27",
@@ -247,13 +234,13 @@
   "variant": "Box of 24"
  },
  "Liga Privada T52 Belicoso": {
-  "fair": 17.55,
+  "fair": 17.57,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 277.0,
   "ps": 11.54,
   "q": 24,
-  "ratio": 0.658,
+  "ratio": 0.657,
   "rival": 17.66,
   "saving": 0.346,
   "site": "sunofagun",
@@ -273,13 +260,13 @@
   "variant": "5 Pack"
  },
  "Liga Privada Unico Serie Feral Flying Pig": {
-  "fair": 22.23,
+  "fair": 22.25,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 160.0,
   "ps": 16.0,
   "q": 10,
-  "ratio": 0.72,
+  "ratio": 0.719,
   "rival": 22.5,
   "saving": 0.289,
   "site": "greenwich",
@@ -351,7 +338,7 @@
   "variant": "Box 20"
  },
  "Meerapfel Meir Robusto": {
-  "fair": 47.41,
+  "fair": 47.48,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-28",
   "price": 158.0,
@@ -415,42 +402,14 @@
   "site": "cigarsdirect",
   "variant": "Box of 20"
  },
- "greenwich \u00b7 Arturo Fuente Destino al Siglo de Familias": {
-  "fair": 0.0,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-11-28",
-  "price": 0.0,
-  "ps": 0.0,
-  "q": 13,
-  "ratio": 0.0,
-  "rival": 0.0,
-  "saving": 1.0,
-  "site": "-",
-  "variant": "Box of 13",
-  "zero": true
- },
- "greenwich \u00b7 Arturo Fuente Destino al Siglo de Pasion": {
-  "fair": 0.0,
-  "first_seen": "2026-10-23",
-  "last_seen": "2026-11-28",
-  "price": 0.0,
-  "ps": 0.0,
-  "q": 13,
-  "ratio": 0.0,
-  "rival": 0.0,
-  "saving": 1.0,
-  "site": "-",
-  "variant": "Box of 13",
-  "zero": true
- },
  "greenwich \u00b7 Davidoff Millennium Lancero": {
-  "fair": 55.68,
+  "fair": 55.61,
   "first_seen": "2026-10-23",
   "last_seen": "2026-11-28",
   "price": 29.0,
   "ps": 29.0,
   "q": 1,
-  "ratio": 0.521,
+  "ratio": 0.522,
   "rival": 55.0,
   "saving": 0.473,
   "site": "iheart",
