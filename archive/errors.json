@@ -39,13 +39,13 @@
   "variant": "5 Pack"
  },
  "Alma del Cielo Celeste Robusto": {
-  "fair": 20.09,
+  "fair": 20.1,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 75.0,
   "ps": 15.0,
   "q": 5,
-  "ratio": 0.747,
+  "ratio": 0.746,
   "rival": 20.19,
   "saving": 0.257,
   "site": "sunofagun",
@@ -65,13 +65,13 @@
   "variant": "5 Pack"
  },
  "Avo XO Intermezzo": {
-  "fair": 11.73,
+  "fair": 11.74,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 159.0,
   "ps": 7.95,
   "q": 20,
-  "ratio": 0.678,
+  "ratio": 0.677,
   "rival": 11.79,
   "saving": 0.326,
   "site": "sunofagun",
@@ -117,7 +117,7 @@
   "variant": "5 Pack"
  },
  "Davidoff Signature 1000": {
-  "fair": 13.36,
+  "fair": 13.37,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 46.0,
@@ -156,26 +156,26 @@
   "variant": "5 Pack"
  },
  "Escurio Gran Perfecto": {
-  "fair": 20.06,
+  "fair": 20.07,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 74.0,
   "ps": 14.8,
   "q": 5,
-  "ratio": 0.738,
+  "ratio": 0.737,
   "rival": 20.16,
   "saving": 0.266,
   "site": "sunofagun",
   "variant": "5 Pack"
  },
  "Jaime Garcia Reserva Especial Toro Gordo": {
-  "fair": 11.73,
+  "fair": 11.74,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 109.0,
   "ps": 5.45,
   "q": 20,
-  "ratio": 0.465,
+  "ratio": 0.464,
   "rival": 11.79,
   "saving": 0.538,
   "site": "sunofagun",
@@ -221,7 +221,7 @@
   "variant": "5 Pack"
  },
  "Liga Privada T52 Belicoso": {
-  "fair": 17.57,
+  "fair": 17.58,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 277.0,
@@ -245,19 +245,6 @@
   "saving": 0.308,
   "site": "tccigar",
   "variant": "5 Pack"
- },
- "Liga Privada Unico Serie Feral Flying Pig": {
-  "fair": 22.29,
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
-  "price": 160.0,
-  "ps": 16.0,
-  "q": 10,
-  "ratio": 0.718,
-  "rival": 22.5,
-  "saving": 0.289,
-  "site": "greenwich",
-  "variant": "Box of 10"
  },
  "Liga Privada Unico Serie L40": {
   "fair": 19.83,
@@ -403,13 +390,13 @@
   "variant": "Single"
  },
  "illusione OneOff Black Robusto": {
-  "fair": 13.94,
+  "fair": 14.01,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 96.0,
   "ps": 9.6,
   "q": 10,
-  "ratio": 0.689,
+  "ratio": 0.685,
   "rival": 15.65,
   "saving": 0.386,
   "site": "luxurycigar",

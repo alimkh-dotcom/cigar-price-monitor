@@ -4370,3 +4370,11 @@ previous run 2026-11-29T00:02:31+00:00 · 35,927 variants tracked
 
 ## New products  (1)
 - `sunofagun` Opus X Lost City Collector's Flight — Five Lost City Sizes [Default Title] — $280.99
+
+
+---
+
+# Cigar price monitor — 2026-11-29T22:02:56+00:00
+previous run 2026-11-29T12:02:44+00:00 · 35,925 variants tracked
+
+**No actionable changes.**
