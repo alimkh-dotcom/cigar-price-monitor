@@ -39,7 +39,7 @@
   "variant": "5 Pack"
  },
  "Alma del Cielo Celeste Robusto": {
-  "fair": 20.08,
+  "fair": 20.09,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 75.0,
@@ -104,13 +104,13 @@
   "variant": "Box of 25"
  },
  "Colorado Claro Special R": {
-  "fair": 29.67,
+  "fair": 29.72,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 90.0,
   "ps": 18.0,
   "q": 5,
-  "ratio": 0.607,
+  "ratio": 0.606,
   "rival": 30.0,
   "saving": 0.4,
   "site": "greenwich",
@@ -123,7 +123,7 @@
   "price": 46.0,
   "ps": 9.2,
   "q": 5,
-  "ratio": 0.689,
+  "ratio": 0.688,
   "rival": 13.43,
   "saving": 0.315,
   "site": "sunofagun",
@@ -156,7 +156,7 @@
   "variant": "5 Pack"
  },
  "Escurio Gran Perfecto": {
-  "fair": 20.05,
+  "fair": 20.06,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 74.0,
@@ -220,19 +220,6 @@
   "site": "tccigar",
   "variant": "5 Pack"
  },
- "Liga Privada No.9 Robusto": {
-  "fair": 16.22,
-  "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
-  "price": 269.0,
-  "ps": 11.21,
-  "q": 24,
-  "ratio": 0.691,
-  "rival": 15.54,
-  "saving": 0.279,
-  "site": "tccigar",
-  "variant": "Box of 24"
- },
  "Liga Privada T52 Belicoso": {
   "fair": 17.57,
   "first_seen": "2026-11-27",
@@ -260,13 +247,13 @@
   "variant": "5 Pack"
  },
  "Liga Privada Unico Serie Feral Flying Pig": {
-  "fair": 22.25,
+  "fair": 22.29,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 160.0,
   "ps": 16.0,
   "q": 10,
-  "ratio": 0.719,
+  "ratio": 0.718,
   "rival": 22.5,
   "saving": 0.289,
   "site": "greenwich",
@@ -338,13 +325,13 @@
   "variant": "Box 20"
  },
  "Meerapfel Meir Robusto": {
-  "fair": 47.48,
+  "fair": 47.55,
   "first_seen": "2026-11-27",
   "last_seen": "2026-11-29",
   "price": 158.0,
   "ps": 31.6,
   "q": 5,
-  "ratio": 0.666,
+  "ratio": 0.665,
   "rival": 48.0,
   "saving": 0.342,
   "site": "greenwich",
@@ -403,7 +390,7 @@
   "variant": "Box of 20"
  },
  "greenwich \u00b7 Davidoff Millennium Lancero": {
-  "fair": 55.61,
+  "fair": 55.52,
   "first_seen": "2026-10-23",
   "last_seen": "2026-11-29",
   "price": 29.0,

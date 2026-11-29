@@ -4358,3 +4358,15 @@ previous run 2026-11-28T22:02:26+00:00 · 35,926 variants tracked
 - `greenwich` Arturo Fuente Destino al Siglo de Amor [Box of 13] = $46.88/stick — $609.44 _(out of stock)_
 - `greenwich` Arturo Fuente Destino al Siglo de Amistad [Box of 13] = $44.40/stick — $577.24 _(out of stock)_
 - `tampa` The American Cigar Cap (Tan) [] — $24.95
+
+
+---
+
+# Cigar price monitor — 2026-11-29T12:02:44+00:00
+previous run 2026-11-29T00:02:31+00:00 · 35,927 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX** — NEW listing: `sunofagun` Opus X Lost City Collector's Flight — Five Lost City Sizes Default Title — $280.99
+
+## New products  (1)
+- `sunofagun` Opus X Lost City Collector's Flight — Five Lost City Sizes [Default Title] — $280.99
