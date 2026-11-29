@@ -4341,3 +4341,20 @@ previous run 2026-11-28T12:02:28+00:00 · 35,946 variants tracked
 ## New variants on existing products  (2)
 - `greenwich` Fuente Fuente Opus X Angel's Share Robusto [Box of 29] = $44.89/stick — $1,301.95 _(out of stock)_
 - `greenwich` Fuente Fuente Opus X Angel's Share Robusto [5-Pack] = $45.89/stick — $229.45 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-11-29T00:02:31+00:00
+previous run 2026-11-28T22:02:26+00:00 · 35,926 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — NEW listing: `greenwich` Destino al Siglo Familias & Opus X Tauros Natural Ultimate Bundle 2-Box Set (23 Cigars) — $1,313.64
+
+## New products  (6)
+- `greenwich` Destino al Siglo Familias & Opus X Tauros Natural Ultimate Bundle [2-Box Set (23 Cigars)] — $1,313.64
+- `greenwich` Arturo Fuente Destino al Siglo de Pasion [Box of 13] = $51.13/stick — $664.64
+- `greenwich` Arturo Fuente Destino al Siglo de Familias [Box of 13] = $47.59/stick — $618.64
+- `greenwich` Arturo Fuente Destino al Siglo de Amor [Box of 13] = $46.88/stick — $609.44 _(out of stock)_
+- `greenwich` Arturo Fuente Destino al Siglo de Amistad [Box of 13] = $44.40/stick — $577.24 _(out of stock)_
+- `tampa` The American Cigar Cap (Tan) [] — $24.95
