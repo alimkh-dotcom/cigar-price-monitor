@@ -4413,3 +4413,49 @@ previous run 2026-11-30T12:02:53+00:00 · 35,925 variants tracked
 
 ## Price drops ≥20%  (1)
 - **33%** `iheart` Sobremesa Gran Imperiales [Box of 25] = $10.00/stick — $373.75 → **$250.00**
+
+
+---
+
+# Cigar price monitor — 2026-11-30T22:03:00+00:00
+previous run 2026-11-30T15:24:54+00:00 · 35,987 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Rare Black Diadema 54 Single cigar = $75.00/stick — $75.00
+
+## New products  (61)
+- `iheart` CLE Connecticut Robusto [Box of 25] = $23.12/stick — $578.00
+- `iheart` CLE 25th Anniversary Toro Gordo [Box of 25] = $21.16/stick — $529.00
+- `iheart` CLE 25th Anniversary Robusto [Box of 25] = $18.06/stick — $451.50
+- `iheart` CLE Corojo Toro Gordo [Box of 25] = $12.46/stick — $311.50
+- `iheart` CLE Maduro Toro Gordo [Box of 25] = $12.46/stick — $311.50
+- `iheart` CLE Connecticut Sixty [Box of 25] = $12.26/stick — $306.50
+- `iheart` CLE Maduro Robusto [Box of 25] = $11.56/stick — $289.00
+- `iheart` CLE Connecticut 1118 [Box of 25] = $10.66/stick — $266.50
+- `iheart` Joya De Nicaragua Cinco Decadas El Embargo [Box of 10] = $26.00/stick — $260.00
+- `tampa` God of Fire Serie B Robusto Tubo [Box of 8] = $32.50/stick — $260.00
+- `iheart` Joya De Nicaragua Cinco Decadas Diadema [Box of 10] = $25.25/stick — $252.50
+- `iheart` CLE Connecticut Corona [Box of 25] = $10.00/stick — $250.00
+- `tampa` San Cristobal Quintessence Majestic [Box of 24] = $10.00/stick — $239.95
+- `tampa` San Cristobal Quintessence Belicoso [Box of 24] = $9.12/stick — $218.95
+- `tampa` San Cristobal Quintessence Churchill [Box of 24] = $8.91/stick — $213.95
+- `tampa` San Cristobal Quintessence Epicure [Box of 24] = $8.91/stick — $213.95
+- `iheart` CLE Corojo Corona [Box of 25] = $8.30/stick — $207.50
+- `tampa` Ashton Senoritas [Unit of 10 (10 Packs)] — $206.95
+- `tampa` San Cristobal Quintessence Robusto [Box of 24] = $8.56/stick — $205.50
+- `tampa` San Cristobal Quintessence Corona Gorda [Box of 24] = $8.48/stick — $203.50
+- `tampa` Arturo Fuente Exquisitos (Short Filler) [Box of 50] = $2.76/stick — $137.95
+- `iheart` Joya De Nicaragua Cinco Decadas El Embargo [5 Pack] = $26.00/stick — $130.00
+- `tampa` God of Fire Serie B Robusto Tubo [Pack of 4] = $32.50/stick — $130.00
+- `iheart` Joya De Nicaragua Cinco Decadas Diadema [5 Pack] = $25.25/stick — $126.25
+- `iheart` CLE 25th Anniversary Toro Gordo [5 Pack] = $21.16/stick — $105.80
+- `tampa` Ashton Senoritas [Box of 50] = $2.07/stick — $103.50
+- `iheart` Ashton VSG Assortment [Box of 5] = $18.20/stick — $91.00
+- `iheart` CLE 25th Anniversary Robusto [5 Pack] = $18.06/stick — $90.30
+- `tampa` Arturo Fuente Curly Head Deluxe (Short Filler) [Box of 25] = $3.60/stick — $89.95
+- `iheart` CLE Corojo Toro Gordo [5 Pack] = $12.46/stick — $62.30
+- _…31 more_
+
+## Newly inflated variants  (2)
+- `tccigar` Padron 1964 Anniversary Series Maduro Diplomatico [Single Cigar] = $22.65/stick — $18.70 → $22.65; now $22.65/stick vs $18.70 for its sibling
+- `tccigar` Padron 1964 Anniversary Series Natural Diplomatico [Single Cigar] = $22.65/stick — $18.70 → $22.65; now $22.65/stick vs $18.70 for its sibling
