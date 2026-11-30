@@ -4378,3 +4378,11 @@ previous run 2026-11-29T00:02:31+00:00 · 35,927 variants tracked
 previous run 2026-11-29T12:02:44+00:00 · 35,925 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-11-30T00:02:37+00:00
+previous run 2026-11-29T22:02:56+00:00 · 35,925 variants tracked
+
+**No actionable changes.**

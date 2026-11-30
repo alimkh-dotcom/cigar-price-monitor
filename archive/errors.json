@@ -2,7 +2,7 @@
  "AJ Fernandez Dias de Gloria Brazil Robusto": {
   "fair": 10.33,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 120.0,
   "ps": 6.0,
   "q": 20,
@@ -15,7 +15,7 @@
  "AJ Fernandez Dias de Gloria Brazil Toro": {
   "fair": 10.64,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 30.0,
   "ps": 6.0,
   "q": 5,
@@ -28,7 +28,7 @@
  "AJ Fernandez New World Dorado Figurado": {
   "fair": 12.52,
   "first_seen": "2026-10-22",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 26.8,
   "ps": 5.36,
   "q": 5,
@@ -41,7 +41,7 @@
  "Alma del Cielo Celeste Robusto": {
   "fair": 20.1,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 75.0,
   "ps": 15.0,
   "q": 5,
@@ -54,7 +54,7 @@
  "Anejo Reserva No. 48": {
   "fair": 17.21,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 58.0,
   "ps": 11.6,
   "q": 5,
@@ -67,7 +67,7 @@
  "Avo XO Intermezzo": {
   "fair": 11.74,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 159.0,
   "ps": 7.95,
   "q": 20,
@@ -80,7 +80,7 @@
  "Brick House Corona Larga Natural": {
   "fair": 6.79,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 23.0,
   "ps": 4.6,
   "q": 5,
@@ -93,7 +93,7 @@
  "Brick House Toro Maduro": {
   "fair": 7.35,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 123.0,
   "ps": 4.92,
   "q": 25,
@@ -104,13 +104,13 @@
   "variant": "Box of 25"
  },
  "Colorado Claro Special R": {
-  "fair": 29.72,
+  "fair": 29.77,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 90.0,
   "ps": 18.0,
   "q": 5,
-  "ratio": 0.606,
+  "ratio": 0.605,
   "rival": 30.0,
   "saving": 0.4,
   "site": "greenwich",
@@ -119,7 +119,7 @@
  "Davidoff Signature 1000": {
   "fair": 13.37,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 46.0,
   "ps": 9.2,
   "q": 5,
@@ -132,7 +132,7 @@
  "EGM Maduro Rios": {
   "fair": 30.0,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 210.0,
   "ps": 21.0,
   "q": 10,
@@ -145,7 +145,7 @@
  "EGM Media Coronas": {
   "fair": 16.49,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 58.0,
   "ps": 11.6,
   "q": 5,
@@ -158,7 +158,7 @@
  "Escurio Gran Perfecto": {
   "fair": 20.07,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 74.0,
   "ps": 14.8,
   "q": 5,
@@ -171,7 +171,7 @@
  "Jaime Garcia Reserva Especial Toro Gordo": {
   "fair": 11.74,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 109.0,
   "ps": 5.45,
   "q": 20,
@@ -184,7 +184,7 @@
  "Kintsugi Corona Gorda": {
   "fair": 7.49,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 100.0,
   "ps": 4.17,
   "q": 24,
@@ -197,7 +197,7 @@
  "Lampert 1675 Edicion Morado Robusto": {
   "fair": 13.22,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 174.0,
   "ps": 8.7,
   "q": 20,
@@ -210,7 +210,7 @@
  "Liga Privada H99 Toro": {
   "fair": 17.13,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 59.0,
   "ps": 11.8,
   "q": 5,
@@ -223,7 +223,7 @@
  "Liga Privada T52 Belicoso": {
   "fair": 17.58,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 277.0,
   "ps": 11.54,
   "q": 24,
@@ -236,7 +236,7 @@
  "Liga Privada Unico Serie Dirty Rat": {
   "fair": 18.09,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 60.0,
   "ps": 12.0,
   "q": 5,
@@ -249,7 +249,7 @@
  "Liga Privada Unico Serie L40": {
   "fair": 19.83,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 60.0,
   "ps": 12.0,
   "q": 5,
@@ -262,7 +262,7 @@
  "Liga Privada Unico Serie UF-13": {
   "fair": 19.56,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 154.0,
   "ps": 12.83,
   "q": 12,
@@ -275,7 +275,7 @@
  "Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto": {
   "fair": 21.0,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 10.5,
   "ps": 10.5,
   "q": 1,
@@ -288,7 +288,7 @@
  "Lost & Found 22 Minutes to Midnight Criollo Classico Corona Extra": {
   "fair": 16.2,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 240.0,
   "ps": 12.0,
   "q": 20,
@@ -301,7 +301,7 @@
  "Lost & Found 22 Minutes to Midnight Habano de Oro Robusto": {
   "fair": 18.9,
   "first_seen": "2026-11-19",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 258.75,
   "ps": 12.94,
   "q": 20,
@@ -312,13 +312,13 @@
   "variant": "Box 20"
  },
  "Meerapfel Meir Robusto": {
-  "fair": 47.55,
+  "fair": 47.63,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 158.0,
   "ps": 31.6,
   "q": 5,
-  "ratio": 0.665,
+  "ratio": 0.663,
   "rival": 48.0,
   "saving": 0.342,
   "site": "greenwich",
@@ -327,7 +327,7 @@
  "Millennium Blend Robusto": {
   "fair": 30.7,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 537.0,
   "ps": 21.48,
   "q": 25,
@@ -340,7 +340,7 @@
  "Rocky Patel Hamlet 2020 Robusto": {
   "fair": 13.59,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 111.0,
   "ps": 5.55,
   "q": 20,
@@ -353,7 +353,7 @@
  "Rocky Patel Tavicusa Robusto": {
   "fair": 13.59,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 31.0,
   "ps": 6.2,
   "q": 5,
@@ -366,7 +366,7 @@
  "Rocky Patel Tavicusa Sixty": {
   "fair": 15.66,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 121.0,
   "ps": 6.05,
   "q": 20,
@@ -377,13 +377,13 @@
   "variant": "Box of 20"
  },
  "greenwich \u00b7 Davidoff Millennium Lancero": {
-  "fair": 55.52,
+  "fair": 55.42,
   "first_seen": "2026-10-23",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 29.0,
   "ps": 29.0,
   "q": 1,
-  "ratio": 0.522,
+  "ratio": 0.523,
   "rival": 55.0,
   "saving": 0.473,
   "site": "iheart",
@@ -392,7 +392,7 @@
  "illusione OneOff Black Robusto": {
   "fair": 14.01,
   "first_seen": "2026-11-27",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-11-30",
   "price": 96.0,
   "ps": 9.6,
   "q": 10,
