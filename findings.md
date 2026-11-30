@@ -4404,3 +4404,12 @@ previous run 2026-11-30T00:02:37+00:00 · 35,925 variants tracked
 - `iheart` Macanudo Inspirado Toro (Green) [Box of 25] = $9.79/stick — $193.75 → $244.75; now $9.79/stick vs $7.85 for its sibling
 - `iheart` El Mago Triunfante [Box of 10] = $19.80/stick — $158.40 → $198.00; now $19.80/stick vs $16.50 for its sibling
 - `iheart` Millennium Blend Robusto Tubos [Box of 20] = $38.35/stick — $629.95 → $767.00; now $38.35/stick vs $31.50 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-11-30T15:24:54+00:00
+previous run 2026-11-30T12:02:53+00:00 · 35,925 variants tracked
+
+## Price drops ≥20%  (1)
+- **33%** `iheart` Sobremesa Gran Imperiales [Box of 25] = $10.00/stick — $373.75 → **$250.00**
