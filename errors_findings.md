@@ -844,3 +844,45 @@ rival prices are adjusted for each site's measured markup before comparing
 
 ## Fixed or gone (1)
 - Liga Privada Unico Serie Feral Flying Pig (live 2026-11-27 → 2026-11-29)
+
+
+---
+
+# Pricing errors (iheart, greenwich) — 2026-11-30
+4 live · 0 new · 27 fixed since last run
+rival prices are adjusted for each site's measured markup before comparing
+
+## Still live (4)
+- **likely error** — Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto [Single] **$10.50/stick**, **50% under** the cheapest in stock among the retailers we track ($21.00 at cigarsdirect) · live since 2026-11-19
+- **likely error** — AJ Fernandez New World Dorado Figurado [Single] **$6.70/stick**, **44% under** the cheapest in stock among the retailers we track ($12.05 at tccigar) · live since 2026-10-22
+- **likely error** ★ — greenwich · Davidoff Millennium Lancero [Single] **$29.00/stick**, **47% under** the cheapest in stock among the retailers we track ($55.00 at iheart) · live since 2026-10-23
+- **likely error** — AJ Fernandez Dias de Gloria Brazil Toro [5 Pack] **$6.00/stick**, **41% under** the cheapest in stock among the retailers we track ($10.20 at tccigar) · live since 2026-11-27
+
+## Fixed or gone (27)
+- AJ Fernandez Dias de Gloria Brazil Robusto (live 2026-11-27 → 2026-11-30)
+- Alma del Cielo Celeste Robusto (live 2026-11-27 → 2026-11-30)
+- Anejo Reserva No. 48 (live 2026-11-27 → 2026-11-30)
+- Avo XO Intermezzo (live 2026-11-27 → 2026-11-30)
+- Brick House Corona Larga Natural (live 2026-11-27 → 2026-11-30)
+- Brick House Toro Maduro (live 2026-11-27 → 2026-11-30)
+- Colorado Claro Special R (live 2026-11-27 → 2026-11-30)
+- Davidoff Signature 1000 (live 2026-11-27 → 2026-11-30)
+- EGM Maduro Rios (live 2026-11-27 → 2026-11-30)
+- EGM Media Coronas (live 2026-11-27 → 2026-11-30)
+- Escurio Gran Perfecto (live 2026-11-27 → 2026-11-30)
+- Jaime Garcia Reserva Especial Toro Gordo (live 2026-11-27 → 2026-11-30)
+- Kintsugi Corona Gorda (live 2026-11-27 → 2026-11-30)
+- Lampert 1675 Edicion Morado Robusto (live 2026-11-27 → 2026-11-30)
+- Liga Privada H99 Toro (live 2026-11-27 → 2026-11-30)
+- Liga Privada T52 Belicoso (live 2026-11-27 → 2026-11-30)
+- Liga Privada Unico Serie Dirty Rat (live 2026-11-27 → 2026-11-30)
+- Liga Privada Unico Serie L40 (live 2026-11-27 → 2026-11-30)
+- Liga Privada Unico Serie UF-13 (live 2026-11-27 → 2026-11-30)
+- Lost & Found 22 Minutes to Midnight Criollo Classico Corona Extra (live 2026-11-19 → 2026-11-30)
+- Lost & Found 22 Minutes to Midnight Habano de Oro Robusto (live 2026-11-19 → 2026-11-30)
+- Meerapfel Meir Robusto (live 2026-11-27 → 2026-11-30)
+- Millennium Blend Robusto (live 2026-11-27 → 2026-11-30)
+- Rocky Patel Hamlet 2020 Robusto (live 2026-11-27 → 2026-11-30)
+- Rocky Patel Tavicusa Robusto (live 2026-11-27 → 2026-11-30)
+- Rocky Patel Tavicusa Sixty (live 2026-11-27 → 2026-11-30)
+- illusione OneOff Black Robusto (live 2026-11-27 → 2026-11-30)

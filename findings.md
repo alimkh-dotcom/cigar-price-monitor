@@ -4386,3 +4386,21 @@ previous run 2026-11-29T12:02:44+00:00 · 35,925 variants tracked
 previous run 2026-11-29T22:02:56+00:00 · 35,925 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-11-30T12:02:53+00:00
+previous run 2026-11-30T00:02:37+00:00 · 35,925 variants tracked
+
+## Newly inflated variants  (10)
+- `iheart` Destino al Siglo de Familia [5 Pack] = $55.00/stick — $206.00 → $275.00; now $55.00/stick vs $46.54 for its sibling
+- `iheart` Diamond Crown Black Diamond Radiant [Box of 20] = $21.55/stick — $323.00 → $431.00; now $21.55/stick vs $15.80 for its sibling
+- `iheart` AJ Fernandez Dias de Gloria Brazil Toro [Box of 20] = $15.00/stick — $225.00 → $300.00; now $15.00/stick vs $6.00 for its sibling
+- `iheart` Fratello Arlequin Toro [Box of 20] = $13.65/stick — $204.75 → $273.00; now $13.65/stick vs $10.92 for its sibling
+- `iheart` AJ Fernandez New World Dorado Figurado [Box of 10] = $13.40/stick — $100.50 → $134.00; now $13.40/stick vs $6.70 for its sibling
+- `iheart` Fratello Bianco Fuoco [Box of 20] = $14.96/stick — $224.33 → $299.10; now $14.96/stick vs $9.97 for its sibling
+- `iheart` Larutan NDB [Box of 12] = $13.33/stick — $125.00 → $160.00; now $13.33/stick vs $8.00 for its sibling
+- `iheart` Macanudo Inspirado Toro (Green) [Box of 25] = $9.79/stick — $193.75 → $244.75; now $9.79/stick vs $7.85 for its sibling
+- `iheart` El Mago Triunfante [Box of 10] = $19.80/stick — $158.40 → $198.00; now $19.80/stick vs $16.50 for its sibling
+- `iheart` Millennium Blend Robusto Tubos [Box of 20] = $38.35/stick — $629.95 → $767.00; now $38.35/stick vs $31.50 for its sibling
