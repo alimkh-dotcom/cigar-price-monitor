@@ -4515,3 +4515,16 @@ previous run 2026-12-01T00:02:24+00:00 · 36,007 variants tracked
 - `tobaccoreserve` Fuente Fuente Opus X 2020 Dubai Arena d’Amor [Single cigar] = $120.00/stick — $120.00
 - `tobaccoreserve` Arturo Fuente Don Carlos Personal Reserve [Single cigar] = $45.00/stick — $45.00
 - `tobaccoreserve` Arturo Fuente Unnamed Reserva [Single cigar] = $38.00/stick — $38.00
+
+
+---
+
+# Cigar price monitor — 2026-12-01T22:02:48+00:00
+previous run 2026-12-01T12:02:35+00:00 · 36,005 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Rare Black Double Corona – 2024 Edition – Aged 2 Years Single cigar = $75.00/stick — $75.00
+
+## New products  (2)
+- `sunofagun` God of Fire by Don Carlos and by Carlito 5-Cigar Assortment [Assortment Box] — $190.99
+- `tobaccoreserve` Opus X Heaven & Earth Rare Black Double Corona – 2024 Edition – Aged 2 Years [Single cigar] = $75.00/stick — $75.00
