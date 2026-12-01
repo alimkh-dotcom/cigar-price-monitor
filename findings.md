@@ -4459,3 +4459,29 @@ previous run 2026-11-30T15:24:54+00:00 · 35,987 variants tracked
 ## Newly inflated variants  (2)
 - `tccigar` Padron 1964 Anniversary Series Maduro Diplomatico [Single Cigar] = $22.65/stick — $18.70 → $22.65; now $22.65/stick vs $18.70 for its sibling
 - `tccigar` Padron 1964 Anniversary Series Natural Diplomatico [Single Cigar] = $22.65/stick — $18.70 → $22.65; now $22.65/stick vs $18.70 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-01T00:02:24+00:00
+previous run 2026-11-30T22:03:00+00:00 · 35,996 variants tracked
+
+## ⚑ Standing watch  (6)
+- **OpusX** — NEW listing: `tobaccoreserve` Arturo Fuente Opus X 2018 Holiday Collection Sampler (15 Cigars) Sampler — $900.00
+- **OpusX** — NEW listing: `tobaccoreserve` Arturo Fuente Opus X No. 77 Baby Shark Single cigar = $70.00/stick — $70.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2024 Edition – Aged 2 Years Default Title — $85.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Rare Black Torpedo – 2024 Edition – 2 Years Aged Default Title — $80.00
+- **Rare Pink** — NEW listing: `tobaccoreserve` Arturo Fuente Rare Pink Black Pink Signature Single cigar = $52.50/stick — $52.50
+- **Rare Pink** — NEW listing: `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker Single cigar = $55.00/stick — $55.00
+
+## New products  (10)
+- `tobaccoreserve` Arturo Fuente Opus X 2018 Holiday Collection Sampler (15 Cigars) [Sampler] — $900.00
+- `tobaccoreserve` Arturo Fuente A Father & His Son Sampler (10 Cigars) [Sampler] — $550.00
+- `tobaccoreserve` Arturo Fuente 2024 Xtra Aged Holiday Collection Sampler (10 Cigars) [Sampler] — $360.00
+- `tobaccoreserve` Arturo Fuente 2025 Xtra Aged Holiday Collection Sampler (10 Cigars) [Sampler] — $325.00
+- `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2024 Edition – Aged 2 Years [Default Title] — $85.00
+- `tobaccoreserve` Opus X Heaven & Earth Rare Black Torpedo – 2024 Edition – 2 Years Aged [Default Title] — $80.00
+- `tobaccoreserve` Arturo Fuente Opus X No. 77 Baby Shark [Single cigar] = $70.00/stick — $70.00
+- `tobaccoreserve` Arturo Fuente Don Carlos Sangre de Toro Bestia No. 2 [Single cigar] = $55.00/stick — $55.00
+- `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker [Single cigar] = $55.00/stick — $55.00
+- `tobaccoreserve` Arturo Fuente Rare Pink Black Pink Signature [Single cigar] = $52.50/stick — $52.50
