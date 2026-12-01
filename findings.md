@@ -4485,3 +4485,33 @@ previous run 2026-11-30T22:03:00+00:00 · 35,996 variants tracked
 - `tobaccoreserve` Arturo Fuente Don Carlos Sangre de Toro Bestia No. 2 [Single cigar] = $55.00/stick — $55.00
 - `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker [Single cigar] = $55.00/stick — $55.00
 - `tobaccoreserve` Arturo Fuente Rare Pink Black Pink Signature [Single cigar] = $52.50/stick — $52.50
+
+
+---
+
+# Cigar price monitor — 2026-12-01T12:02:35+00:00
+previous run 2026-12-01T00:02:24+00:00 · 36,007 variants tracked
+
+## ⚑ Standing watch  (9)
+- **OpusX** — NEW listing: `tobaccoreserve` Arturo Fuente Opus X Summer of Love Sampler (10 Cigars) Box of 10 = $100.00/stick — $1,000.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 2020 Dubai Arena d’Amor Single cigar = $120.00/stick — $120.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Sampler (15 Cigars) Sampler — $900.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage (Box of 5) Box of 5 = $110.00/stick — $550.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage – 2021 Edition (Box of 5) Box of 5 = $120.00/stick — $600.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series (Box of 5) Box of 5 = $110.00/stick — $550.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 (Box of 5) Box of 5 = $96.00/stick — $480.00
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Carlito's X Rare Purple Diadema 54 Single cigar = $75.00/stick — $75.00
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Maduro Single cigar = $75.00/stick — $75.00
+
+## New products  (11)
+- `tobaccoreserve` Arturo Fuente Opus X Summer of Love Sampler (10 Cigars) [Box of 10] = $100.00/stick — $1,000.00
+- `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Sampler (15 Cigars) [Sampler] — $900.00
+- `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage – 2021 Edition (Box of 5) [Box of 5] = $120.00/stick — $600.00
+- `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series (Box of 5) [Box of 5] = $110.00/stick — $550.00
+- `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage (Box of 5) [Box of 5] = $110.00/stick — $550.00
+- `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 (Box of 5) [Box of 5] = $96.00/stick — $480.00
+- `tobaccoreserve` Arturo Fuente Don Carlos Eye of the Shark (Box of 5) [Box of 5] = $60.00/stick — $300.00
+- `tobaccoreserve` Arturo Fuente Don Carlos Eye of the Bull (Box of 5) [Box of 5] = $50.00/stick — $250.00
+- `tobaccoreserve` Fuente Fuente Opus X 2020 Dubai Arena d’Amor [Single cigar] = $120.00/stick — $120.00
+- `tobaccoreserve` Arturo Fuente Don Carlos Personal Reserve [Single cigar] = $45.00/stick — $45.00
+- `tobaccoreserve` Arturo Fuente Unnamed Reserva [Single cigar] = $38.00/stick — $38.00
