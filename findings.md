@@ -4579,3 +4579,24 @@ previous run 2026-12-02T00:02:45+00:00 · 36,019 variants tracked
 - `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Double Robusto] — $70.00
 - `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Toro] — $70.00
 - `greenwich` Kelner 81st Anniversary Limited Edition [Single] = $57.00/stick — $57.00
+
+
+---
+
+# Cigar price monitor — 2026-12-02T22:02:36+00:00
+previous run 2026-12-02T12:02:41+00:00 · 36,023 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — price cut 33% from $150.00: `tobaccoreserve` Opus X Angel's Share Stairway to Heaven Single cigar = $100.00/stick — $100.00
+
+## Price drops ≥20%  (3)
+- **33%** `tobaccoreserve` Opus X Angel's Share Stairway to Heaven [Single cigar] = $100.00/stick — $150.00 → **$100.00**
+- **33%** `tobaccoreserve` Opus X Angel's Share Stairway to Heaven [Box of 30] = $100.00/stick — $4,500.00 → **$3,000.00** _(out of stock)_
+- **33%** `tobaccoreserve` Opus X Angel's Share Stairway to Heaven [5-Pack] = $100.00/stick — $750.00 → **$500.00** _(out of stock)_
+
+## New products  (5)
+- `sunofagun` The Twelve Days of Smoke — Holiday Cigar Sampler [12-Cigar Sampler] = $11.75/stick — $140.99
+- `sunofagun` The Ambassador — Davidoff Five-Cigar Sampler [5-Cigar Sampler] = $24.40/stick — $121.99
+- `sunofagun` The Privada Vault — Liga Privada Cigar Sampler [5-Cigar Sampler] = $16.00/stick — $79.99
+- `sunofagun` Keepers of the Flame — God of Fire, Angelenos & Sencillo Sampler [5-Cigar Sampler] = $13.20/stick — $65.99
+- `sunofagun` After Dark — Maduro Cigar Sampler for Coffee & Cocoa Lovers [5-Cigar Sampler] = $10.40/stick — $51.99
