@@ -4555,3 +4555,27 @@ previous run 2026-12-01T22:02:48+00:00 · 36,014 variants tracked
 - `tobaccoreserve` Fuente Fuente Forbidden X Toro [Default Title] — $70.00
 - `tobaccoreserve` Fuente Fuente Forbidden X Double Robusto [Default Title] — $70.00
 - `tobaccoreserve` Fuente Fuente Forbidden X Robusto [Default Title] — $70.00
+
+
+---
+
+# Cigar price monitor — 2026-12-02T12:02:41+00:00
+previous run 2026-12-02T00:02:45+00:00 · 36,019 variants tracked
+
+## ⚑ Standing watch  (6)
+- **OpusX** — GONE from the catalogue (was $70.00): `tobaccoreserve` Fuente Fuente Forbidden X Toro Default Title
+- **OpusX** — GONE from the catalogue (was $70.00): `tobaccoreserve` Fuente Fuente Forbidden X Double Robusto Default Title
+- **OpusX** — GONE from the catalogue (was $70.00): `tobaccoreserve` Fuente Fuente Forbidden X Robusto Default Title
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Double Robusto — $70.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Robusto — $70.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Toro — $70.00
+
+## New products  (8)
+- `mrbundles` Kelner LE 81 (PREORDER) [Box of 10] = $57.00/stick — $570.00
+- `greenwich` Kelner 81st Anniversary Limited Edition [Box of 10] = $57.00/stick — $570.00
+- `greenwich` Kelner 81st Anniversary Limited Edition [Pack of 5] = $57.00/stick — $285.00
+- `mrbundles` Kelner LE 81 (PREORDER) [2 Pack] = $57.00/stick — $114.00
+- `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Robusto] — $70.00
+- `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Double Robusto] — $70.00
+- `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Toro] — $70.00
+- `greenwich` Kelner 81st Anniversary Limited Edition [Single] = $57.00/stick — $57.00
