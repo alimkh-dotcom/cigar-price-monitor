@@ -4528,3 +4528,30 @@ previous run 2026-12-01T12:02:35+00:00 · 36,005 variants tracked
 ## New products  (2)
 - `sunofagun` God of Fire by Don Carlos and by Carlito 5-Cigar Assortment [Assortment Box] — $190.99
 - `tobaccoreserve` Opus X Heaven & Earth Rare Black Double Corona – 2024 Edition – Aged 2 Years [Single cigar] = $75.00/stick — $75.00
+
+
+---
+
+# Cigar price monitor — 2026-12-02T00:02:45+00:00
+previous run 2026-12-01T22:02:48+00:00 · 36,014 variants tracked
+
+## ⚑ Standing watch  (8)
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X Double Robusto Default Title — $70.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X Robusto Default Title — $70.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X Toro Default Title — $70.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Lancero Default Title — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Love Affair Default Title — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Magnum O Default Title — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Tiger Shark Default Title — $75.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Tauros the Bull Default Title — $75.00
+
+## New products  (9)
+- `tobaccoreserve` Fuente Fuente Opus X Lancero [Default Title] — $75.00
+- `tobaccoreserve` Don Arturo Gran AniverXario Churchill [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X Tauros the Bull [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X Tiger Shark [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X Magnum O [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X Love Affair [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Forbidden X Toro [Default Title] — $70.00
+- `tobaccoreserve` Fuente Fuente Forbidden X Double Robusto [Default Title] — $70.00
+- `tobaccoreserve` Fuente Fuente Forbidden X Robusto [Default Title] — $70.00
