@@ -4600,3 +4600,59 @@ previous run 2026-12-02T12:02:41+00:00 · 36,023 variants tracked
 - `sunofagun` The Privada Vault — Liga Privada Cigar Sampler [5-Cigar Sampler] = $16.00/stick — $79.99
 - `sunofagun` Keepers of the Flame — God of Fire, Angelenos & Sencillo Sampler [5-Cigar Sampler] = $13.20/stick — $65.99
 - `sunofagun` After Dark — Maduro Cigar Sampler for Coffee & Cocoa Lovers [5-Cigar Sampler] = $10.40/stick — $51.99
+
+
+---
+
+# Cigar price monitor — 2026-12-03T00:02:46+00:00
+previous run 2026-12-02T22:02:36+00:00 · 36,060 variants tracked
+
+## ⚑ Standing watch  (8)
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Churchill Maduro — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Toro Maduro — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Super Belicoso Default Title — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 888 Especiale Natural Default Title — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Piramide 56 Especiale Default Title — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Shark Default Title — $75.00
+- **OpusX** — price cut 33% from $225.00: `tobaccoreserve` Opus X Hemingway Single cigar = $150.00/stick — $150.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Angel's Share Toro Default Title — $75.00
+
+## Price drops ≥20%  (1)
+- **33%** `tobaccoreserve` Opus X Hemingway [Single cigar] = $150.00/stick — $225.00 → **$150.00**
+
+## New products  (35)
+- `jackschwartz` Andalusian Bull Ultimate 10th Anniversary Collection [Default Title] — $2,995.00
+- `tobaccoreserve` AVO Expresivo Toro [Box of 20] = $17.80/stick — $356.00
+- `tobaccoreserve` AVO Syncro South America Ritmo Box Pressed Torpedo Largo [Box of 20] = $17.70/stick — $354.00
+- `tobaccoreserve` AVO Expresivo Churchill [Box of 20] = $17.30/stick — $346.00
+- `tobaccoreserve` AVO Syncro Nicaragua Box Pressed Special Toro [Box of 20] = $15.20/stick — $304.00
+- `tobaccoreserve` AVO Syncro Caribe Toro [Box of 20] = $14.70/stick — $294.00
+- `tobaccoreserve` AVO Classic No. 2 Toro Tubos [Box of 20] = $14.30/stick — $286.00
+- `tobaccoreserve` AVO XO Legato Toro [Box of 20] = $14.20/stick — $284.00 _(out of stock)_
+- `tobaccoreserve` AVO Classic No. 6 Toro Grande [Box of 20] = $13.90/stick — $278.00
+- `tobaccoreserve` AVO XO Intermezzo Robusto [Box of 20] = $13.40/stick — $268.00
+- `tobaccoreserve` AVO Classic No. 2 Toro [Box of 20] = $13.30/stick — $266.00
+- `tobaccoreserve` AVO Heritage Toro [Box of 20] = $13.00/stick — $260.00
+- `tobaccoreserve` AVO Syncro Nicaragua Box Pressed Toro [Box of 20] = $12.50/stick — $250.00
+- `tobaccoreserve` AVO Syncro Nicaragua Box Pressed Robusto [Box of 20] = $12.50/stick — $250.00
+- `tobaccoreserve` AVO Heritage Robusto [Box of 20] = $12.00/stick — $240.00
+- `tobaccoreserve` AVO Expresivo Toro [5-Pack] = $17.80/stick — $89.00
+- `tobaccoreserve` AVO Expresivo Churchill [5-Pack] = $17.30/stick — $86.50
+- `tobaccoreserve` Fuente Fuente Opus X Shark [Default Title] — $75.00
+- `tobaccoreserve` Don Arturo Gran AniverXario Toro [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X Angel's Share Toro [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X Piramide 56 Especiale [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X 888 Especiale Natural [Default Title] — $75.00
+- `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Super Belicoso [Default Title] — $75.00
+- `tobaccoreserve` AVO Classic No. 2 Toro Tubos [5-Pack] = $14.30/stick — $71.50
+- `tobaccoreserve` AVO XO Legato Toro [5-Pack] = $14.20/stick — $71.00
+- `tobaccoreserve` AVO Classic No. 6 Toro Grande [5-Pack] = $13.90/stick — $69.50
+- `tobaccoreserve` AVO XO Intermezzo Robusto [5-Pack] = $13.40/stick — $67.00
+- `tobaccoreserve` AVO Classic No. 2 Toro [5-Pack] = $13.30/stick — $66.50 _(out of stock)_
+- `tobaccoreserve` AVO Expresivo Toro [Single cigar] = $17.80/stick — $17.80 _(out of stock)_
+- `tobaccoreserve` AVO Expresivo Churchill [Single cigar] = $17.30/stick — $17.30 _(out of stock)_
+- _…5 more_
+
+## New variants on existing products  (2)
+- `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Churchill Maduro] — $75.00
+- `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Toro Maduro] — $75.00
