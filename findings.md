@@ -4656,3 +4656,79 @@ previous run 2026-12-02T22:02:36+00:00 · 36,060 variants tracked
 ## New variants on existing products  (2)
 - `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Churchill Maduro] — $75.00
 - `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar [Toro Maduro] — $75.00
+
+
+---
+
+# Cigar price monitor — 2026-12-03T12:02:50+00:00
+previous run 2026-12-03T00:02:46+00:00 · 36,064 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX** — price cut 2% from $460.00: `sunofagun` Arturo Fuente Opus X Lost City Piramide Box of 10 = $45.00/stick — $450.00
+
+## Price drops ≥20%  (83)
+- **40%** **BIG** `tobaccoreserve` AVO XO Intermezzo Robusto [Single cigar] = $8.04/stick — $13.40 → **$8.04** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Syncro South America Ritmo Box Pressed Torpedo Largo [Box of 20] = $10.62/stick — $354.00 → **$212.40**
+- **40%** **BIG** `tobaccoreserve` AVO Syncro Caribe Toro [Box of 20] = $8.82/stick — $294.00 → **$176.40**
+- **40%** **BIG** `tobaccoreserve` AVO Heritage Robusto [Box of 20] = $7.20/stick — $240.00 → **$144.00**
+- **40%** **BIG** `tobaccoreserve` AVO Heritage Toro [Box of 20] = $7.80/stick — $260.00 → **$156.00**
+- **40%** **BIG** `tobaccoreserve` AVO Syncro Nicaragua Box Pressed Toro [Box of 20] = $7.50/stick — $250.00 → **$150.00**
+- **40%** **BIG** `tobaccoreserve` AVO Syncro Nicaragua Box Pressed Robusto [Box of 20] = $7.50/stick — $250.00 → **$150.00**
+- **40%** **BIG** `tobaccoreserve` AVO Syncro Nicaragua Box Pressed Special Toro [Box of 20] = $9.12/stick — $304.00 → **$182.40**
+- **40%** **BIG** `tobaccoreserve` AVO Expresivo Churchill [Single cigar] = $10.38/stick — $17.30 → **$10.38** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Expresivo Churchill [5-Pack] = $10.38/stick — $86.50 → **$51.90**
+- **40%** **BIG** `tobaccoreserve` AVO Expresivo Churchill [Box of 20] = $10.38/stick — $346.00 → **$207.60**
+- **40%** **BIG** `tobaccoreserve` AVO Expresivo Toro [Single cigar] = $10.68/stick — $17.80 → **$10.68** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Expresivo Toro [5-Pack] = $10.68/stick — $89.00 → **$53.40**
+- **40%** **BIG** `tobaccoreserve` AVO Expresivo Toro [Box of 20] = $10.68/stick — $356.00 → **$213.60**
+- **40%** **BIG** `tobaccoreserve` AVO XO Legato Toro [Single cigar] = $8.52/stick — $14.20 → **$8.52** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO XO Legato Toro [5-Pack] = $8.52/stick — $71.00 → **$42.60**
+- **40%** **BIG** `tobaccoreserve` AVO XO Legato Toro [Box of 20] = $8.52/stick — $284.00 → **$170.40** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 6 Toro Grande [Single cigar] = $8.34/stick — $13.90 → **$8.34** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 2 Toro [Single cigar] = $7.98/stick — $13.30 → **$7.98** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 2 Toro [5-Pack] = $7.98/stick — $66.50 → **$39.90** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 2 Toro [Box of 20] = $7.98/stick — $266.00 → **$159.60**
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 2 Toro Tubos [Single cigar] = $8.58/stick — $14.30 → **$8.58** _(out of stock)_
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 2 Toro Tubos [5-Pack] = $8.58/stick — $71.50 → **$42.90**
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 2 Toro Tubos [Box of 20] = $8.58/stick — $286.00 → **$171.60**
+- **40%** **BIG** `tobaccoreserve` AVO XO Intermezzo Robusto [5-Pack] = $8.04/stick — $67.00 → **$40.20**
+- **40%** **BIG** `tobaccoreserve` AVO XO Intermezzo Robusto [Box of 20] = $8.04/stick — $268.00 → **$160.80**
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 6 Toro Grande [5-Pack] = $8.34/stick — $69.50 → **$41.70**
+- **40%** **BIG** `tobaccoreserve` AVO Classic No. 6 Toro Grande [Box of 20] = $8.34/stick — $278.00 → **$166.80**
+- **34%** `sunofagun` Arturo Fuente Exquisitos Maduro [Box of 50] = $3.23/stick — $244.50 → **$161.50**
+- **34%** `sunofagun` Arturo Fuente Exquisitos Sun Grown [Box of 50] = $3.23/stick — $244.50 → **$161.50**
+- **32%** `sunofagun` God of Fire by Don Carlos and by Carlito 5-Cigar Assortment [Assortment Box] — $190.99 → **$129.95**
+- **32%** `sunofagun` God of Fire Serie B 5-Cigar Assortment [Assortment Box] — $190.99 → **$129.95**
+- **32%** `sunofagun` Montecristo No. 2 Torpedo [5-Pack] = $14.99/stick — $109.95 → **$74.95**
+- **30%** `tobaccoreserve` Crowned Heads Tennessee Waltz Toro [Single cigar] = $9.06/stick — $12.95 → **$9.06**
+- **30%** `tobaccoreserve` Crowned Heads Broadway Toro [Single cigar] = $9.06/stick — $12.95 → **$9.06**
+- **30%** `tobaccoreserve` Crowned Heads OZ Family Maracanã Toro [Single cigar] = $9.06/stick — $12.95 → **$9.06**
+- **30%** `tobaccoreserve` Crowned Heads OZ Family Maracanã Gordo [Single cigar] = $9.62/stick — $13.75 → **$9.62**
+- **30%** `sunofagun` God of Fire Serie Aniversario 5-Cigar Assortment [Box of 5] = $27.99/stick — $199.99 → **$139.95** _(out of stock)_
+- **30%** `tobaccoreserve` Crowned Heads Belgian Blue 2026 [Single cigar] = $10.50/stick — $15.00 → **$10.50**
+- **30%** `tobaccoreserve` Crowned Heads Moonflower Toro [Single cigar] = $9.45/stick — $13.50 → **$9.45**
+
+## New variants on existing products  (3)
+- `sunofagun` Padrón Black 99 [Maduro / Box of 10] = $37.50/stick — $375.00
+- `sunofagun` Padrón Black 99 [Maduro / 5-Pack] — $204.95
+- `sunofagun` Padrón Black 99 [Maduro / Single] — $45.99
+
+## Cheaper than the same cigar elsewhere  (18) — _unverified, check the vitola_
+- **50% under** `sunofagun` Montecristo No. 2 Torpedo [5-Pack] = $14.99/stick vs $30.15/stick at `cigarsdirect` (Montecristo M No.2 Torpedo)
+- **33% under** `tobaccoreserve` AVO XO Legato Toro [5-Pack] = $8.52/stick vs $12.78/stick at `cigarsdirect` (AVO XO Legato Toro)
+- **33% under** `tobaccoreserve` AVO XO Intermezzo Robusto [5-Pack] = $8.04/stick vs $12.06/stick at `cigarsdirect` (AVO XO Intermezzo Robusto)
+- **33% under** `tobaccoreserve` AVO XO Intermezzo Robusto [Box of 20] = $8.04/stick vs $12.06/stick at `cigarsdirect` (AVO XO Intermezzo Robusto)
+- **33% under** `tobaccoreserve` Crowned Heads La Imperiosa Corona Gorda [Single cigar] = $7.18/stick vs $10.75/stick at `jackschwartz` (Crowned Heads La Imperiosa Corona Gorda)
+- **33% under** `tobaccoreserve` Crowned Heads La Imperiosa Double Robusto [Single cigar] = $7.88/stick vs $11.75/stick at `jackschwartz` (Crowned Heads La Imperiosa Double Robusto)
+- **31% under** `tobaccoreserve` AVO Classic No. 2 Toro [Box of 20] = $7.98/stick vs $11.61/stick at `cigarsdirect` (AVO Classic No.2 Toro)
+- **30% under** `tobaccoreserve` Crowned Heads Tennessee Waltz Toro [Single cigar] = $9.06/stick vs $12.95/stick at `iheart` (Crowned Heads Tennessee Waltz Toro)
+- **30% under** `tobaccoreserve` Crowned Heads Broadway Toro [Single cigar] = $9.06/stick vs $12.95/stick at `iheart` (Crowned Heads Broadway Toro)
+- **30% under** `tobaccoreserve` Crowned Heads Moonflower Toro [Single cigar] = $9.45/stick vs $13.50/stick at `iheart` (Crowned Heads Moonflower Toro)
+- **30% under** `tobaccoreserve` Crowned Heads Moonflower Toro [5-Pack] = $9.45/stick vs $13.50/stick at `iheart` (Crowned Heads Moonflower Toro)
+- **30% under** `tobaccoreserve` Crowned Heads Tennessee Waltz Toro [5-Pack] = $9.07/stick vs $12.95/stick at `iheart` (Crowned Heads Tennessee Waltz Toro)
+- **30% under** `tobaccoreserve` Crowned Heads Broadway Toro [5-Pack] = $9.07/stick vs $12.95/stick at `iheart` (Crowned Heads Broadway Toro)
+- **29% under** `tobaccoreserve` AVO Heritage Robusto [Box of 20] = $7.20/stick vs $10.09/stick at `sunofagun` (AVO Heritage Robusto)
+- **27% under** `tobaccoreserve` AVO Heritage Toro [Box of 20] = $7.80/stick vs $10.71/stick at `cigarsdirect` (AVO Heritage Toro)
+- **25% under** `tobaccoreserve` AVO Expresivo Toro [5-Pack] = $10.68/stick vs $14.29/stick at `sunofagun` (AVO Expresivo Toro)
+- **25% under** `tobaccoreserve` AVO Expresivo Toro [Box of 20] = $10.68/stick vs $14.29/stick at `sunofagun` (AVO Expresivo Toro)
+- **25% under** `tobaccoreserve` AVO Syncro Caribe Toro [Box of 20] = $8.82/stick vs $11.79/stick at `sunofagun` (AVO Syncro Caribe Toro)
