@@ -4732,3 +4732,29 @@ previous run 2026-12-03T00:02:46+00:00 · 36,064 variants tracked
 - **25% under** `tobaccoreserve` AVO Expresivo Toro [5-Pack] = $10.68/stick vs $14.29/stick at `sunofagun` (AVO Expresivo Toro)
 - **25% under** `tobaccoreserve` AVO Expresivo Toro [Box of 20] = $10.68/stick vs $14.29/stick at `sunofagun` (AVO Expresivo Toro)
 - **25% under** `tobaccoreserve` AVO Syncro Caribe Toro [Box of 20] = $8.82/stick vs $11.79/stick at `sunofagun` (AVO Syncro Caribe Toro)
+
+
+---
+
+# Cigar price monitor — 2026-12-03T22:02:10+00:00
+previous run 2026-12-03T12:02:50+00:00 · 36,076 variants tracked
+
+## ⚑ Standing watch  (2)
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Forbidden X Maduro — Single Cigar Churchill Maduro — $85.00
+- **OpusX Heaven & Earth** — price cut 12% from $85.00: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2024 Edition – Aged 2 Years Default Title — $75.00
+
+## New products  (9)
+- `tobaccoreserve` Don Emmanuel Sun & Moon Limited Edition [Box of 14] = $25.00/stick — $350.00
+- `cigarsdirect` Plasencia Toro Holiday Collection [5 Cigar Sampler] = $18.00/stick — $89.99
+- `tobaccoreserve` Foundation 1810 Pack [Default Title] — $85.00
+- `tobaccoreserve` Fuente Fuente Forbidden X Maduro — Single Cigar [Churchill Maduro] — $85.00
+- `tobaccoreserve` Fuente Fuente Forbidden X Maduro — Single Cigar [Toro Maduro] — $85.00 _(out of stock)_
+- `tobaccoreserve` Don Emmanuel Sun & Moon Limited Edition [2-Pack (1 Sun + 1 Moon)] = $25.00/stick — $50.00
+- `tobaccoreserve` Don Emmanuel Sun & Moon Limited Edition [Single Sun] — $25.00
+- `tobaccoreserve` Don Emmanuel Sun & Moon Limited Edition [Single Moon] — $25.00
+- `tobaccoreserve` Crowned Heads OZ Family World Cup 2026 Limited Edition [Single cigar] = $19.95/stick — $19.95
+
+## New variants on existing products  (3)
+- `iheart` Millennium Blend Lonsdale - Discontinued [Box of 25] = $55.00/stick — $1,375.00 _(out of stock)_
+- `iheart` Grand Cru Toro [Box of 4] = $32.20/stick — $128.80 _(out of stock)_
+- `iheart` Grand Cru No.5 [Box of 5] = $16.40/stick — $82.00 _(out of stock)_
