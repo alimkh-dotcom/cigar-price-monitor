@@ -4758,3 +4758,17 @@ previous run 2026-12-03T12:02:50+00:00 · 36,076 variants tracked
 - `iheart` Millennium Blend Lonsdale - Discontinued [Box of 25] = $55.00/stick — $1,375.00 _(out of stock)_
 - `iheart` Grand Cru Toro [Box of 4] = $32.20/stick — $128.80 _(out of stock)_
 - `iheart` Grand Cru No.5 [Box of 5] = $16.40/stick — $82.00 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-12-04T00:02:11+00:00
+previous run 2026-12-03T22:02:10+00:00 · 36,088 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Opus X USA 250 Elie Bleu Exclusive — Single Cigar (Pre-Order) Single cigar = $177.60/stick — $177.60
+
+## New products  (3)
+- `mrbundles` ALADINO 85TH LANCERO [Box of 20] = $22.00/stick — $440.00
+- `tobaccoreserve` Fuente Opus X USA 250 Elie Bleu Exclusive — Single Cigar (Pre-Order) [Single cigar] = $177.60/stick — $177.60
+- `mrbundles` ALADINO 85TH LANCERO [5 Pack] = $22.00/stick — $110.00
