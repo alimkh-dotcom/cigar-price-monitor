@@ -886,3 +886,18 @@ rival prices are adjusted for each site's measured markup before comparing
 - Rocky Patel Tavicusa Robusto (live 2026-11-27 → 2026-11-30)
 - Rocky Patel Tavicusa Sixty (live 2026-11-27 → 2026-11-30)
 - illusione OneOff Black Robusto (live 2026-11-27 → 2026-11-30)
+
+
+---
+
+# Pricing errors (iheart, greenwich) — 2026-12-04
+3 live · 0 new · 1 fixed since last run
+rival prices are adjusted for each site's measured markup before comparing
+
+## Still live (3)
+- **likely error** — Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto [Single] **$10.50/stick**, **50% under** the cheapest in stock among the retailers we track ($21.00 at cigarsdirect) · live since 2026-11-19
+- **likely error** — AJ Fernandez New World Dorado Figurado [Single] **$6.70/stick**, **44% under** the cheapest in stock among the retailers we track ($12.05 at tccigar) · live since 2026-10-22
+- **likely error** ★ — greenwich · Davidoff Millennium Lancero [Single] **$29.00/stick**, **47% under** the cheapest in stock among the retailers we track ($55.00 at iheart) · live since 2026-10-23
+
+## Fixed or gone (1)
+- AJ Fernandez Dias de Gloria Brazil Toro (live 2026-11-27 → 2026-12-04)

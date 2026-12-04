@@ -4780,3 +4780,77 @@ previous run 2026-12-03T22:02:10+00:00 · 36,088 variants tracked
 previous run 2026-12-04T00:02:11+00:00 · 36,088 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-04T22:02:10+00:00
+previous run 2026-12-04T12:02:09+00:00 · 36,166 variants tracked
+
+## ⚑ Standing watch  (14)
+- **OpusX** — price cut 6% from $900.00: `tobaccoreserve` Arturo Fuente Opus X 2018 Holiday Collection Sampler (15 Cigars) Sampler — $850.00
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Lost City 5-Cigar Assortment Assortment Box — $229.00
+- **OpusX** — price cut 14% from $70.00: `tobaccoreserve` Arturo Fuente Opus X No. 77 Baby Shark Single cigar = $60.00/stick — $60.00
+- **OpusX** — price cut 10% from $1,000.00: `tobaccoreserve` Arturo Fuente Opus X Summer of Love Sampler (10 Cigars) Box of 10 = $90.00/stick — $900.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Father & Son Single cigar = $80.00/stick — $80.00
+- **OpusX** — price cut 18% from $151.80: `tobaccoreserve` Fuente Fuente Opus X Fuente Fuente Corona 5 Pack = $25.00/stick — $125.00
+- **OpusX** — price cut 18% from $30.36: `tobaccoreserve` Fuente Fuente Opus X Fuente Fuente Corona Single = $25.00/stick — $25.00
+- **OpusX** — price cut 17% from $900.00: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Sampler (15 Cigars) Sampler — $750.00
+- **OpusX** — price cut 14% from $550.00: `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage (Box of 5) Box of 5 = $95.00/stick — $475.00
+- **OpusX** — price cut 17% from $600.00: `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage – 2021 Edition (Box of 5) Box of 5 = $100.00/stick — $500.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Opus X Hemingway Single cigar = $150.00/stick — $150.00
+- **OpusX** — price cut 18% from $550.00: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series (Box of 5) Box of 5 = $90.00/stick — $450.00
+- **OpusX** — price cut 21% from $480.00: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 (Box of 5) Box of 5 = $76.00/stick — $380.00
+- **Rare Pink** — price cut 5% from $55.00: `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker Single cigar = $52.00/stick — $52.00
+
+## Price drops ≥20%  (7)
+- **80%** **BIG** `iheart` Winston Churchill The Late Hour Churchill [Box of 4] = $31.20/stick — $624.00 → **$124.80**
+- **33%** `tobaccoreserve` Opus X Hemingway [Single cigar] = $150.00/stick — $225.00 → **$150.00**
+- **33%** `tobaccoreserve` Opus X Hemingway [Box of 20] = $150.00/stick — $4,500.00 → **$3,000.00** _(out of stock)_
+- **24%** `tobaccoreserve` Arturo Fuente Don Carlos Sangre de Toro Bestia No. 2 [Single cigar] = $42.00/stick — $55.00 → **$42.00**
+- **22%** `tobaccoreserve` Arturo Fuente 2024 Xtra Aged Holiday Collection Sampler (10 Cigars) [Sampler] — $360.00 → **$280.00**
+- **21%** `tobaccoreserve` Arturo Fuente Unnamed Reserva [Single cigar] = $30.00/stick — $38.00 → **$30.00**
+- **21%** `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 (Box of 5) [Box of 5] = $76.00/stick — $480.00 → **$380.00**
+
+## New products  (77)
+- `iheart` El Septimo Napoleon Connecticut [Box of 20] = $38.00/stick — $760.00
+- `iheart` El Septimo Napoleon Maduro [Box of 20] = $38.00/stick — $760.00
+- `iheart` El Septimo Sacred Arts Rembrandt [Box of 20] = $27.00/stick — $540.00
+- `iheart` El Septimo Sacred Arts Da Vinci [Box of 20] = $27.00/stick — $540.00
+- `iheart` El Septimo Sacred Arts Dali [Box of 20] = $25.00/stick — $500.00
+- `iheart` El Septimo Sacred Arts Raphael [Box of 20] = $20.00/stick — $400.00
+- `iheart` El Septimo Augustus Connecticut [Box of 20] = $16.00/stick — $320.00
+- `iheart` El Septimo Alexandra Collection Marilyn [Box of 10] = $30.00/stick — $300.00
+- `iheart` Liga Undercrown Maduro Gordito [Box of 25] = $11.80/stick — $295.00
+- `iheart` Liga Undercrown Shade Gordito [Box of 25] = $11.80/stick — $295.00
+- `iheart` Liga Undercrown Maduro Corona Doble [Box of 25] = $10.80/stick — $270.00
+- `iheart` Liga Undercrown Shade Corona Doble [Box of 25] = $10.80/stick — $270.00
+- `iheart` Liga Undercrown shade Corona [Box of 25] = $10.80/stick — $270.00
+- `iheart` Liga Undercrown Maduro Gran Toro [Box of 25] = $9.80/stick — $245.00
+- `iheart` Deadwood Leather Rose Torpedo [Box of 24] = $9.58/stick — $230.00
+- `iheart` Liga Undercrown Maduro Robusto [Box of 25] = $8.80/stick — $220.00
+- `iheart` Liga Undercrown Maduro Corona Viva [Box of 25] = $8.40/stick — $210.00
+- `iheart` El Septimo Gilgamesh Collection King Sargon [Box of 10] = $20.00/stick — $200.00
+- `iheart` El Septimo Napoleon Connecticut [5 Pack] = $38.00/stick — $190.00
+- `iheart` El Septimo Napoleon Maduro [5 Pack] = $38.00/stick — $190.00
+- `tobaccoreserve` La Aroma de Cuba Habano Reserve Monarch [Box of 24] = $7.88/stick — $189.12
+- `iheart` Liga Undercrown Maduro Flying Pig [Box of 12] = $14.17/stick — $170.00
+- `iheart` El Septimo Alexandra Collection Marilyn [5 Pack] = $30.00/stick — $150.00
+- `iheart` El Septimo Sacred Arts Rembrandt [5 Pack] = $27.00/stick — $135.00
+- `iheart` El Septimo Sacred Arts Da Vinci [5 Pack] = $27.00/stick — $135.00
+- `iheart` Notorious By Conor Mcgregor Double Robusto [Box of 10] = $12.00/stick — $120.00
+- `iheart` Notorious By Conor Mcgregor Corona Gordo [Box of 10] = $11.00/stick — $110.00
+- `iheart` Deadwood Fat Bottom Betty Gordito [Box of 10] = $10.50/stick — $105.00
+- `iheart` El Septimo Sacred Arts Dali [5 Pack] = $20.80/stick — $104.00
+- `iheart` El Septimo Gilgamesh Collection King Sargon [5 Pack] = $20.00/stick — $100.00
+- _…47 more_
+
+## New variants on existing products  (1)
+- `iheart` Grand Cru Robusto [Box of 5] = $22.32/stick — $111.60
+
+## Cheap restocks  (2)
+- `iheart` Oliva Master Blends 3 Torpedo [Box of 20] = $13.30/stick — back at $265.95 (67% of its next tier)
+- `iheart` Oliva Serie G Double Robusto [Box of 25] = $7.36/stick — back at $183.95 (70% of its next tier)
+
+## Cheaper than the same cigar elsewhere  (1) — _unverified, check the vitola_
+- **28% under** `iheart` Oliva Serie G Double Robusto [Box of 25] = $7.36/stick vs $10.20/stick at `cigarsdirect` (Oliva Serie O Maduro Double Robusto)
