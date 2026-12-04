@@ -4772,3 +4772,11 @@ previous run 2026-12-03T22:02:10+00:00 · 36,088 variants tracked
 - `mrbundles` ALADINO 85TH LANCERO [Box of 20] = $22.00/stick — $440.00
 - `tobaccoreserve` Fuente Opus X USA 250 Elie Bleu Exclusive — Single Cigar (Pre-Order) [Single cigar] = $177.60/stick — $177.60
 - `mrbundles` ALADINO 85TH LANCERO [5 Pack] = $22.00/stick — $110.00
+
+
+---
+
+# Cigar price monitor — 2026-12-04T12:02:09+00:00
+previous run 2026-12-04T00:02:11+00:00 · 36,088 variants tracked
+
+**No actionable changes.**
