@@ -5267,3 +5267,15 @@ previous run 2026-12-05T12:01:59+00:00 · 36,443 variants tracked
 
 ## Cheaper than the same cigar elsewhere  (1) — _unverified, check the vitola_
 - **56% under** `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker [Single cigar] = $40.00/stick vs $90.00/stick at `cigarsdirect` (Arturo Fuente Rare Pink Sophisticated Hooker)
+
+
+---
+
+# Cigar price monitor — 2026-12-05T22:02:09+00:00
+previous run 2026-12-05T17:59:06+00:00 · 36,444 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — price cut 6% from $825.00: `tobaccoreserve` Opus X Serie Heaven & Earth Opus 11 Sampler Opus 11 Sampler — $777.00
+
+## New products  (1)
+- `tobaccoreserve` Prometheus Butane — 3 oz [Default Title] — $6.00
