@@ -190,7 +190,7 @@ looks like their mislabel and is worth confirming before treating it as Opus X.
 | Work of Art | **$25.10** | tccigar |
 | Queen of Hearts | **$33.95** | tccigar |
 | Happy Ending | **$30.80** | greenwich (iheart $35.00) |
-| Sophisticated Hooker | **$50.00** | greenwich (cigarsdirect $90.00) |
+| Sophisticated Hooker | **$40.00** | tobaccoreserve, 2026-12-05 (greenwich single now out; its 5-pack is $50/stick) |
 
 **Greenwich carries the entire Rare Pink line as singles, 5-packs and boxes, all
 in stock**, and is the only in-stock source for Sophisticated Hooker. This was

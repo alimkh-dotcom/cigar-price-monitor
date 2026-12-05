@@ -137,7 +137,10 @@ same brand set, ~36 including God of Fire.
     10-14% over sunofagun on every one.
   - Pack pricing is honest — "5-Pack — Save 5%" and "Box of 10 — Save 10%" and the
     arithmetic matches. No fabricated `compare_at`.
-  - **Zero Rare Pink, zero Liga Privada, zero Meerapfel**, only 7 Davidoff products.
+  - **Zero Liga Privada, zero Meerapfel**, only 7 Davidoff products. **Rare Pink: no
+    longer zero** - as of 2026-12-05 it lists Sophisticated Hooker single $40.00 and
+    Black Pink Signature single $42.50, both in stock (cut from $52/$53 that day).
+    The Hooker is the cheapest in-stock single in the set.
   - It omits vitolas from titles (see matching, above) and prefixes several Arturo
     Fuente lines with "Opus X", which looks like a mislabel.
   - `PRE-ORDER — ` titles are pre-orders listed as `available: true`. Ali wants them

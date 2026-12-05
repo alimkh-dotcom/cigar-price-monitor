@@ -5232,3 +5232,38 @@ previous run 2026-12-05T00:02:05+00:00 · 36,443 variants tracked
 - `sunofagun` Arturo Fuente Opus X LBMF Vintage 2015 Box of 3 [Chateau Fuente / Double Chateau Natural (Box of 20)] = $19.23/stick — $180.00 → $384.53; now $19.23/stick vs $12.16 for its sibling
 - `sunofagun` Arturo Fuente Opus X Toymaker Vintage Box of 5 [Chateau Fuente / Double Chateau Natural (Box of 20)] = $25.47/stick — $320.00 → $509.41; now $25.47/stick vs $15.01 for its sibling
 - `sunofagun` Arturo Fuente Opus X El Gran Opus 2020 Box of 5 [Chateau Fuente / Double Chateau Natural (Box of 20)] = $28.48/stick — $380.00 → $569.60; now $28.48/stick vs $16.37 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-05T17:59:06+00:00
+previous run 2026-12-05T12:01:59+00:00 · 36,443 variants tracked
+
+## ⚑ Standing watch  (11)
+- **OpusX** — price cut 21% from $850.00: `tobaccoreserve` Arturo Fuente Opus X 2018 Holiday Collection Sampler (15 Cigars) Sampler — $675.00
+- **OpusX** — price cut 8% from $60.00: `tobaccoreserve` Arturo Fuente Opus X No. 77 Baby Shark Single cigar = $55.00/stick — $55.00
+- **OpusX** — price cut 11% from $900.00: `tobaccoreserve` Arturo Fuente Opus X Summer of Love Sampler (10 Cigars) Box of 10 = $80.00/stick — $800.00
+- **OpusX** — price cut 12% from $120.00: `tobaccoreserve` Fuente Fuente Opus X 2020 Dubai Arena d’Amor Single cigar = $105.00/stick — $105.00
+- **OpusX** — price cut 27% from $750.00: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Sampler (15 Cigars) Sampler — $550.00
+- **OpusX** — price cut 26% from $475.00: `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage (Box of 5) Box of 5 = $70.00/stick — $350.00
+- **OpusX** — price cut 28% from $500.00: `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage – 2021 Edition (Box of 5) Box of 5 = $72.00/stick — $360.00
+- **OpusX** — price cut 22% from $450.00: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series (Box of 5) Box of 5 = $70.00/stick — $350.00
+- **OpusX** — price cut 21% from $380.00: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 (Box of 5) Box of 5 = $60.00/stick — $300.00
+- **Rare Pink** — price cut 20% from $53.00: `tobaccoreserve` Arturo Fuente Rare Pink Black Pink Signature Single cigar = $42.50/stick — $42.50
+- **Rare Pink** — price cut 23% from $52.00: `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker Single cigar = $40.00/stick — $40.00
+
+## Price drops ≥20%  (11)
+- **28%** `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage – 2021 Edition (Box of 5) [Box of 5] = $72.00/stick — $500.00 → **$360.00**
+- **27%** `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Sampler (15 Cigars) [Sampler] — $750.00 → **$550.00**
+- **26%** `tobaccoreserve` Opus X Forbidden X PerfecXion Vintage (Box of 5) [Box of 5] = $70.00/stick — $475.00 → **$350.00**
+- **25%** `tobaccoreserve` Arturo Fuente Don Carlos Eye of the Bull (Box of 5) [Box of 5] = $30.00/stick — $200.00 → **$150.00**
+- **24%** `tobaccoreserve` Arturo Fuente A Father & His Son Sampler (10 Cigars) [Sampler] — $500.00 → **$380.00**
+- **23%** `tobaccoreserve` Arturo Fuente 2025 Xtra Aged Holiday Collection Sampler (10 Cigars) [Sampler] — $280.00 → **$215.00**
+- **23%** `tobaccoreserve` Arturo Fuente 2024 Xtra Aged Holiday Collection Sampler (10 Cigars) [Sampler] — $280.00 → **$215.00**
+- **23%** `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker [Single cigar] = $40.00/stick — $52.00 → **$40.00**
+- **22%** `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series (Box of 5) [Box of 5] = $70.00/stick — $450.00 → **$350.00**
+- **21%** `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 (Box of 5) [Box of 5] = $60.00/stick — $380.00 → **$300.00**
+- **21%** `tobaccoreserve` Arturo Fuente Opus X 2018 Holiday Collection Sampler (15 Cigars) [Sampler] — $850.00 → **$675.00**
+
+## Cheaper than the same cigar elsewhere  (1) — _unverified, check the vitola_
+- **56% under** `tobaccoreserve` Arturo Fuente Rare Pink Sophisticated Hooker [Single cigar] = $40.00/stick vs $90.00/stick at `cigarsdirect` (Arturo Fuente Rare Pink Sophisticated Hooker)
