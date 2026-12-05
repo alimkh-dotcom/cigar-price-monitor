@@ -4854,3 +4854,14 @@ previous run 2026-12-04T12:02:09+00:00 · 36,166 variants tracked
 
 ## Cheaper than the same cigar elsewhere  (1) — _unverified, check the vitola_
 - **28% under** `iheart` Oliva Serie G Double Robusto [Box of 25] = $7.36/stick vs $10.20/stick at `cigarsdirect` (Oliva Serie O Maduro Double Robusto)
+
+
+---
+
+# Cigar price monitor — 2026-12-05T00:02:05+00:00
+previous run 2026-12-04T22:02:10+00:00 · 36,166 variants tracked
+
+## ⚑ Standing watch  (3)
+- **OpusX Heaven & Earth** — price cut 3% from $75.00: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2024 Edition – Aged 2 Years Default Title — $72.50
+- **OpusX Heaven & Earth** — price cut 6% from $77.50: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2025 Edition Single cigar = $72.50/stick — $72.50
+- **OpusX Heaven & Earth** — price cut 12% from $82.50: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Natural – 2024 Edition – 2 Years Aged Single cigar = $72.50/stick — $72.50
