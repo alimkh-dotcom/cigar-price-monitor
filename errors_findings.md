@@ -901,3 +901,18 @@ rival prices are adjusted for each site's measured markup before comparing
 
 ## Fixed or gone (1)
 - AJ Fernandez Dias de Gloria Brazil Toro (live 2026-11-27 → 2026-12-04)
+
+
+---
+
+# Pricing errors (iheart, greenwich) — 2026-12-05
+4 live · 1 new · 0 fixed since last run
+rival prices are adjusted for each site's measured markup before comparing
+
+## New (1)
+- unusually cheap — Signature Maduro Belicoso [Box of 20] **$13.50/stick**, **25% under** the cheapest in stock among the retailers we track ($18.10 at sunofagun)
+
+## Still live (3)
+- **likely error** — Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto [Single] **$10.50/stick**, **50% under** the cheapest in stock among the retailers we track ($21.00 at cigarsdirect) · live since 2026-11-19
+- **likely error** — AJ Fernandez New World Dorado Figurado [Single] **$6.70/stick**, **44% under** the cheapest in stock among the retailers we track ($12.05 at tccigar) · live since 2026-10-22
+- **likely error** ★ — greenwich · Davidoff Millennium Lancero [Single] **$29.00/stick**, **47% under** the cheapest in stock among the retailers we track ($55.00 at iheart) · live since 2026-10-23

@@ -25,6 +25,19 @@
   "site": "cigarsdirect",
   "variant": "Single"
  },
+ "Signature Maduro Belicoso": {
+  "fair": 19.88,
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "price": 270.0,
+  "ps": 13.5,
+  "q": 20,
+  "ratio": 0.679,
+  "rival": 18.1,
+  "saving": 0.254,
+  "site": "sunofagun",
+  "variant": "Box of 20"
+ },
  "greenwich \u00b7 Davidoff Millennium Lancero": {
   "fair": 55.0,
   "first_seen": "2026-10-23",
