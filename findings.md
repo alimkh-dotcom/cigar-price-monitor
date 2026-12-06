@@ -5295,3 +5295,15 @@ previous run 2026-12-05T22:02:09+00:00 · 36,444 variants tracked
 previous run 2026-12-06T00:02:07+00:00 · 36,444 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-06T22:02:07+00:00
+previous run 2026-12-06T12:02:06+00:00 · 36,444 variants tracked
+
+## ⚑ Standing watch  (4)
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Love Affair Default Title — $65.00
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Magnum O Default Title — $65.00
+- **OpusX** — price cut 13% from $77.90: `tobaccoreserve` Fuente Fuente Opus X The Lost City Carlito's A / Single — $68.00
+- **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Tiger Shark Default Title — $67.50
