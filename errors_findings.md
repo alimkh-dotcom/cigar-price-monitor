@@ -916,3 +916,31 @@ rival prices are adjusted for each site's measured markup before comparing
 - **likely error** — Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto [Single] **$10.50/stick**, **50% under** the cheapest in stock among the retailers we track ($21.00 at cigarsdirect) · live since 2026-11-19
 - **likely error** — AJ Fernandez New World Dorado Figurado [Single] **$6.70/stick**, **44% under** the cheapest in stock among the retailers we track ($12.05 at tccigar) · live since 2026-10-22
 - **likely error** ★ — greenwich · Davidoff Millennium Lancero [Single] **$29.00/stick**, **47% under** the cheapest in stock among the retailers we track ($55.00 at iheart) · live since 2026-10-23
+
+
+---
+
+# Pricing errors (iheart, greenwich) — 2026-12-07
+17 live · 13 new · 0 fixed since last run
+rival prices are adjusted for each site's measured markup before comparing
+
+## New (13)
+- **likely error** — El Septimo Napoleon Connecticut [Box of 20] **$24.70/stick**, **35% under** the cheapest in stock among the retailers we track ($38.00 at tobaccoreserve)
+- **likely error** — Oliva Serie G Double Robusto [Box of 25] **$5.89/stick**, **43% under** the cheapest in stock among the retailers we track ($10.34 at cigarsdirect)
+- unusually cheap — Escurio Gran Perfecto [5 Pack] **$13.26/stick**, **34% under** the cheapest in stock among the retailers we track ($20.16 at sunofagun)
+- unusually cheap ★ — Liga Privada 10 Aniversario LE Toro [Box of 10] **$13.49/stick**, **32% under** the cheapest in stock among the retailers we track ($19.70 at tccigar)
+- unusually cheap — AJ Fernandez New World Dorado Robusto [Box of 10] **$7.13/stick**, **31% under** the cheapest in stock among the retailers we track ($10.29 at tccigar)
+- unusually cheap — AJ Fernandez New World Decenio Robusto [Box of 20] **$7.50/stick**, **33% under** the cheapest in stock among the retailers we track ($11.25 at cigarsdirect)
+- unusually cheap ★ — Liga Privada No.9 Toro [Box of 24] **$11.86/stick**, **28% under** the cheapest in stock among the retailers we track ($16.54 at sunofagun)
+- unusually cheap — illusione OneOff Black Robusto [Box of 10] **$10.40/stick**, **34% under** the cheapest in stock among the retailers we track ($15.65 at luxurycigar)
+- unusually cheap ★ — Alma Fuerte Nestor IV Toro [Box of 10] **$14.10/stick**, **27% under** the cheapest in stock among the retailers we track ($19.39 at sunofagun)
+- unusually cheap — Millennium Blend Robusto [Box of 25] **$21.48/stick**, **30% under** the cheapest in stock among the retailers we track ($30.70 at cigarsdirect)
+- unusually cheap — EGM Maduro Rios [5 Pack] **$20.99/stick**, **30% under** the cheapest in stock among the retailers we track ($30.00 at cigarsdirect)
+- unusually cheap — Alma del Cielo Celeste Robusto [Box 10] **$15.00/stick**, **26% under** the cheapest in stock among the retailers we track ($20.19 at sunofagun)
+- unusually cheap — Lost & Found 22 Minutes to Midnight Habano de Oro Robusto [Box 20] **$13.80/stick**, **27% under** the cheapest in stock among the retailers we track ($18.90 at cigarsdirect)
+
+## Still live (4)
+- **likely error** — Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto [Single] **$10.50/stick**, **50% under** the cheapest in stock among the retailers we track ($21.00 at cigarsdirect) · live since 2026-11-19
+- **likely error** — AJ Fernandez New World Dorado Figurado [Single] **$6.70/stick**, **44% under** the cheapest in stock among the retailers we track ($12.05 at tccigar) · live since 2026-10-22
+- **likely error** ★ — greenwich · Davidoff Millennium Lancero [Single] **$29.00/stick**, **47% under** the cheapest in stock among the retailers we track ($55.00 at iheart) · live since 2026-10-23
+- unusually cheap — Signature Maduro Belicoso [5 Pack] **$13.50/stick**, **25% under** the cheapest in stock among the retailers we track ($18.10 at sunofagun) · live since 2026-12-05

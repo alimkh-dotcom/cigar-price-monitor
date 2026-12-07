@@ -5346,3 +5346,114 @@ previous run 2026-12-07T00:02:05+00:00 · 36,455 variants tracked
 - `tobaccoreserve` Arturo Fuente Don Carlos Edición de Aniversario 5-Cigar Sampler (2024 Edition) [5-Cigar Sampler] = $45.00/stick — $225.00 _(out of stock)_
 - `tobaccoreserve` Arturo Fuente Don Carlos Edición de Aniversario 5-Cigar Sampler (2022 Edition) [5-Cigar Sampler] = $45.00/stick — $225.00 _(out of stock)_
 - `tobaccoreserve` Arturo Fuente Don Carlos Edición de Aniversario 5-Cigar Sampler (2025 Edition) [5-Cigar Sampler] = $45.00/stick — $225.00 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-12-07T22:02:02+00:00
+previous run 2026-12-07T12:02:05+00:00 · 36,485 variants tracked
+
+## ⚑ Standing watch  (13)
+- **OpusX** — back IN STOCK: `cigarsdirect` Arturo Fuente Opus X Lost City Double Robusto 1 Cigar = $40.00/stick — $40.00
+- **OpusX** — back IN STOCK: `cigarsdirect` Arturo Fuente Opus X Lost City Double Robusto Box of 10 = $44.17/stick — $441.75
+- **OpusX** — back IN STOCK: `cigarsdirect` Arturo Fuente Opus X Lost City Piramide 1 Cigar = $41.50/stick — $41.50
+- **OpusX** — back IN STOCK: `cigarsdirect` Arturo Fuente Opus X Lost City Piramide Box of 10 = $44.70/stick — $446.99
+- **OpusX** — price cut 29% from $335.00: `iheart` OpusX 20th Anniversary Father and Son 5 Pack = $47.57/stick — $237.85
+- **OpusX** — price cut 27% from $350.00: `iheart` OpusX 20th Anniversary Power of The Dream 5 Pack = $51.10/stick — $255.50
+- **OpusX** — price cut 25% from $365.00: `iheart` OpusX Forbidden X Amor Sensual 5 Pack = $54.75/stick — $273.75
+- **OpusX** — price cut 25% from $310.00: `iheart` OpusX Forbidden X Deseos D'amor 5 Pack = $46.50/stick — $232.50
+- **OpusX** — price cut 25% from $337.50: `iheart` OpusX Forbidden X Pasion D'amor 5 Pack = $50.63/stick — $253.13
+- **OpusX** — price cut 25% from $210.00: `iheart` OpusX OXO Oro Oscuro Robusto 5 Pack = $31.50/stick — $157.50
+- **OpusX** — price cut 25% from $145.00: `iheart` OpusX Robusto Tin Box of 3 = $36.25/stick — $108.75
+- **OpusX Heaven & Earth** — back IN STOCK: `cigarsdirect` FFOX Heaven and Earth Scorpio Maduro Box of 10 = $119.99/stick — $1,199.90
+- **OpusX Heaven & Earth** — back IN STOCK: `cigarsdirect` Fuente Fuente OpusX Rare Purple Diadema 54 Box of 10 = $125.00/stick — $1,250.00
+
+## Price drops ≥20%  (70)
+- **56%** **BIG** `iheart` CLE Connecticut Robusto [Box of 25] = $10.20/stick — $578.00 → **$255.00**
+- **45%** **BIG** `iheart` Oliva Master Blends 3 Churchill [Box of 20] = $10.08/stick — $366.60 → **$201.63**
+- **40%** **BIG** `iheart` AJ Fernandez New World Decenio Robusto [Box of 20] = $7.50/stick — $250.00 → **$150.00**
+- **40%** **BIG** `iheart` El Septimo Sacred Arts Collection Pieta Van Gogh [5 Pack] = $24.00/stick — $200.00 → **$120.00**
+- **40%** **BIG** `iheart` Alma del Fuego Flama [Box 10] = $11.22/stick — $187.00 → **$112.20**
+- **38%** **BIG** `iheart` AJ Fernandez New World Dorado Robusto [Box of 10] = $7.13/stick — $115.00 → **$71.30**
+- **35%** **BIG** `iheart` El Septimo Napoleon Connecticut [Box of 20] = $24.70/stick — $760.00 → **$494.00**
+- **35%** **BIG** `iheart` El Septimo Sacred Arts Da Vinci [5 Pack] = $17.55/stick — $135.00 → **$87.75**
+- **35%** **BIG** `iheart` illusione OneOff Black Robusto [Box of 10] = $10.40/stick — $160.00 → **$104.00**
+- **35%** **BIG** `iheart` Liga Undercrown Dogma Sungrown [Box of 24] = $6.50/stick — $240.00 → **$156.00**
+- **35%** **BIG** `iheart` illusione Fume D'Amour Capistranos [5 Pack] = $8.32/stick — $64.00 → **$41.60**
+- **35%** **BIG** `iheart` El Septimo The Emperor Collection Yao Connecticut [5 Pack] = $19.50/stick — $150.00 → **$97.50**
+- **35%** **BIG** `iheart` ME II Robusto [Box of 15] = $7.28/stick — $168.00 → **$109.20**
+- **35%** **BIG** `iheart` Cojonu 2006 [5 Pack] = $9.75/stick — $75.00 → **$48.75**
+- **35%** **BIG** `iheart` Liga Privada Unico Serie Year of the Horse LE 2026 [Box of 10] = $19.18/stick — $295.00 → **$191.75**
+- **35%** **BIG** `iheart` Robusto Intenso LE 2020- Duty Free Exclusive Packaging [Box 5] = $44.20/stick — $340.00 → **$221.00**
+- **35%** **BIG** `iheart` Escurio Gran Perfecto [5 Pack] = $13.26/stick — $102.00 → **$66.30**
+- **35%** **BIG** `iheart` Liga Privada No.9 Toro [Box of 24] = $11.86/stick — $438.00 → **$284.70**
+- **35%** **BIG** `iheart` Liga Privada Unico Serie Papas Fritas [Box of 25] = $4.73/stick — $182.00 → **$118.30**
+- **35%** `iheart` Liga Privada 10 Aniversario LE Toro [Box of 10] = $13.49/stick — $207.50 → **$134.88**
+- **33%** `iheart` Alma del Cielo Celeste Robusto [Box 10] = $15.00/stick — $225.00 → **$150.00**
+- **33%** `iheart` Alma Fuerte Nestor IV Toro [Box of 10] = $14.10/stick — $209.00 → **$141.00**
+- **31%** `iheart` Liga Privada Unico Serie Year of the Rabbit LE 2023 [Box of 8] = $23.56/stick — $275.00 → **$188.50**
+- **30%** `iheart` Liga Undercrown Maduro Gran Toro [Box of 25] = $6.83/stick — $245.00 → **$170.63**
+- **30%** `iheart` The Tabernacle Havana CT142 Toro [Box of 24] = $10.56/stick — $361.92 → **$253.34**
+- **30%** `iheart` Viking Norseman Robusto [5 Pack] = $12.60/stick — $90.00 → **$63.00**
+- **30%** `iheart` Viking Valhalla Valkyriene Epicure [5 Pack] = $16.80/stick — $120.00 → **$84.00**
+- **30%** `iheart` Diamond Crown Robusto No.1 [5 Pack] = $15.75/stick — $112.50 → **$78.75**
+- **30%** `iheart` Macanudo Inspirado Year Of The Dragon 2024 [Box of 10] = $22.40/stick — $320.00 → **$224.00**
+- **30%** `iheart` Grand Cru Toro [Box of 4] = $22.54/stick — $128.80 → **$90.16**
+- **30%** `iheart` El Gueguense Torpedo - Discontinued [Box of 25] = $8.12/stick — $290.00 → **$203.00**
+- **30%** `iheart` Millennium Blend Robusto [Box of 25] = $21.48/stick — $767.00 → **$536.90**
+- **30%** `iheart` The Tabernacle Broadleaf Robusto [Box of 24] = $9.77/stick — $335.00 → **$234.50**
+- **30%** `iheart` Diamond Crown Maximus Double Corona No.1 [Box of 20] = $16.21/stick — $463.00 → **$324.10**
+- **30%** `iheart` Olmec Maduro Toro [Box of 12] = $11.30/stick — $193.68 → **$135.58**
+- **30%** `iheart` EGM Maduro Rios [5 Pack] = $20.99/stick — $149.95 → **$104.97**
+- **30%** `iheart` EGM Tiburones [5 Pack] = $16.09/stick — $114.95 → **$80.47**
+- **30%** `iheart` Macanudo Inspirado Toro (Black) [5 Pack] = $6.85/stick — $48.95 → **$34.27**
+- **29%** `iheart` OpusX 20th Anniversary Father and Son [5 Pack] = $47.57/stick — $335.00 → **$237.85**
+- **27%** `iheart` OpusX 20th Anniversary Power of The Dream [5 Pack] = $51.10/stick — $350.00 → **$255.50**
+
+## New products  (43)
+- `mrbundles` PLASENCIA YEAR OF THE GOAT (PRE-ORDER) [BOX OF 10] = $60.00/stick — $600.00
+- `mrbundles` The Tabernacle Knight Commander [BOX OF 12] = $40.00/stick — $480.00 _(out of stock)_
+- `iheart` Liga Privada No.9 Belicoso [Box of 24] = $19.25/stick — $462.00 _(out of stock)_
+- `iheart` Padron 50th Anniversary Natural [5 Pack] = $50.00/stick — $250.00
+- `iheart` Don Tomas Nicaragua Robusto [Box of 25] = $9.00/stick — $225.00
+- `iheart` Don Tomas Brazil Robusto [Box of 25] = $9.00/stick — $225.00
+- `gtcigars` Don Pepin Garcia Cuban Classic [2001 (6" X 60)] — $213.59
+- `iheart` Don Tomas Nicaragua Rothschild [Box of 25] = $7.96/stick — $199.00
+- `iheart` Don Tomas Brazil Rothschild [Box of 25] = $7.96/stick — $199.00
+- `gtcigars` Don Pepin Garcia Cuban Classic [1950 (6" X 52)] — $191.99
+- `gtcigars` Don Pepin Garcia Cuban Classic [1979 (5" X 50)] — $179.99
+- `mrbundles` PLASENCIA YEAR OF THE GOAT (PRE-ORDER) [2 PACK] = $60.00/stick — $120.00
+- `mrbundles` The Tabernacle Knight Commander [3 PACK] = $40.00/stick — $120.00 _(out of stock)_
+- `iheart` Liga Privada No.9 Belicoso [5 Pack] = $19.25/stick — $96.25 _(out of stock)_
+- `gtcigars` Jogo Bonito World Cup 2026 Sampler [Default Title] — $95.99
+- `cigarsdirect` Angelenos Cigar Sampler [5 Cigars] = $14.40/stick — $71.99
+- `gtcigars` Ashton 5-Cigar Sampler [Default Title] — $62.99
+- `gtcigars` Rocky Patel Tubo Sampler Gift Pack [Default Title] — $58.99
+- `iheart` Padron 50th Anniversary Natural [Single] = $50.00/stick — $50.00
+- `iheart` Don Tomas Nicaragua Robusto [5 Pack] = $10.00/stick — $50.00
+- `iheart` Don Tomas Brazil Robusto [5 Pack] = $10.00/stick — $50.00
+- `gtcigars` Oliva Serie V Sampler [Varies] — $49.99
+- `iheart` Don Tomas Nicaragua Rothschild [5 Pack] = $9.00/stick — $45.00
+- `iheart` Don Tomas Brazil Rothschild [5 Pack] = $9.00/stick — $45.00
+- `gtcigars` Rocky Patel Disciple Gift Pack [Default Title] — $39.99
+- `gtcigars` AVO Syncro Toro Sampler [AVO Syncro Toro Sampler - Single Pouch] — $34.99
+- `gtcigars` AVO Core Toro Sampler [AVO Core Toro Sampler - Single Pouch] — $34.99
+- `gtcigars` Rocky Patel Nicaraguan Rated 95 Fresh Pack [Default Title] — $29.99
+- `gtcigars` Rocky Patel Honduran Classic Fresh Pack [Default Title] — $29.99
+- `gtcigars` Brick House 4 Count Sampler [Default Title] — $29.99
+- _…13 more_
+
+## New variants on existing products  (1)
+- `iheart` Exclusive - China 2088 [Single] = $25.00/stick — $25.00 _(out of stock)_
+
+## Cheaper than the same cigar elsewhere  (10) — _unverified, check the vitola_
+- **37% under** `iheart` OpusX 20th Anniversary Father and Son [5 Pack] = $47.57/stick vs $76.00/stick at `greenwich` (Fuente Fuente Opus X 20th Anniversary Father  Son)
+- **37% under** `iheart` OpusX Forbidden X Deseos D'amor [5 Pack] = $46.50/stick vs $74.00/stick at `greenwich` (Fuente Fuente Opus X Forbidden X Deseos d'Amor)
+- **35% under** `iheart` El Septimo Napoleon Connecticut [Box of 20] = $24.70/stick vs $38.00/stick at `jackschwartz` (El Septimo Napoleon Connecticut)
+- **33% under** `iheart` OpusX 20th Anniversary Power of The Dream [5 Pack] = $51.10/stick vs $76.20/stick at `greenwich` (Fuente Fuente Opus X 20th Anniversary Power of the Dream)
+- **32% under** `iheart` OpusX Forbidden X Pasion D'amor [5 Pack] = $50.63/stick vs $75.00/stick at `greenwich` (Fuente Fuente Opus X Forbidden X Pasion d'Amor)
+- **32% under** `iheart` Liga Privada 10 Aniversario LE Toro [Box of 10] = $13.49/stick vs $19.70/stick at `tccigar` (Liga Privada 10 Aniversario Toro)
+- **31% under** `iheart` AJ Fernandez New World Dorado Robusto [Box of 10] = $7.13/stick vs $10.29/stick at `tccigar` (New World Dorado Robusto by AJ Fernandez)
+- **28% under** `iheart` Liga Privada No.9 Toro [Box of 24] = $11.86/stick vs $16.54/stick at `sunofagun` (Liga Privada No. 9 Toro)
+- **27% under** `iheart` OpusX Forbidden X Amor Sensual [5 Pack] = $54.75/stick vs $75.00/stick at `greenwich` (Fuente Fuente Opus X Forbidden X Amor Sensual)
+- **25% under** `iheart` OpusX OXO Oro Oscuro Robusto [5 Pack] = $31.50/stick vs $42.00/stick at `greenwich` (Fuente Fuente Opus X OXO Oro Oscuro Robusto)
