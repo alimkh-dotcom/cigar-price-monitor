@@ -1694,3 +1694,35 @@ compared against 10 retailers and 27 previous Monday Madness runs
 | 3 | Liga Privada Unico Serie Ratzilla [Box of 10] | $197.50 → **$128.38** | $12.84 | -35% on-site ($197.50 → $128.38, compare_at); -32% vs $18.79/stick at tccigar (in stock); also discounted on 2026-11-23 at $17.78 |
 | 4 | Liga Privada Unico Serie Dirty Rat [Box of 12] | $220.00 → **$143.00** | $11.92 | -35% on-site ($220.00 → $143.00, compare_at); -31% vs $17.33/stick at tccigar (in stock); also discounted on 2026-11-23 at $16.50 |
 | 5 | Liga Privada T52 Flying Pig [Box of 12] | $240.00 → **$156.00** | $13.00 | -35% on-site ($240.00 → $156.00, compare_at); -29% vs $18.33/stick at cigarsdirect (in stock); also discounted on 2026-11-23 at $18.00 |
+
+
+---
+
+# Monday Madness — 2026-12-07
+48 variants marked down on-site · these revert within ~24h
+compared against 10 retailers and 28 previous Monday Madness runs
+
+## Top 10 picks · $1,913.26 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | OpusX OXO Oro Oscuro Robusto [5 Pack] | $210.00 → **$157.50** | $31.50 | -25% on-site ($210.00 → $157.50, compare_at); -25% vs $42.00/stick at greenwich (in stock); also discounted on 2026-11-03 at $48.66 |
+| 2 | OpusX 20th Anniversary Father and Son [5 Pack] | $335.00 → **$237.85** | $47.57 | -29% on-site ($335.00 → $237.85, compare_at); -37% vs $76.00/stick at greenwich (in stock); also discounted on 2026-11-03 at $53.60 |
+| 3 | Alma Fuerte Nestor IV Toro [Box of 10] | $235.00 → **$141.00** | $14.10 | -40% on-site ($235.00 → $141.00, compare_at); -27% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-09-29 at $15.28 |
+| 4 | OpusX 20th Anniversary Power of The Dream [5 Pack] | $350.00 → **$255.50** | $51.10 | -27% on-site ($350.00 → $255.50, compare_at); -33% vs $76.20/stick at greenwich (in stock); also discounted on 2026-11-03 at $56.00 |
+| 5 | Liga Privada 10 Aniversario LE Toro [Box of 10] | $207.50 → **$134.88** | $13.49 | -35% on-site ($207.50 → $134.88, compare_at); -32% vs $19.70/stick at tccigar (in stock); first time discounted |
+| 6 | OpusX Forbidden X Deseos D'amor [5 Pack] | $310.00 → **$232.50** | $46.50 | -25% on-site ($310.00 → $232.50, compare_at); -37% vs $74.00/stick at greenwich (in stock); first time discounted |
+| 7 | OpusX Forbidden X Pasion D'amor [5 Pack] | $337.50 → **$253.13** | $50.63 | -25% on-site ($337.50 → $253.13, compare_at); -32% vs $75.00/stick at greenwich (in stock); also discounted on 2026-11-03 at $54.00 |
+| 8 | Liga Privada No.9 Toro [Box of 24] | $438.00 → **$284.70** | $11.86 | -35% on-site ($438.00 → $284.70, compare_at); -28% vs $16.54/stick at sunofagun (in stock); first time discounted |
+| 9 | Alma del Fuego Flama [Box 10] | $187.00 → **$112.20** | $11.22 | -40% on-site ($187.00 → $112.20, compare_at); -36% vs $17.59/stick at tccigar (in stock); first time discounted |
+| 10 | illusione OneOff Black Robusto [Box of 10] | $160.00 → **$104.00** | $10.40 | -35% on-site ($160.00 → $104.00, compare_at); -34% vs $15.65/stick at luxurycigar (in stock); also discounted on 2026-10-27 at $11.20 |
+
+## Top 5 picks · $926.73 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | OpusX OXO Oro Oscuro Robusto [5 Pack] | $210.00 → **$157.50** | $31.50 | -25% on-site ($210.00 → $157.50, compare_at); -25% vs $42.00/stick at greenwich (in stock); also discounted on 2026-11-03 at $48.66 |
+| 2 | OpusX 20th Anniversary Father and Son [5 Pack] | $335.00 → **$237.85** | $47.57 | -29% on-site ($335.00 → $237.85, compare_at); -37% vs $76.00/stick at greenwich (in stock); also discounted on 2026-11-03 at $53.60 |
+| 3 | Alma Fuerte Nestor IV Toro [Box of 10] | $235.00 → **$141.00** | $14.10 | -40% on-site ($235.00 → $141.00, compare_at); -27% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-09-29 at $15.28 |
+| 4 | OpusX 20th Anniversary Power of The Dream [5 Pack] | $350.00 → **$255.50** | $51.10 | -27% on-site ($350.00 → $255.50, compare_at); -33% vs $76.20/stick at greenwich (in stock); also discounted on 2026-11-03 at $56.00 |
+| 5 | Liga Privada 10 Aniversario LE Toro [Box of 10] | $207.50 → **$134.88** | $13.49 | -35% on-site ($207.50 → $134.88, compare_at); -32% vs $19.70/stick at tccigar (in stock); first time discounted |
