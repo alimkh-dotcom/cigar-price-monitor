@@ -5333,3 +5333,16 @@ previous run 2026-12-06T22:02:07+00:00 · 36,450 variants tracked
 - `tobaccoreserve` Rocky Patel A.L.R. Second Edition Toro [Single cigar] = $18.00/stick — $18.00
 - `tobaccoreserve` Oliva Serie V Box-Pressed Figurado [Single cigar] = $18.00/stick — $18.00
 - `tobaccoreserve` Ashton Heritage Puro Sol Double Corona [Single cigar] = $18.00/stick — $18.00
+
+
+---
+
+# Cigar price monitor — 2026-12-07T12:02:05+00:00
+previous run 2026-12-07T00:02:05+00:00 · 36,455 variants tracked
+
+## New products  (5)
+- `tobaccoreserve` God of Fire Series B Double Robusto Tubo 2022 Edition - Aged 4 Years (Cigars Rolled 2019) Box of 8 [Default Title] — $295.00
+- `tobaccoreserve` Opus X Lost City 5-Cigar Sampler – 2024 Edition (Aged 2 Years) [5-Cigar Sampler] = $49.00/stick — $245.00 _(out of stock)_
+- `tobaccoreserve` Arturo Fuente Don Carlos Edición de Aniversario 5-Cigar Sampler (2024 Edition) [5-Cigar Sampler] = $45.00/stick — $225.00 _(out of stock)_
+- `tobaccoreserve` Arturo Fuente Don Carlos Edición de Aniversario 5-Cigar Sampler (2022 Edition) [5-Cigar Sampler] = $45.00/stick — $225.00 _(out of stock)_
+- `tobaccoreserve` Arturo Fuente Don Carlos Edición de Aniversario 5-Cigar Sampler (2025 Edition) [5-Cigar Sampler] = $45.00/stick — $225.00 _(out of stock)_
