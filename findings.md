@@ -5307,3 +5307,29 @@ previous run 2026-12-06T12:02:06+00:00 · 36,444 variants tracked
 - **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Magnum O Default Title — $65.00
 - **OpusX** — price cut 13% from $77.90: `tobaccoreserve` Fuente Fuente Opus X The Lost City Carlito's A / Single — $68.00
 - **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Tiger Shark Default Title — $67.50
+
+
+---
+
+# Cigar price monitor — 2026-12-07T00:02:05+00:00
+previous run 2026-12-06T22:02:07+00:00 · 36,450 variants tracked
+
+## ⚑ Standing watch  (3)
+- **OpusX** — GONE from the catalogue (was $175.00): `tampa` FFOX OXO Oscuro Sampler X 
+- **OpusX** — NEW listing: `tampa` FFOX OXO Oscuro Sampler XI  — $180.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente OpusX ForbiddenX 13 Amor Sensual Single cigar = $55.00/stick — $55.00
+
+## New products  (13)
+- `tampa` Arturo Fuente Flor Fina 8-5-8 Sun Grown [Box of 25] = $8.68/stick — $216.95
+- `tampa` FFOX OXO Oscuro Sampler XI [] — $180.00
+- `tampa` AF Don Carlos Aniversario Sangre de Toro Sampler II [] — $148.00
+- `tobaccoreserve` Fuente Fuente OpusX ForbiddenX 13 Amor Sensual [Single cigar] = $55.00/stick — $55.00
+- `tampa` Arturo Fuente Flor Fina 8-5-8 Sun Grown [Pack of 5] = $9.98/stick — $49.90
+- `tobaccoreserve` Padrón Black #600 Maduro [Single cigar] = $27.50/stick — $27.50
+- `tobaccoreserve` My Father García y García Robusto Deluxe [Single cigar] = $25.00/stick — $25.00
+- `tobaccoreserve` Tatuaje Smashed Pumpkin Tuxtla [Single cigar] = $24.00/stick — $24.00
+- `tobaccoreserve` Diamond Crown Maximus Toro No. 4 [Single cigar] = $24.00/stick — $24.00
+- `tobaccoreserve` Plasencia Alma del Fuego Candente [Single cigar] = $20.00/stick — $20.00
+- `tobaccoreserve` Rocky Patel A.L.R. Second Edition Toro [Single cigar] = $18.00/stick — $18.00
+- `tobaccoreserve` Oliva Serie V Box-Pressed Figurado [Single cigar] = $18.00/stick — $18.00
+- `tobaccoreserve` Ashton Heritage Puro Sol Double Corona [Single cigar] = $18.00/stick — $18.00
