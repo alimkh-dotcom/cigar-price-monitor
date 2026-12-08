@@ -5521,3 +5521,87 @@ previous run 2026-12-08T00:02:07+00:00 · 36,505 variants tracked
 - `sunofagun` Arturo Fuente Opus X Angel's Share Reserva d'Chateau Tin of 3 [Bold (medium–full)] — $214.08 _(out of stock)_
 - `sunofagun` Arturo Fuente Opus X Oro Oscuro Reserva d'Chateau Tin of 3 [Bold (medium–full)] — $214.08 _(out of stock)_
 - `sunofagun` Arturo Fuente Opus X Oro Oscuro PerfecXion X Tin of 3 [Bold (medium–full)] — $208.08
+
+
+---
+
+# Cigar price monitor — 2026-12-08T22:01:59+00:00
+previous run 2026-12-08T12:02:06+00:00 · 36,525 variants tracked
+
+## ⚑ Standing watch  (8)
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Forbidden X Maduro — Single Cigar Churchill Maduro — $85.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Forbidden X Maduro — Single Cigar Toro Maduro — $85.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Super Belicoso Default Title — $75.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X 888 Especiale Natural Default Title — $75.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Lancero Default Title — $75.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Piramide 56 Especiale Default Title — $75.00
+- **OpusX** — back IN STOCK: `cigarsdirect` OpusX Society La Edicion De La Sociedad Toro Box of 20 = $100.00/stick — $2,000.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X BBMF Natural Pack Default Title — $160.00
+
+## Price drops ≥20%  (38)
+- **40%** **BIG** `iheart` The Oscar Maduro Toro [Box of 11] = $9.56/stick — $175.34 → **$105.20**
+- **40%** **BIG** `iheart` The Oscar Maduro Sixty [Box of 11] = $10.38/stick — $190.30 → **$114.18**
+- **40%** **BIG** `iheart` M81 Robusto [Box of 20] = $6.00/stick — $200.00 → **$120.00**
+- **40%** **BIG** `iheart` M81 Corona Doble [Box of 20] = $6.60/stick — $220.00 → **$132.00**
+- **40%** **BIG** `iheart` M81 Corona [Box of 20] = $5.85/stick — $195.00 → **$117.00**
+- **40%** **BIG** `iheart` The Oscar Connecticut Robusto [Box of 11] = $8.40/stick — $153.95 → **$92.37**
+- **40%** **BIG** `iheart` The Oscar Habano Sixty [Box of 11] = $9.89/stick — $181.28 → **$108.77**
+- **40%** **BIG** `iheart` The Oscar Habano Toro [Box of 11] = $9.11/stick — $166.98 → **$100.19**
+- **40%** **BIG** `iheart` The Oscar Maduro Robusto [Box of 11] = $8.35/stick — $153.01 → **$91.81**
+- **38%** **BIG** `iheart` AJ Fernandez Dias de Gloria Brazil Robusto [Box of 20] = $7.25/stick — $232.00 → **$145.00**
+- **38%** **BIG** `iheart` AJ Fernandez Dias de Gloria Brazil Corona [Box of 20] = $7.00/stick — $224.00 → **$140.00**
+- **38%** **BIG** `iheart` AJ Fernandez Dias de Gloria Brazil Figurado [Box of 20] = $7.75/stick — $248.00 → **$155.00**
+- **38%** **BIG** `iheart` Caldwell Long Live the Queen Ace of Hearts [Box of 10] = $11.00/stick — $176.00 → **$110.00**
+- **38%** **BIG** `iheart` Oliva Serie V Torpedo [Box of 24] = $7.60/stick — $292.00 → **$182.50**
+- **38%** **BIG** `iheart` Oliva Serie V Special Figurado [Box of 24] = $8.85/stick — $340.00 → **$212.50**
+- **38%** **BIG** `iheart` Lost & Found 22 Minutes to Midnight Connecticut Radiante Corona Deluxe [Box 20] = $9.00/stick — $288.00 → **$180.00**
+- **38%** **BIG** `iheart` The King Is Dead Diamond Girl [Box 24] = $7.08/stick — $272.00 → **$170.00**
+- **38%** **BIG** `iheart` Lost & Found 22 Minutes to Midnight Habano de Oro Corona Deluxe [Box 20] = $8.00/stick — $256.00 → **$160.00**
+- **38%** **BIG** `iheart` Lost & Found 22 Minutes to Midnight Criollo Classico Corona Extra [Box 20] = $8.00/stick — $256.00 → **$160.00**
+- **38%** **BIG** `iheart` Lost & Found 22 Minutes to Midnight Connecticut Radiante Toro [Box 20] = $9.25/stick — $296.00 → **$185.00**
+- **38%** **BIG** `iheart` The King Is Dead Toro [Box 24] = $6.77/stick — $260.00 → **$162.50**
+- **38%** **BIG** `iheart` The King Is Dead The Last Payday [Box 24] = $6.79/stick — $260.80 → **$163.00**
+- **38%** **BIG** `iheart` Long Live The King My Style Is Jalapeno [Box of 24] = $6.46/stick — $248.00 → **$155.00**
+- **37%** **BIG** `iheart` Oliva Serie G Special G [Box of 25] = $4.44/stick — $177.56 → **$110.98**
+- **37%** **BIG** `iheart` Caldwell Long Live the Queen Maduro Queen's Chalice [Box of 10] = $9.19/stick — $147.00 → **$91.88**
+- **31%** `iheart` Oliva Serie V Melanio Torpedo [Box of 10] = $11.22/stick — $163.26 → **$112.24**
+- **31%** `iheart` AJ Fernandez New World Decenio Gordo [Box of 20] = $8.25/stick — $240.00 → **$165.00**
+- **31%** `iheart` Eastern Standard The Cypress Room [Box of 24] = $9.62/stick — $336.00 → **$231.00**
+- **31%** `iheart` Midnight Express Toro [Box of 20] = $7.01/stick — $204.00 → **$140.25**
+- **31%** `iheart` Midnight Express Piramide [Box of 20] = $7.62/stick — $221.60 → **$152.35**
+- **31%** `iheart` Long Live The King Mad MoFo Maduro Magnums [Box of 10] = $8.80/stick — $128.00 → **$88.00**
+- **25%** `iheart` Oliva Serie G Churchill [Box of 25] = $4.03/stick — $134.36 → **$100.77**
+- **25%** `iheart` Eastern Standard Sungrown Robusto - Discontinued [Box of 20] = $7.08/stick — $188.80 → **$141.60**
+- **25%** `iheart` Eastern Standard Sungrown Toro Extra - Discontinued [Box of 20] = $7.98/stick — $212.80 → **$159.60**
+- **25%** `iheart` Oliva Master Blends 3 Torpedo [Box of 20] = $7.98/stick — $212.76 → **$159.57**
+- **25%** `iheart` Oliva Serie G Robusto [Box of 25] = $3.79/stick — $126.36 → **$94.77**
+- **25%** `iheart` Oliva Serie G Double Robusto [Box of 25] = $4.41/stick — $147.16 → **$110.37**
+- **25%** `iheart` Eastern Standard Sungrown Magnum - Discontinued [Box of 20] = $6.00/stick — $160.00 → **$120.00**
+
+## New products  (18)
+- `cigarsdirect` La Flor Dominicana Cameroon Lancero [Box of 20] = $13.68/stick — $273.60 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Mojitos [Pack of 100] = $2.13/stick — $212.67
+- `cigarsdirect` La Flor Dominicana Daiquiri Natural [Pack of 100] = $1.77/stick — $177.30
+- `cigarsdirect` La Flor Dominicana Daiquiri Maduro [Pack of 100] = $1.77/stick — $177.30
+- `cigarsdirect` La Flor Dominicana Cameroon Cabinet No.3 [Box of 24] = $6.84/stick — $164.16 _(out of stock)_
+- `tobaccoreserve` Opus X BBMF Natural Pack [Default Title] — $160.00
+- `cigarsdirect` La Flor Dominicana Carajos Oscuro [30 Cigarillos] = $3.93/stick — $117.90
+- `cigarsdirect` La Flor Dominicana Carajos Maduro [30 Cigarillos] = $3.93/stick — $117.90 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Carajos Natural [30 Cigarillos] = $3.93/stick — $117.90
+- `cigarsdirect` La Flor Dominicana Daiquiri Maduro [Box of 24] = $1.97/stick — $47.30
+- `cigarsdirect` La Flor Dominicana Carajos Oscuro [Tin of 6] = $4.37/stick — $26.20 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Carajos Maduro [Tin of 6] = $4.37/stick — $26.20 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Carajos Natural [Tin of 6] = $4.37/stick — $26.20 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Mojitos [Tin of 10] = $2.36/stick — $23.64 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Daiquiri Natural [Tin of 10] = $1.97/stick — $19.70 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Daiquiri Maduro [Tin of 10] = $1.97/stick — $19.70 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Cameroon Lancero [1 Cigar] = $15.20/stick — $15.20 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana Cameroon Cabinet No.3 [1 Cigar] = $7.60/stick — $7.60 _(out of stock)_
+
+## Cheaper than the same cigar elsewhere  (6) — _unverified, check the vitola_
+- **57% under** `iheart` Oliva Serie G Double Robusto [Box of 25] = $4.41/stick vs $10.20/stick at `cigarsdirect` (Oliva Serie O Maduro Double Robusto)
+- **44% under** `iheart` AJ Fernandez Dias de Gloria Brazil Robusto [Box of 20] = $7.25/stick vs $13.05/stick at `cigarsdirect` (AJ Fernandez Dias de Gloria Brazil Robusto)
+- **44% under** `iheart` AJ Fernandez Dias de Gloria Brazil Corona [Box of 20] = $7.00/stick vs $12.60/stick at `cigarsdirect` (AJ Fernandez Dias de Gloria Brazil Corona)
+- **44% under** `iheart` AJ Fernandez Dias de Gloria Brazil Figurado [Box of 20] = $7.75/stick vs $13.95/stick at `cigarsdirect` (AJ Fernandez Dias de Gloria Brazil Figurado)
+- **41% under** `iheart` Oliva Master Blends 3 Torpedo [Box of 20] = $7.98/stick vs $13.45/stick at `sunofagun` (Oliva Master Blends 3 Torpedo)
+- **29% under** `iheart` Oliva Serie V Melanio Torpedo [Box of 10] = $11.22/stick vs $15.89/stick at `cigarsdirect` (Oliva Serie V Melanio Torpedo)
