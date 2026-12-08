@@ -5457,3 +5457,18 @@ previous run 2026-12-07T12:02:05+00:00 · 36,485 variants tracked
 - **28% under** `iheart` Liga Privada No.9 Toro [Box of 24] = $11.86/stick vs $16.54/stick at `sunofagun` (Liga Privada No. 9 Toro)
 - **27% under** `iheart` OpusX Forbidden X Amor Sensual [5 Pack] = $54.75/stick vs $75.00/stick at `greenwich` (Fuente Fuente Opus X Forbidden X Amor Sensual)
 - **25% under** `iheart` OpusX OXO Oro Oscuro Robusto [5 Pack] = $31.50/stick vs $42.00/stick at `greenwich` (Fuente Fuente Opus X OXO Oro Oscuro Robusto)
+
+
+---
+
+# Cigar price monitor — 2026-12-08T00:02:07+00:00
+previous run 2026-12-07T22:02:02+00:00 · 36,486 variants tracked
+
+## Price drops ≥20%  (4)
+- **23%** `gtcigars` Drew Estate Factory Smokes 5PK [Sweet / Robusto] — $12.99 → **$9.99**
+- **23%** `gtcigars` Drew Estate Factory Smokes 5PK [Sun Grown / Robusto] — $12.99 → **$9.99**
+- **23%** `gtcigars` Drew Estate Factory Smokes 5PK [Maduro / Robusto] — $12.99 → **$9.99**
+- **23%** `gtcigars` Drew Estate Factory Smokes 5PK [Connecticut Shade / Robusto] — $12.99 → **$9.99**
+
+## New products  (1)
+- `gtcigars` H Upmann 1844 Fresh Pack Sampler [Default Title] — $25.99
