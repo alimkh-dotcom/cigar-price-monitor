@@ -5472,3 +5472,52 @@ previous run 2026-12-07T22:02:02+00:00 · 36,486 variants tracked
 
 ## New products  (1)
 - `gtcigars` H Upmann 1844 Fresh Pack Sampler [Default Title] — $25.99
+
+
+---
+
+# Cigar price monitor — 2026-12-08T12:02:06+00:00
+previous run 2026-12-08T00:02:07+00:00 · 36,505 variants tracked
+
+## ⚑ Standing watch  (18)
+- **OpusX** — back IN STOCK: `tccigar` Arturo Fuente Opus X 25th Aniversario Tributo Single Cigar = $75.00/stick — $75.00
+- **OpusX** — back IN STOCK: `tccigar` Arturo Fuente Opus X 25th Anniversary La Familia Perfecto Single Cigar = $125.00/stick — $125.00
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X 25th Anniversary PerfecXion X Default Title — $143.00
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X 25th Anniversary Reserva d’Chateau Default Title — $150.00
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X 25th Anniversary Robusto Default Title — $130.00
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X Oro Oscuro PerfecXion X Tin of 3 Bold (medium–full) — $208.08
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Oro Oscuro PerfecXion X Tin of 3 Smooth (mild–medium) — $205.12
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X Oro Oscuro Robusto Tin of 3 Bold (medium–full) — $202.08
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X Oro Oscuro Robusto Tin of 3 Smooth (mild–medium) — $199.12
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X Reserva d'Chateau Tin of 3 Bold (medium–full) — $214.08
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X Reserva d'Chateau Tin of 3 Smooth (mild–medium) — $211.12
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Piramide Box of 10 = $47.00/stick — $470.00
+- **OpusX** — NEW listing: `greenwich` Fuente Opus X Opus22 Holy Trinity Ultimate Bundle 3-Box Set (57-Cigars) — $3,046.50
+- **OpusX Heaven & Earth** — NEW listing: `sunofagun` Arturo Fuente Opus X Angel's Share PerfecXion X Tin of 3 Bold (medium–full) — $208.08
+- **OpusX Heaven & Earth** — NEW listing: `sunofagun` Arturo Fuente Opus X Angel's Share PerfecXion X Tin of 3 Smooth (mild–medium) — $205.12
+- **OpusX Heaven & Earth** — NEW listing: `sunofagun` Arturo Fuente Opus X Angel's Share Robusto Tin of 3 Bold (medium–full) — $202.08
+- **OpusX Heaven & Earth** — NEW listing: `sunofagun` Arturo Fuente Opus X Angel's Share Robusto Tin of 3 Smooth (mild–medium) — $199.12
+- **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Fuente Opus X Opus6 Limited Edition Box of 6 (Yellow) = $65.83/stick — $395.00
+
+## New products  (16)
+- `greenwich` Fuente Opus X Opus22 Holy Trinity Ultimate Bundle [3-Box Set (57-Cigars)] — $3,046.50
+- `greenwich` La Aroma de Cuba Small Batch 2026 [Box of 24] = $25.00/stick — $600.00
+- `sunofagun` Arturo Fuente Opus X Reserva d'Chateau Tin of 3 [Bold (medium–full)] — $214.08
+- `sunofagun` Arturo Fuente Opus X Reserva d'Chateau Tin of 3 [Smooth (mild–medium)] — $211.12
+- `sunofagun` Arturo Fuente Opus X Angel's Share PerfecXion X Tin of 3 [Bold (medium–full)] — $208.08
+- `sunofagun` Arturo Fuente Opus X Angel's Share PerfecXion X Tin of 3 [Smooth (mild–medium)] — $205.12
+- `sunofagun` Arturo Fuente Opus X Oro Oscuro Robusto Tin of 3 [Bold (medium–full)] — $202.08
+- `sunofagun` Arturo Fuente Opus X Angel's Share Robusto Tin of 3 [Bold (medium–full)] — $202.08
+- `sunofagun` Arturo Fuente Opus X Oro Oscuro Robusto Tin of 3 [Smooth (mild–medium)] — $199.12
+- `sunofagun` Arturo Fuente Opus X Angel's Share Robusto Tin of 3 [Smooth (mild–medium)] — $199.12
+- `tccigar` Arturo Fuente Opus X 25th Anniversary Reserva d’Chateau [Default Title] — $150.00
+- `tccigar` Arturo Fuente Opus X 25th Anniversary PerfecXion X [Default Title] — $143.00
+- `tccigar` Arturo Fuente Opus X 25th Anniversary Robusto [Default Title] — $130.00
+- `greenwich` Angelenos 5-Cigar Assortment [Assortment of 5] — $79.95
+- `greenwich` La Aroma de Cuba El Jefe Assortment [Box of 5] = $10.00/stick — $50.00
+- `greenwich` La Aroma de Cuba Small Batch 2026 [Single Cigar] = $25.00/stick — $25.00
+
+## New variants on existing products  (3)
+- `sunofagun` Arturo Fuente Opus X Angel's Share Reserva d'Chateau Tin of 3 [Bold (medium–full)] — $214.08 _(out of stock)_
+- `sunofagun` Arturo Fuente Opus X Oro Oscuro Reserva d'Chateau Tin of 3 [Bold (medium–full)] — $214.08 _(out of stock)_
+- `sunofagun` Arturo Fuente Opus X Oro Oscuro PerfecXion X Tin of 3 [Bold (medium–full)] — $208.08
