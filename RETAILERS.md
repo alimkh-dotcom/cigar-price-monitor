@@ -5,8 +5,9 @@ run, so correcting a retailer is a commit here, not a rewrite of the Routine
 prompt. Date every measurement.
 
 The tracked set: **eight Shopify shops** (iheart, tccigar, mrbundles, jackschwartz,
-gtcigars, cigarsdirect, sunofagun, tobaccoreserve) plus luxurycigarclub, Tampa
-Sweethearts and Tobacconist of Greenwich.
+cigarsdirect, sunofagun, tobaccoreserve, cigargod) plus luxurycigarclub, Tampa
+Sweethearts and Tobacconist of Greenwich. gtcigars was dropped 2026-12-09 - see
+"Removed from the set" below.
 
 ## Shipping — check this FIRST when evaluating any shop
 
@@ -19,9 +20,9 @@ exclusions, read 2026-11-24:
 | iheart | Utah, Hawaii (and P.O. boxes) |
 | tccigar | Alaska, Hawaii, Maine, South Dakota, Utah, Washington, Wisconsin |
 | mrbundles | Hawaii |
-| gtcigars | Utah, Hawaii |
 | Tampa Sweethearts | Hawaii, Puerto Rico, South Dakota, Utah |
 | sunofagun | nothing published; has a "Cigars Shipped to New York City" page |
+| cigargod | nothing published; Ali confirmed NY himself 2026-12-09 |
 | jackschwartz, cigarsdirect, tobaccoreserve | nothing published found |
 
 **None of them exclude New York.** The policy pages are often silent, so silence
@@ -303,6 +304,28 @@ Three quirks, all found during the evaluation:
   trap. `BUNDLE` catches `combo` and `sampler`, so these are excluded from
   matching - never quote a per-stick figure off one. Same shape as sunofagun's
   Black Pink pack.
+
+## Removed from the set
+
+**gtcigars - dropped 2026-12-09.** Not for lack of inventory: it listed 153
+products in Ali's brands, 104 of them in stock. It was dropped because **almost
+none of them could be priced per stick.** Its variant label is the vitola with
+no count - `Plasencia Alma Del Campo` / `Tribu (5" X 50)` at $166.99, plainly a
+box but of unknown size - and `product_type` is empty, so neither filter nor
+count has anything to read. Only 27% of its variants carry a count anywhere, and
+effectively none in Ali's brands.
+
+Measured on the 2026-12-09 snapshot: of **2,627 rows scraped, 18 survived** the
+count filter (0.7%), 13 in stock, and it was cheapest on **2** comparable lines
+in the whole set. Every other shop contributed hundreds to thousands. It also
+matched **zero** standing-watch patterns - no Rare Pink, OpusX, Heaven & Earth,
+Padrón or God of Fire - so dropping it cannot cost a restock alert.
+
+This is the same structural fault that disqualified oxfordcigarcompany, and
+worse: keeping one while rejecting the other would have been inconsistent.
+Re-adding is one line in `sites.json` if gtcigars ever publishes stick counts.
+The dormant `CIGAR_ONLY` / `variant_qty` machinery in `monitor.py` stays put for
+that case and for parkplaza.
 
 ## Evaluated and rejected, 2026-12
 
