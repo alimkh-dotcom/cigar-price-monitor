@@ -5605,3 +5605,12 @@ previous run 2026-12-08T12:02:06+00:00 · 36,525 variants tracked
 - **44% under** `iheart` AJ Fernandez Dias de Gloria Brazil Figurado [Box of 20] = $7.75/stick vs $13.95/stick at `cigarsdirect` (AJ Fernandez Dias de Gloria Brazil Figurado)
 - **41% under** `iheart` Oliva Master Blends 3 Torpedo [Box of 20] = $7.98/stick vs $13.45/stick at `sunofagun` (Oliva Master Blends 3 Torpedo)
 - **29% under** `iheart` Oliva Serie V Melanio Torpedo [Box of 10] = $11.22/stick vs $15.89/stick at `cigarsdirect` (Oliva Serie V Melanio Torpedo)
+
+
+---
+
+# Cigar price monitor — 2026-12-09T00:02:04+00:00
+previous run 2026-12-08T22:01:59+00:00 · 36,526 variants tracked
+
+## New products  (1)
+- `tobaccoreserve` Tobacco Reserve x Mr. Tobacco Christmas Party [Default Title] — $55.00
