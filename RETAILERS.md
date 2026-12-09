@@ -271,3 +271,45 @@ banner says "exclusions apply" without listing them, an allocated or
 distributor-controlled brand (God of Fire/Prometheus, Opus X Lost City, Heaven
 & Earth) is the likeliest exclusion. Quote those at shelf price and name the
 risk, rather than assuming the site-wide percentage.
+
+## cigargod.com — added 2026-12-09
+
+Shopify, 1,738 products / 3,470 variants, 17% in stock. **Ships to NY** (confirmed
+by Ali; their published policy says nothing about destinations, so this rests on
+his word, not a page).
+
+**Added for concentration, not price.** 645 of its 1,738 products match the
+INTEREST regex - **37%**, the best of any candidate since tobaccoreserve and far
+above pyramidcigars (6.5%) or oxfordcigarcompany (12%). OpusX 341 products / 56
+in-stock variants, Padrón 58/73, God of Fire 44/21, Hemingway 24/37, Rare &
+Black Pink 21/7. On price it is **median 1.068x the field, cheaper on 26%** - it
+will rarely win a recommendation outright, same bargain as tobaccoreserve.
+
+Three quirks, all found during the evaluation:
+
+- **`product_type` is empty on every product**, so `NONCIGAR_TYPE` filters nothing
+  here. The `NONCIGAR` title regex handles it: of 167 accessory-looking products
+  it catches 150, and the rest are cigars (Punch, Viaje PHAT, Lost and Found)
+  that only a sloppier test regex flags. No `CIGAR_ONLY` whitelist needed.
+- **It writes "Casa Cub." where everyone else writes "Casa Cuba."** `cub` and
+  `cuba` are different tokens, so its Casa Cuba stock never matched the 80 Casa
+  Cuba listings already in the set, and the line read as sole-source when it is
+  not. `SYN` now folds `cub -> cuba`.
+- **Combo trap.** "Rare Pink & Legendary Sampler Combos" is a Rare Pink 5-count
+  box paired with a *separate* 5-cigar sampler - **10 cigars, not 5** - and the
+  variant title names only the Rare Pink size, never the sampler. Read naively it
+  prices Rare Pink at $48/stick when the combo is $24/stick across ten. Its
+  "OpusX 25th Green Tin & Short Story Maduro Combo" at $12/stick is the same
+  trap. `BUNDLE` catches `combo` and `sampler`, so these are excluded from
+  matching - never quote a per-stick figure off one. Same shape as sunofagun's
+  Black Pink pack.
+
+## Evaluated and rejected, 2026-12
+
+| shop | why not |
+|---|---|
+| **coronacigar.com** | Cloudflare managed challenge - `monitor.CHALLENGE` fires on `challenge-platform` + `cType`. Blocked like CigarPage, JR and Regency. Do not retry. |
+| **2guyscigars.com** | Custom platform on nginx; no Shopify `products.json`, no Woo Store API. Needs a bespoke HTML crawler. robots.txt allows general crawling (its `Disallow: /` lines target named SEO bots); only `/store/filtered/` is off limits. |
+| **pleasantsmoke.com** | Magento, 2,673 products, flat product URLs, no JSON endpoint - bespoke crawler again. Shipping is the best of the rejects: excludes only military addresses, no states. The one to revisit if a crawler is ever worth building. |
+| **pyramidcigars.com** | Shopify and easy to add, but only 6.5% of 4,961 products are Ali's brands, median **1.000x** the field, allocated lines out (OpusX 1 in-stock variant, Pink and Heaven & Earth zero), God of Fire well above market (KKP $53.95 vs the $39.89 he paid). Its sole-source depth is budget Fuente in boxes of 25-50. Plasencia is its one real edge (~0.81x) - worth a manual look, not a slot. |
+| **oxfordcigarcompany.com** | WooCommerce, 2,386 products but **17% in stock** (verified honest at variation level), median **1.150x**, zero God of Fire carried, zero in-stock OpusX or Ashton, 1 of 87 Padróns. Structural blocker: boxes are labelled `Box – <vitola>` with **no stick count anywhere** - 75 of 77 unparseable labels - so ~63% of its relevant inventory cannot be normalised per-stick without a hand-maintained box-count table. Shipping is explicit and fine (excludes only UT, SD, MA). |

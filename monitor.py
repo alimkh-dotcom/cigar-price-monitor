@@ -118,7 +118,10 @@ STOP = {"the","of","by","cigar","cigars","and","le","natural","maduro","edicion"
         "serie","series","discontinued","original","release","box","pack","packs",
         "single","singles","tin","tins","boxes","bundle","count","each","boat",
         "cabinet","chest","case","sampler","pk"}
-SYN = {"af":"arturo","opus":"opusx","ffox":"opusx","x":"","no":"","number":""}
+SYN = {"af":"arturo","opus":"opusx","ffox":"opusx","x":"","no":"","number":"",
+       # cigargod writes "Casa Cub. Doble Cuatro"; everyone else "Casa Cuba".
+       # Without this the 80 Casa Cuba listings in the set never match it.
+       "cub":"cuba"}
 # Words naming the HOUSE, not the cigar. Shops disagree about these on the same
 # stick: iheart sells "Rare Pink Vintage 1960's Short Story" where everyone else
 # sells "Arturo Fuente Rare Pink Short Story". Jaccard on the full titles is 0.50
