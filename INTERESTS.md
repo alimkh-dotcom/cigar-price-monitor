@@ -59,31 +59,33 @@ selection), Late Hour Belicoso $12.40 (iheart), Aniversario Entreacto $14.40
 Davidoff list is thin (7 products). Point him at cigarsdirect / iheart /
 jackschwartz for singles.
 
-### God of Fire, one of each line (started 2026-11-17)
-Six blends: Serie B, By Don Carlos, By Carlito, Serie Aniversario (the 10th
-Anniversary series), KKP Never Back Down, KKP Special Reserve.
+### God of Fire, one of each line — DONE 2026-11-27
 
-**No sampler anywhere covers all six** — checked against the brand's own
-assortment page and the open web on 2026-11-17. KKP is the premium tier and is
-always boxed apart from the four core lines.
+Closed. He bought all six blends as singles from sunofagun in one order, at
+their Black Friday 30%: by Don Carlos Robusto **$20.30**, Serie B Robusto
+**$21.00**, Serie Aniversario 60 **$22.40**, by Carlito Double Robusto
+**$22.40**, KKP Special Reserve Gran Toro 56 **$39.89**, KKP Never Back Down
+Gran Toro 56 **$39.89** — $165.88 the lot, free shipping.
 
-His plan, confirmed 2026-11-17:
-- **Regency Cigar "God of Fire Sampler", $92.00** — Carlito Churchill 7x48,
-  Don Carlos Toro 6x50, Serie B Double Robusto 5 3/4x52, Aniversario 56
-  6 1/2x56. Four of the six lines. Ali verified this himself; it is NOT
-  scrapeable (regencycigar.com is behind a Cloudflare managed challenge, which
-  covers even /robots.txt — do not attempt it, same as CigarPage and JR).
-- **tobaccoreserve**, the two KKP lines at $49.50 each.
+cigarsdirect looked cheaper on the four core lines until it turned out to
+exclude God of Fire from its sale, which is why the order went to sunofagun.
 
-**$92 for four lines is the benchmark.** Report any God of Fire sampler that
-spans four or more lines AND beats $23/stick, and any KKP single under $49.50.
-Two known traps: Greenwich's "Tour of God of Fire 10-Cigar Sampler" at $284.75
-covers only three lines despite the name, and Cuenca's KKP Never Back Down &
-Special Reserve Sampler is $269 against $99.00 for those two as singles.
+**The hunt is over, so stop reporting samplers.** Coverage is solved; what
+matters now is restocking whichever line he likes. The standing rule:
 
-If a line lands well and he wants depth later: Greenwich has the Serie B
-5-Cigar Assortment at $134.85 and the Serie Aniversario at $146.00, both under
-cigarsdirect's $142/$173 and the $170/$180 official MSRPs.
+> Report any God of Fire **core-line** (Don Carlos / Carlito / Serie B / Serie
+> Aniversario) 5-pack or box under **$20.00/stick**, and any **KKP** under
+> **$40.00/stick**.
+
+Those sit just under what he actually paid, so the rule stays quiet unless
+something genuinely beats his own basis. Do not report single-line samplers,
+four-line coverage, or anything priced above these floors.
+
+God of Fire stays in the `INTEREST` regex in `promos.py` deliberately. It is
+what accrues the price history in `archive/`, and that history is the only way
+to tell a real low from a dressed-up one when he goes back for a 5-pack of the
+line that wins. Dropping it would leave God of Fire where Davidoff Signature
+1000 was in November — "never recorded", no floor to judge against.
 
 ## Standing watches
 
@@ -169,11 +171,18 @@ and Spiritus and Duendes $41.50 vs $36.99, Dioses and Misticos $46.50 vs $41.99,
 Benditos $48.50 vs $42.99, Sabios $38.00 vs $33.99, Ritos $45.50 vs iheart's
 $40.00. tobaccoreserve has the breadth (46 variants vs 48) but never the price.
 
-**God of Fire -> split.** KKP at tobaccoreserve (flat $49.50 for Gran Toro 56,
-Piramide 58, Toro Extra 54, Diadema 60; $52.50 Diadema 56, $55.00 Diadema 54).
-The four core lines at cigarsdirect. This is the main reason tobaccoreserve is
-in the set: 64 God of Fire variants, all 64 in stock, the best availability
-anywhere in the rotation.
+**God of Fire -> sunofagun first, then tobaccoreserve.** Re-measured 2026-11-27.
+sunofagun was cheapest on all six lines during its Black Friday 30% (core lines
+$20.30-$22.40, KKP $39.89). Off-sale, tobaccoreserve is the KKP source at a flat
+$49.50 (Gran Toro 56, Piramide 58, Toro Extra 54, Diadema 60; $52.50 Diadema 56,
+$55.00 Diadema 54), and it still has the best God of Fire availability in the
+rotation - 64 variants, all in stock, which is the main reason it is in the set.
+
+**Do not route God of Fire to cigarsdirect.** Its shelf prices are the lowest in
+the set on the core four, but it **excludes God of Fire from its sales** - Ali
+confirmed this at checkout on 2026-11-26 during a 25% site-wide event whose
+banner said only "exclusions apply". Quote its God of Fire at shelf, never
+discounted. pyramidcigars is worse again (KKP $53.95-55.00).
 
 **Don Carlos Edicion de Aniversario -> jackschwartz**, $38.50 Robusto / $39.50
 Toro / $39.50 Double Robusto, against tobaccoreserve's $43.00-$44.00. Note
