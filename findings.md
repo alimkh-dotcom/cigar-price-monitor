@@ -5614,3 +5614,109 @@ previous run 2026-12-08T22:01:59+00:00 · 36,526 variants tracked
 
 ## New products  (1)
 - `tobaccoreserve` Tobacco Reserve x Mr. Tobacco Christmas Party [Default Title] — $55.00
+
+
+---
+
+# Cigar price monitor — 2026-12-09T22:01:57+00:00
+previous run 2026-12-09T00:02:04+00:00 · 37,385 variants tracked
+
+## ⚑ Standing watch  (48)
+- **OpusX** — NEW listing: `cigargod` December 2026 Rare OpusX assortment Vol 2 Default Title — $315.00
+- **OpusX** — NEW listing: `cigargod` December 2026 Rare OpusX assortment Vol 3 Comes with OpusX Rexilient Churchill — $310.00
+- **OpusX** — price cut 7% from $70.00: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Double Robusto — $65.00
+- **OpusX** — price cut 11% from $70.00: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Robusto — $62.50
+- **OpusX** — price cut 7% from $70.00: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Toro — $65.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Super Belicoso Default Title — $75.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Lancero Default Title — $75.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Shark Default Title — $75.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Piramide Single = $47.00/stick — $47.00
+- **OpusX** — NEW listing: `greenwich` Fuente Opus X Christmas in Dubai Sampler Vol 1 8-Cigar Sampler = $59.75/stick — $478.00
+- **OpusX** — NEW listing: `greenwich` Fuente Opus X Christmas in Dubai Sampler Vol 2 10-Cigar Sampler = $51.42/stick — $514.20
+- **OpusX** — NEW listing: `greenwich` Fuente Opus X Christmas in Dubai Sampler Vol 3 8-Cigar Sampler = $73.78/stick — $590.20
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City 5 cigar Assortment Default Title — $235.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Carlito's A Box of 10 (To ship early nov) = $77.90/stick — $779.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Double Robusto Tubo Box of 8 = $48.75/stick — $390.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Double Robusto Tubo Single = $48.75/stick — $48.75
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Double Robusto 5 Pack = $46.50/stick — $232.50
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Double Robusto Box of 10 = $46.50/stick — $465.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Double Robusto Single = $46.50/stick — $46.50
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Piramide 5 pack = $47.00/stick — $235.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Piramide Box of 10 = $47.00/stick — $470.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Piramide Single = $47.00/stick — $47.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Robusto Box of 10 = $42.00/stick — $420.00
+- **OpusX** — NEW listing: `cigargod` Opus X Lost City Robusto Single = $42.00/stick — $42.00
+- **OpusX** — NEW listing: `cigargod` Opus X Shark Single = $49.99/stick — $49.99
+- **OpusX** — NEW listing: `cigargod` Opus X Society Cigar (Society La Edicion De La Sociedad) 5 pack = $90.00/stick — $450.00
+- **OpusX** — NEW listing: `cigargod` Opus X Society Cigar (Society La Edicion De La Sociedad) Box of 20 = $90.00/stick — $1,800.00
+- **OpusX** — NEW listing: `cigargod` Opus X Society Cigar (Society La Edicion De La Sociedad) Single = $90.00/stick — $90.00
+- **OpusX** — NEW listing: `cigargod` Opus X Story 2025 release Macassar Ebony — $275.00
+- **OpusX** — NEW listing: `cigargod` OpusX Society Gold & Bullet Box of 12 = $115.00/stick — $1,380.00
+- **OpusX** — NEW listing: `cigargod` OpusX Society Gold & Bullet Empty Box — $115.00
+- **OpusX** — NEW listing: `cigargod` OpusX Society Gold & Bullet Single = $115.00/stick — $115.00
+- **OpusX** — NEW listing: `cigargod` OpusX Society LEATHER BRACELET BLACK Default Title — $575.00
+- **OpusX** — NEW listing: `cigargod` OpusX Society Toast Across America combo Default Title — $500.00
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` Opus 6 2026 Yellow — $395.00
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` Opus X El Escorpion combo OpusX El Escorpion Maduro box of 10 + God of Fire by Don Carlos Robusto Tubo Box of 8 = $105.50/stick — $1,055.00
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth BBMF Natural Single = $90.00/stick — $90.00
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Opus 5 Opus 5 Set — $395.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Serie Heaven & Earth Opus 11 Sampler Preorder — $777.00
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` OpusX Carlito's X Rare Purple Diadema 54 combo Default Title — $1,292.00
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` OpusX Scorpio combo Opus X Scorpio Maduro Box of 10 + God of Fire Series B Gran Toro Box of 10 = $100.30/stick — $1,003.00
+- **Rare Pink** — NEW listing: `cigargod` Arturo Fuente Black Pink & OpusX assortment Default Title — $184.99
+- **Rare Pink** — NEW listing: `cigargod` Arturo Fuente Rare Pink & OpusX assortment Default Title — $317.61
+- **Rare Pink** — NEW listing: `cigargod` OpusX Society Rare Pink Sandwich Default Title — $318.25
+- **Rare Pink** — NEW listing: `cigargod` Rare Pink & Legendary Sampler Combos Rare Pink Happy Ending Box of 5 + God of Fire By Carlito By Don Carlos Box of 5 = $53.00/stick — $265.00
+- **Rare Pink** — NEW listing: `cigargod` Rare Pink & Legendary Sampler Combos Rare Pink Queen of Hearts Box of 5 + God of Fire Aniversario Box of 5 = $58.00/stick — $290.00
+- **Rare Pink** — NEW listing: `cigargod` Rare Pink & Legendary Sampler Combos Rare Pink Short Story Box of 5 + God of Fire Aniversario Box of 5 = $48.00/stick — $240.00
+- **Rare Pink** — NEW listing: `cigargod` Rare Pink & Legendary Sampler Combos Rare Pink Signature Box of 5 + God of Fire By Carlito By Don Carlos Box of 5 = $50.00/stick — $250.00
+
+## Price drops ≥20%  (5)
+- **48%** **BIG** `iheart` Oliva Master Blends 3 Churchill [Box of 20] = $9.50/stick — $366.60 → **$190.00**
+- **33%** `cigarsdirect` Perdomo 30th Anniversary Maduro Churchill [Box of 20] = $13.05/stick — $391.50 → **$261.00**
+- **33%** `cigarsdirect` Perdomo 30th Anniversary Sungrown Churchill [Box of 20] = $13.05/stick — $391.50 → **$261.00**
+- **23%** `iheart` Nicaragua Robusto Tubos [Box of 12] = $16.58/stick — $258.00 → **$199.00**
+- **21%** `iheart` Nicaragua Box Pressed Robusto [Box of 12] = $16.58/stick — $250.80 → **$199.00**
+
+## New products  (3262)
+- `cigargod` THE HEMINGWAY HOUSE OF DREAMS AT THE CHATEAU DE LA FUENTE [Default Title] — $20,000.00 _(out of stock)_
+- `cigargod` 2026 Limited Edition  OpusX Serie “Heaven & Earth”  Purple Rain Big Purple Dream [Default Title] — $12,975.00 _(out of stock)_
+- `cigargod` Opus X 25th Limited Edition [Elie Blue Opus X 25 Humidor with 25  Opus X 25th Anniversary cigars serial #114/225] — $9,250.00 _(out of stock)_
+- `cigargod` Opus X 25th Limited Edition [Elie Blue Opus X 25 Humidor with 25  Opus X 25th Anniversary cigars serial #199/225] — $9,250.00 _(out of stock)_
+- `cigargod` ARTURO FUENTE & PADRON “LEGENDS” COLLABORATION [Box of 40 pre-order (2-3 week lead time)] = $177.88/stick — $7,115.00 _(out of stock)_
+- `cigargod` Arturo Fuente La Gran Fumada The Impossible Box of 13 [Default Title] — $3,199.99 _(out of stock)_
+- `cigargod` Tatuaje My Father La Union Red Edition [Box of 40 + Cutter (expected to ship early November)] = $60.00/stick — $2,400.00 _(out of stock)_
+- `cigargod` Tatuaje My Father La Union [Box of 40 (expected to ship mid August)] = $60.00/stick — $2,400.00 _(out of stock)_
+- `cigargod` Padron 1926 Series 40th Anniversary Chest [Chest of 40 + Fuente Padron Collaboration 1 of each cigar (2 total)] = $57.62/stick — $2,305.00 _(out of stock)_
+- `cigargod` Arturo Fuente La Gran Fumada The Impossible Box of 13 Red edition [Default Title] — $2,299.99 _(out of stock)_
+- `cigargod` Plasencia Ometepe Alma del Fuego [Box of 20] = $100.00/stick — $2,000.00 _(out of stock)_
+- `cigargod` Padron 1926 Series 40th Anniversary Chest [Chest of 40] = $48.75/stick — $1,950.00 _(out of stock)_
+- `cigargod` La Flor Dominicana 30 Years [Humidor chest of 60] = $30.00/stick — $1,800.00 _(out of stock)_
+- `cigargod` Opus X Society Cigar (Society La Edicion De La Sociedad) [Box of 20] = $90.00/stick — $1,800.00
+- `cigargod` Opus 22 2025 Release pre-order [Default Title] — $1,650.00 _(out of stock)_
+- `cigargod` Opus 22 2023 Release [Default Title] — $1,495.00 _(out of stock)_
+- `cigargod` OpusX Carlito's X Rare Purple Diadema 56 combo [OpusX Purple Rain Diademas 56 Box of 10 + God of Fire KKP Special Reserve Gran Toro Box of 10 + Sencillo Platinum Robusto Box of 25] = $139.88/stick — $1,398.75 _(out of stock)_
+- `cigargod` OpusX Society Gold & Bullet [Box of 12] = $115.00/stick — $1,380.00
+- `cigargod` OpusX Carlito's X Rare Purple Diadema 54 combo [Default Title] — $1,292.00
+- `cigargod` Opus 22 2022 Release [Default Title] — $1,275.00 _(out of stock)_
+- `cigargod` OpusX Rare Black Diadema 54 combo [OpusX Rare Black Diadema 54 box of 10 + God of Fire Never Back Down Toro Extra box of 10] = $124.00/stick — $1,240.00 _(out of stock)_
+- `cigargod` Opus X El Escorpion combo [OpusX El Escorpion Natural box of 10 + Angelenos Gran Toro 54 Box of 25] = $124.00/stick — $1,240.00 _(out of stock)_
+- `cigargod` OpusX Rare Black Diadema 56 combo [OpusX Rare Black Diadema 56 box of 10 + Angelenos Double Robusto Box of 25] = $119.50/stick — $1,195.00 _(out of stock)_
+- `cigargod` OpusX Rare Black Diadema 56 combo [OpusX Rare Black Diadema 56 box of 10 + God of Fire KKP Special Reserve Toro Extra] = $117.00/stick — $1,170.00 _(out of stock)_
+- `cigargod` Arturo Fuente Don Carlos 90 Anos Corojo [Box] — $1,170.00 _(out of stock)_
+- `cigargod` Opus X El Escorpion combo [OpusX El Escorpion MADURO box of 10 + Angelenos Toro Box of 25] = $114.62/stick — $1,146.25 _(out of stock)_
+- `cigargod` La Flor Dominicana The Golden Bull [Box of 14] = $78.50/stick — $1,099.00
+- `cigargod` Byron Honorables 21st [Box of 25] = $43.65/stick — $1,091.25 _(out of stock)_
+- `cigargod` Opus X El Escorpion combo [OpusX El Escorpion Natural box of 10 + God of Fire by Don Carlos Double Robusto Tubo Box of 8] = $105.50/stick — $1,055.00 _(out of stock)_
+- `cigargod` Opus X El Escorpion combo [OpusX El Escorpion Maduro box of 10 + God of Fire by Don Carlos Robusto Tubo Box of 8] = $105.50/stick — $1,055.00
+- _…3232 more_
+
+## New variants on existing products  (3)
+- `tobaccoreserve` Opus X Serie Heaven & Earth Opus 11 Sampler [Preorder] — $777.00
+- `iheart` Cojonu 2012 Habano [Box of 21] = $11.70/stick — $245.70
+- `iheart` Cojonu 2012 Broadleaf [Box of 21] = $11.70/stick — $245.70
+
+## Cheaper than the same cigar elsewhere  (3) — _unverified, check the vitola_
+- **32% under** `cigargod` Nub 460 Connecticut [Box of 24] = $5.83/stick vs $8.58/stick at `tccigar` (Nub Connecticut 460)
+- **30% under** `cigargod` Arturo Fuente Flor Fina 8-5-8 Maduro [Single] = $7.60/stick vs $10.79/stick at `sunofagun` (Arturo Fuente Flor Fina 8-5-8 Maduro)
+- **26% under** `iheart` Oliva Master Blends 3 Churchill [Box of 20] = $9.50/stick vs $12.90/stick at `sunofagun` (Oliva Master Blends 3 Churchill)
