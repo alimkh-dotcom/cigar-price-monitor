@@ -26,13 +26,13 @@
   "variant": "Box of 20"
  },
  "AJ Fernandez Dias de Gloria Brazil Robusto": {
-  "fair": 10.48,
+  "fair": 10.49,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-10",
   "price": 145.0,
   "ps": 7.25,
   "q": 20,
-  "ratio": 0.692,
+  "ratio": 0.691,
   "rival": 9.9,
   "saving": 0.267,
   "site": "tccigar",
@@ -52,7 +52,7 @@
   "variant": "Box of 20"
  },
  "AJ Fernandez New World Dorado Figurado": {
-  "fair": 12.75,
+  "fair": 12.77,
   "first_seen": "2026-10-22",
   "last_seen": "2026-12-10",
   "price": 6.7,
@@ -130,39 +130,39 @@
   "variant": "Box 20"
  },
  "M81 Corona Doble": {
-  "fair": 10.35,
+  "fair": 10.27,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-10",
   "price": 132.0,
   "ps": 6.6,
   "q": 20,
-  "ratio": 0.637,
+  "ratio": 0.643,
   "rival": 9.89,
   "saving": 0.333,
   "site": "sunofagun",
   "variant": "Box of 20"
  },
  "Oliva Master Blends 3 Churchill": {
-  "fair": 13.51,
+  "fair": 13.39,
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-10",
   "price": 190.0,
   "ps": 9.5,
   "q": 20,
-  "ratio": 0.703,
+  "ratio": 0.709,
   "rival": 12.9,
   "saving": 0.264,
   "site": "sunofagun",
   "variant": "Box of 20"
  },
  "Oliva Master Blends 3 Torpedo": {
-  "fair": 14.08,
+  "fair": 13.96,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-10",
   "price": 159.57,
   "ps": 7.98,
   "q": 20,
-  "ratio": 0.567,
+  "ratio": 0.571,
   "rival": 13.45,
   "saving": 0.407,
   "site": "sunofagun",
@@ -193,6 +193,19 @@
   "saving": 0.294,
   "site": "cigarsdirect",
   "variant": "Box of 10"
+ },
+ "Quorum Maduro Churchill": {
+  "fair": 3.49,
+  "first_seen": "2026-12-10",
+  "last_seen": "2026-12-10",
+  "price": 48.0,
+  "ps": 2.4,
+  "q": 20,
+  "ratio": 0.687,
+  "rival": 3.38,
+  "saving": 0.289,
+  "site": "tampasweet",
+  "variant": "Box of 20"
  },
  "Rocky Patel Hamlet 2020 Robusto": {
   "fair": 13.59,
@@ -234,13 +247,13 @@
   "variant": "Box of 20"
  },
  "Signature Maduro Belicoso": {
-  "fair": 18.95,
+  "fair": 18.79,
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-10",
   "price": 243.0,
   "ps": 12.15,
   "q": 20,
-  "ratio": 0.641,
+  "ratio": 0.647,
   "rival": 18.1,
   "saving": 0.329,
   "site": "sunofagun",

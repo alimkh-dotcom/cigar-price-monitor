@@ -5793,3 +5793,67 @@ previous run 2026-12-10T00:02:00+00:00 · 37,403 variants tracked
 - `sunofagun` Arturo Fuente Opus X 25th Aniversario El Tributo Pack of 5 [Smooth (mild–medium)] — $160.45
 - `sunofagun` Arturo Fuente Opus X Templo de Oro #3 [Single] = $80.00/stick — $80.00
 - `sunofagun` Angelenos 5-Cigar Assortment [Assortment Box] — $79.95
+
+
+---
+
+# Cigar price monitor — 2026-12-10T22:02:02+00:00
+previous run 2026-12-10T12:01:58+00:00 · 37,458 variants tracked
+
+## ⚑ Standing watch  (15)
+- **OpusX** — GONE from the catalogue (was $143.00): `tccigar` Arturo Fuente Opus X 25th Anniversary PerfecXion X Default Title
+- **OpusX** — GONE from the catalogue (was $150.00): `tccigar` Arturo Fuente Opus X 25th Anniversary Reserva d’Chateau Default Title
+- **OpusX** — GONE from the catalogue (was $130.00): `tccigar` Arturo Fuente Opus X 25th Anniversary Robusto Default Title
+- **OpusX** — GONE from the catalogue (was $550.00): `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Sampler (15 Cigars) Sampler
+- **OpusX** — GONE from the catalogue (was $675.00): `tobaccoreserve` Arturo Fuente Opus X 2018 Holiday Collection Sampler (15 Cigars) Sampler
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X 25th Anniversary PerfecXion X Tin of 3 = $47.67/stick — $143.00
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X 25th Anniversary Reserva d’Chateau Tin of 3 = $50.00/stick — $150.00
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X 25th Anniversary Robusto Tin of 3 = $43.33/stick — $130.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Fuente Fuente — Single Cigar Single cigar = $42.50/stick — $42.50
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro PerfecXion X — Single Cigar Single cigar = $45.00/stick — $45.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Robusto — Single Cigar Single cigar = $40.00/stick — $40.00
+- **OpusX** — back IN STOCK: `cigargod` Opus XI 2026 pre-order (expected to ship by end of Dec) Default Title — $795.00
+- **OpusX Heaven & Earth** — back IN STOCK: `cigargod` Opus 5 2026 pre-order (expected to ship by end of Dec) Default Title — $395.00
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Purple Rain Torpedo Single cigar = $75.00/stick — $75.00
+- **OpusX Heaven & Earth** — back IN STOCK: `cigargod` OpusX Rare Black 6 Cigar Selection combo pre-order (expected to ship by end of Dec) OpusX Rare Black 6 Cigar Selection + Lost City 5 cigar assortment — $660.00
+
+## Price drops ≥20%  (1)
+- **23%** `tobaccoreserve` La Flor Dominicana Andalusian Bull 10th Anniversary Maduro [Box of 10] = $67.50/stick — $875.00 → **$675.00**
+
+## New products  (60)
+- `cigargod` December 2026 Rare OpusX assortment Vol 4 [Default Title] — $429.99 _(out of stock)_
+- `iheart` CLE Connecticut Toro Gordo [Box of 25] = $11.00/stick — $275.00 _(out of stock)_
+- `jackschwartz` La Aroma De Cuba Habano Reserve El Jefe [Box of 24] = $10.69/stick — $256.50 _(out of stock)_
+- `cigarsdirect` La Flor Dominicana N.A.S. Limited Edition [Box of 20] = $10.17/stick — $203.40
+- `iheart` El Septimo Travel Time New York [Box of 10] = $20.00/stick — $200.00
+- `tccigar` Arturo Fuente Opus X 25th Anniversary Reserva d’Chateau [Tin of 3] = $50.00/stick — $150.00
+- `tccigar` Arturo Fuente Opus X 25th Anniversary PerfecXion X [Tin of 3] = $47.67/stick — $143.00
+- `tccigar` Arturo Fuente Opus X 25th Anniversary Robusto [Tin of 3] = $43.33/stick — $130.00
+- `iheart` Notorious Creme de la Creme Belirado [Box of 10] = $12.80/stick — $128.00
+- `iheart` Notorious Creme de la Creme Robusto [Box of 10] = $12.30/stick — $123.00
+- `iheart` Deadwood Dominicana Gordo [Box of 10] = $10.92/stick — $109.20
+- `iheart` Deadwood Dominicana Pequena [Box of 20] = $5.24/stick — $104.80
+- `iheart` Deadwood Dominicana Toro [Box of 10] = $10.12/stick — $101.20
+- `iheart` El Septimo Travel Time New York [5 Pack] = $20.00/stick — $100.00
+- `iheart` Deadwood Dominicana Robusto [Box of 10] = $9.52/stick — $95.20
+- `iheart` Notorious Creme de la Creme Belirado [5 Pack] = $16.00/stick — $80.00
+- `iheart` Notorious Creme de la Creme Robusto [5 Pack] = $15.50/stick — $77.50
+- `iheart` Jake Wyatt Assortment Perfecto [Box of 5] = $15.00/stick — $75.00
+- `iheart` Deadwood Dominicana Gordo [5 Pack] = $13.65/stick — $68.25
+- `iheart` Deadwood Dominicana Toro [5 Pack] = $12.65/stick — $63.25
+- `iheart` CLE Connecticut Toro Gordo [5 Pack] = $12.46/stick — $62.30 _(out of stock)_
+- `iheart` Deadwood Dominicana Robusto [5 Pack] = $11.90/stick — $59.50
+- `iheart` Quorum Maduro Double Gordo [Box of 20] = $2.80/stick — $56.00
+- `iheart` Quorum Double Gordo [Box of 20] = $2.65/stick — $53.00
+- `iheart` Quorum Maduro Torpedo [Box of 20] = $2.60/stick — $52.00
+- `iheart` Quorum Torpedo [Box of 20] = $2.40/stick — $48.00
+- `iheart` Quorum Maduro Churchill [Box of 20] = $2.40/stick — $48.00
+- `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Reserva d'Chateau — Single Cigar [Single cigar] = $45.00/stick — $45.00 _(out of stock)_
+- `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro PerfecXion X — Single Cigar [Single cigar] = $45.00/stick — $45.00
+- `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Fuente Fuente — Single Cigar [Single cigar] = $42.50/stick — $42.50
+- _…30 more_
+
+## Cheaper than the same cigar elsewhere  (3) — _unverified, check the vitola_
+- **32% under** `iheart` Deadwood Dominicana Pequena [Box of 20] = $5.24/stick vs $7.69/stick at `sunofagun` (Deadwood Dominicana Pequena)
+- **27% under** `iheart` Deadwood Dominicana Pequena [Single] = $6.55/stick vs $8.99/stick at `sunofagun` (Deadwood Dominicana Pequena)
+- **25% under** `iheart` Quorum Double Gordo [Box of 20] = $2.65/stick vs $3.55/stick at `tampa` (Quorum Double Gordo Natural)
