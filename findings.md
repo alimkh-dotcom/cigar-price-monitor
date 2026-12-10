@@ -5720,3 +5720,26 @@ previous run 2026-12-09T00:02:04+00:00 · 37,385 variants tracked
 - **32% under** `cigargod` Nub 460 Connecticut [Box of 24] = $5.83/stick vs $8.58/stick at `tccigar` (Nub Connecticut 460)
 - **30% under** `cigargod` Arturo Fuente Flor Fina 8-5-8 Maduro [Single] = $7.60/stick vs $10.79/stick at `sunofagun` (Arturo Fuente Flor Fina 8-5-8 Maduro)
 - **26% under** `iheart` Oliva Master Blends 3 Churchill [Box of 20] = $9.50/stick vs $12.90/stick at `sunofagun` (Oliva Master Blends 3 Churchill)
+
+
+---
+
+# Cigar price monitor — 2026-12-10T00:02:00+00:00
+previous run 2026-12-09T22:01:57+00:00 · 37,390 variants tracked
+
+## ⚑ Standing watch  (6)
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / 5-Pack — $210.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / Box of 10 = $42.00/stick — $420.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / Single — $42.00
+- **OpusX** — back IN STOCK: `mrbundles` Fuente OpusX Society 3 Pack = $90.00/stick — $270.00
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Rare Black Cigar Selection (6) 6-Cigar Selection = $75.00/stick — $450.00
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Rare Pink Vintage 1960s Series Sophisticated Hooker Single = $50.00/stick — $50.00
+
+## New products  (2)
+- `mrbundles` FOUNDATION AKSUM MADURO TORO [BOX OF 10] = $17.36/stick — $173.60
+- `mrbundles` FOUNDATION AKSUM MADURO TORO [5 PACK] = $17.36/stick — $86.80
+
+## New variants on existing products  (3)
+- `tobaccoreserve` Fuente Fuente Opus X The Lost City [Robusto / Box of 10] = $42.00/stick — $420.00
+- `tobaccoreserve` Fuente Fuente Opus X The Lost City [Robusto / 5-Pack] — $210.00
+- `tobaccoreserve` Fuente Fuente Opus X The Lost City [Robusto / Single] — $42.00
