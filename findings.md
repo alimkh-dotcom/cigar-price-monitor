@@ -5743,3 +5743,53 @@ previous run 2026-12-09T22:01:57+00:00 · 37,390 variants tracked
 - `tobaccoreserve` Fuente Fuente Opus X The Lost City [Robusto / Box of 10] = $42.00/stick — $420.00
 - `tobaccoreserve` Fuente Fuente Opus X The Lost City [Robusto / 5-Pack] — $210.00
 - `tobaccoreserve` Fuente Fuente Opus X The Lost City [Robusto / Single] — $42.00
+
+
+---
+
+# Cigar price monitor — 2026-12-10T12:01:58+00:00
+previous run 2026-12-10T00:02:00+00:00 · 37,403 variants tracked
+
+## ⚑ Standing watch  (27)
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario El Tributo Pack of 5 Bold (medium–full) — $168.95
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario El Tributo Pack of 5 Smooth (mild–medium) — $160.45
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario La Familia Perfecto Pack of 5 Bold (medium–full) — $234.95
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario La Familia Perfecto Pack of 5 Smooth (mild–medium) — $210.45
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario PerfecXion X Tin of 3 Bold (medium–full) — $243.92
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario PerfecXion X Tin of 3 Smooth (mild–medium) — $248.40
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario Reserva d'Chateau Tin of 3 Bold (medium–full) — $249.92
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X 25th Aniversario Reserva d'Chateau Tin of 3 Smooth (mild–medium) — $254.40
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Templo de Oro #13 Single = $80.00/stick — $80.00
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Templo de Oro #1 Single = $80.00/stick — $80.00
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X Templo de Oro #3 Single = $80.00/stick — $80.00
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Templo de Oro #8 Single = $80.00/stick — $80.00
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes Don Arturo Gran AniverXario Churchill — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes Don Arturo Gran AniverXario Toro — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes Forbidden X Churchill Maduro — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes Forbidden X Double Robusto — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes Forbidden X Toro Maduro — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX 20th Anniversary Super Belicoso — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX 888 Especiale Natural — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX Lancero — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX Piramide 56 Especiale — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX Shark — $94.99
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX Tiger Shark — $94.99
+- **OpusX Heaven & Earth** — NEW listing: `sunofagun` Arturo Fuente Opus X BBMF Private Reserve: 5 Allocated Cigars BBMF Natural + Four Companions — $269.95
+- **OpusX Heaven & Earth** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes Angel's Share Toro — $94.99
+- **OpusX Heaven & Earth** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX BBMF Maduro — $94.99
+- **OpusX Heaven & Earth** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Opus 22 (2025) — Singles in 14 Rare Sizes OpusX Tauros the Bull Natural — $94.99
+
+## New products  (13)
+- `sunofagun` Arturo Fuente Opus X BBMF Private Reserve: 5 Allocated Cigars [BBMF Natural + Four Companions] — $269.95
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario Reserva d'Chateau Tin of 3 [Smooth (mild–medium)] — $254.40
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario Reserva d'Chateau Tin of 3 [Bold (medium–full)] — $249.92
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario PerfecXion X Tin of 3 [Smooth (mild–medium)] — $248.40
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario PerfecXion X Tin of 3 [Bold (medium–full)] — $243.92
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario Robusto Tin of 3 [Smooth (mild–medium)] — $242.40 _(out of stock)_
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario Robusto Tin of 3 [Bold (medium–full)] — $237.92 _(out of stock)_
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario La Familia Perfecto Pack of 5 [Bold (medium–full)] — $234.95
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario La Familia Perfecto Pack of 5 [Smooth (mild–medium)] — $210.45
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario El Tributo Pack of 5 [Bold (medium–full)] — $168.95
+- `sunofagun` Arturo Fuente Opus X 25th Aniversario El Tributo Pack of 5 [Smooth (mild–medium)] — $160.45
+- `sunofagun` Arturo Fuente Opus X Templo de Oro #3 [Single] = $80.00/stick — $80.00
+- `sunofagun` Angelenos 5-Cigar Assortment [Assortment Box] — $79.95
