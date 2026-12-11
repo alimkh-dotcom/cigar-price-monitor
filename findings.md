@@ -5868,3 +5868,30 @@ previous run 2026-12-10T22:02:02+00:00 · 37,461 variants tracked
 - `iheart` James J Fox Seleccion No.4 [Box of 20] = $25.75/stick — $515.00
 - `iheart` James J Fox Seleccion No.4 [5 Pack] = $25.75/stick — $128.75
 - `iheart` James J Fox Seleccion No.4 [Single] = $25.75/stick — $25.75
+
+
+---
+
+# Cigar price monitor — 2026-12-11T12:02:02+00:00
+previous run 2026-12-11T00:02:01+00:00 · 37,477 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX** — back IN STOCK: `cigarsdirect` OpusX Society La Edicion De La Sociedad Toro Box of 20 = $100.00/stick — $2,000.00
+
+## New products  (16)
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Black Panther [Box of 25] = $40.00/stick — $1,000.00 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Signature [Box of 25] = $26.40/stick — $660.00 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art [Box of 25] = $26.40/stick — $660.00 _(out of stock)_
+- `greenwich` Davidoff Winston Churchill Limited Edition 2027 [Box of 10] = $49.00/stick — $490.00
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Happy Ending [Box of 10] = $33.00/stick — $330.00 _(out of stock)_
+- `greenwich` Arturo Fuente Hemingway Classic Oscuro Sun Grown [Box of 25] = $12.93/stick — $323.13
+- `greenwich` Arturo Fuente Hemingway Signature Oscuro Sun Grown [Box of 25] = $12.05/stick — $301.13
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Happy Ending [5-Pack] = $30.80/stick — $154.00 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art [5-Pack] = $30.80/stick — $154.00 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Signature [5-Pack] = $29.70/stick — $148.50 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Black Panther [Single] = $50.00/stick — $50.00 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Happy Ending [Single] = $30.80/stick — $30.80 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art [Single] = $30.80/stick — $30.80 _(out of stock)_
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Signature [Single] = $29.70/stick — $29.70 _(out of stock)_
+- `greenwich` Arturo Fuente Hemingway Classic Oscuro Sun Grown [Single] = $12.93/stick — $12.93 _(out of stock)_
+- `greenwich` Arturo Fuente Hemingway Signature Oscuro Sun Grown [Single] = $12.05/stick — $12.05 _(out of stock)_

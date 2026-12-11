@@ -401,3 +401,40 @@ compared against 10 retailers, iheart's own formats, and 8 previous Weekly Burn 
 ## Priced at or above the market even after 20% (2) — skip
 - Davidoff Millennium Blend Lancero - Discontinu — $44.00 vs $29.00 at greenwich
 - Crowned Heads Moonflower Toro — $10.80 vs $9.45 at tobaccoreserve
+
+
+---
+
+# Weekly Burn — 2026-12-11
+63 in-stock singles · tiers: 5 sticks = 10% off, 10 sticks = 20% off
+compared against 10 retailers, iheart's own formats, and 8 previous Weekly Burn runs
+
+## Best 10 — the 20% tier · $384.52 (list $480.65)
+
+| # | cigar | list | @20% | why |
+|---|---|---|---|---|
+| 1 | OpusX 20th Anniversary Believe | $64.00 | **$51.20** | -31% vs $74.00 at greenwich (in stock); same list price in 1 previous run |
+| 2 | OpusX 20th Anniversary Father and Son | $67.00 | **$53.60** | -29% vs $76.00 at greenwich (in stock); same list price in 2 previous runs |
+| 3 | OpusX 20th Anniversary Power of The Dream | $70.00 | **$56.00** | -27% vs $77.00 at greenwich (in stock); same list price in 1 previous run |
+| 4 | OpusX Love Affair | $31.00 | **$24.80** | sole in-stock source; nearest listing $25.00 at jackschwartz (out of stock); first appearance |
+| 5 | Liga Privada H99 Robusto | $17.40 | **$13.92** | -22% vs $17.85 at cigarsdirect (in stock); same list price in 4 previous runs |
+| 6 | OpusX OXO Oro Oscuro Fuente Fuente | $43.25 | **$34.60** | -19% vs $42.50 at tobaccoreserve (in stock); same list price in 1 previous run |
+| 7 | Davidoff Master Edition 2013 - "Club House" To | $80.00 | **$64.00** | no listing at all at the other retailers; first appearance |
+| 8 | OpusX Angel's Share Robusto | $45.00 | **$36.00** | sole in-stock source; nearest listing $34.99 at sunofagun (out of stock); first appearance |
+| 9 | Destino al Siglo de Amor | $44.00 | **$35.20** | sole in-stock source; nearest listing $25.00 at jackschwartz (out of stock); first appearance |
+| 10 | Muestra de Saka The Bewitched | $19.00 | **$15.20** | -32% vs $22.50 at greenwich (in stock); list was $22.50 on 2026-11-20 (-16%) |
+
+## Best 5 — the 10% tier · $224.46 (list $249.40)
+
+| # | cigar | list | @10% | why |
+|---|---|---|---|---|
+| 1 | OpusX 20th Anniversary Believe | $64.00 | **$57.60** | -31% vs $74.00 at greenwich (in stock); same list price in 1 previous run |
+| 2 | OpusX 20th Anniversary Father and Son | $67.00 | **$60.30** | -29% vs $76.00 at greenwich (in stock); same list price in 2 previous runs |
+| 3 | OpusX 20th Anniversary Power of The Dream | $70.00 | **$63.00** | -27% vs $77.00 at greenwich (in stock); same list price in 1 previous run |
+| 4 | OpusX Love Affair | $31.00 | **$27.90** | sole in-stock source; nearest listing $25.00 at jackschwartz (out of stock); first appearance |
+| 5 | Liga Privada H99 Robusto | $17.40 | **$15.66** | -22% vs $17.85 at cigarsdirect (in stock); same list price in 4 previous runs |
+
+## Priced at or above the market even after 20% (3) — skip
+- Davidoff Millennium Blend Lancero - Discontinu — $44.00 vs $29.00 at greenwich
+- Crowned Heads Moonflower Toro — $10.80 vs $9.45 at tobaccoreserve
+- Rare Pink Vintage 1960's Work of Art — $25.60 vs $25.10 at tccigar
