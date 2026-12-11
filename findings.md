@@ -5857,3 +5857,14 @@ previous run 2026-12-10T12:01:58+00:00 · 37,458 variants tracked
 - **32% under** `iheart` Deadwood Dominicana Pequena [Box of 20] = $5.24/stick vs $7.69/stick at `sunofagun` (Deadwood Dominicana Pequena)
 - **27% under** `iheart` Deadwood Dominicana Pequena [Single] = $6.55/stick vs $8.99/stick at `sunofagun` (Deadwood Dominicana Pequena)
 - **25% under** `iheart` Quorum Double Gordo [Box of 20] = $2.65/stick vs $3.55/stick at `tampa` (Quorum Double Gordo Natural)
+
+
+---
+
+# Cigar price monitor — 2026-12-11T00:02:01+00:00
+previous run 2026-12-10T22:02:02+00:00 · 37,461 variants tracked
+
+## New products  (3)
+- `iheart` James J Fox Seleccion No.4 [Box of 20] = $25.75/stick — $515.00
+- `iheart` James J Fox Seleccion No.4 [5 Pack] = $25.75/stick — $128.75
+- `iheart` James J Fox Seleccion No.4 [Single] = $25.75/stick — $25.75
