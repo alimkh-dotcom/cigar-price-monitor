@@ -5895,3 +5895,35 @@ previous run 2026-12-11T00:02:01+00:00 · 37,477 variants tracked
 - `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Signature [Single] = $29.70/stick — $29.70 _(out of stock)_
 - `greenwich` Arturo Fuente Hemingway Classic Oscuro Sun Grown [Single] = $12.93/stick — $12.93 _(out of stock)_
 - `greenwich` Arturo Fuente Hemingway Signature Oscuro Sun Grown [Single] = $12.05/stick — $12.05 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-12-11T22:01:58+00:00
+previous run 2026-12-11T12:02:02+00:00 · 37,492 variants tracked
+
+## ⚑ Standing watch  (4)
+- **OpusX** — back IN STOCK: `cigargod` December 2026 Rare OpusX assortment Vol 4 Default Title — $419.99
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Forbidden X PerfecXion X – Toymaker Vintage Series 2021 — Single Cigar Single cigar = $75.00/stick — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 — Single Cigar Single cigar = $75.00/stick — $75.00
+- **OpusX** — price cut 40% from $125.00: `tobaccoreserve` Opus X ReXilient Churchill Single cigar = $75.00/stick — $75.00
+
+## Price drops ≥20%  (1)
+- **40%** **BIG** `tobaccoreserve` Opus X ReXilient Churchill [Single cigar] = $75.00/stick — $125.00 → **$75.00**
+
+## New products  (15)
+- `iheart` Don Carlos Personal Reserve [Box of 20] = $35.55/stick — $711.00
+- `jackschwartz` Davidoff Winston Churchill Aristocrat LE 2027 [Box of 10] = $49.00/stick — $490.00 _(out of stock)_
+- `mrbundles` Foundation Tabernacle Havana Seed Ct 142 Toro [Box of 24] = $15.58/stick — $374.00 _(out of stock)_
+- `iheart` Deadwood Sweet Jane [Box of 24] = $8.29/stick — $199.00
+- `iheart` Don Carlos Personal Reserve [Box of 5] = $37.00/stick — $185.00
+- `iheart` Don Carlos Personal Reserve [5 Pack] = $37.00/stick — $185.00
+- `iheart` Sampler of the Month [SOTM] — $125.00
+- `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 — Single Cigar [Single cigar] = $75.00/stick — $75.00
+- `tobaccoreserve` Opus X Forbidden X PerfecXion X – Toymaker Vintage Series 2021 — Single Cigar [Single cigar] = $75.00/stick — $75.00
+- `mrbundles` Foundation Tabernacle Havana Seed Ct 142 Toro [4 PACK] = $15.75/stick — $63.00
+- `iheart` Deadwood Sweet Jane [5 Pack] = $10.50/stick — $52.50
+- `jackschwartz` Davidoff Winston Churchill Aristocrat LE 2027 [Single] = $49.00/stick — $49.00 _(out of stock)_
+- `iheart` Don Carlos Personal Reserve [Single] = $37.00/stick — $37.00
+- `tobaccoreserve` Sencillo Black Lancero - 2025 Edition [Default Title] — $12.00
+- `iheart` Deadwood Sweet Jane [Single] = $10.50/stick — $10.50
