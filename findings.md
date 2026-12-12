@@ -5935,3 +5935,24 @@ previous run 2026-12-11T12:02:02+00:00 · 37,492 variants tracked
 previous run 2026-12-11T22:01:58+00:00 · 37,492 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-12T12:01:56+00:00
+previous run 2026-12-12T00:01:52+00:00 · 37,492 variants tracked
+
+## ⚑ Standing watch  (7)
+- **OpusX** — GONE from the catalogue (was $910.00): `greenwich` Fuente Fuente Opus X Forbidden X El Trece Magistral 13 Box of 13
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X OXO Oro Oscuro Perfecxion X Tin of 3 Tin of 3 = $43.33/stick — $130.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X Reserva D'Chateau Tin of 3 = $55.00/stick — $165.00
+- **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Fuente Opus X Angel's Share Perfecxion X Tin of 3 Tin of 3 = $58.33/stick — $175.00
+- **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Fuente Opus X Angel's Share Robusto Tin of 3 = $51.67/stick — $155.00
+- **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Fuente Opus X Rare Black 6-Cigar Selection Box of 6 = $68.33/stick — $410.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X 20th Anniversary Heaven & Earth (New Vitola) — Single Cigar (Pre-Order) Default Title — $110.00
+
+## New products  (1)
+- `tobaccoreserve` Opus X 20th Anniversary Heaven & Earth (New Vitola) — Single Cigar (Pre-Order) [Default Title] — $110.00
+
+## Cheap restocks  (1)
+- `tccigar` Tatiana Classic Chocolate [Box of 25] = $3.28/stick — back at $81.95 (66% of its next tier)
