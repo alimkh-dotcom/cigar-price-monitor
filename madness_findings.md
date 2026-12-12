@@ -1854,3 +1854,35 @@ compared against 10 retailers and 30 previous Monday Madness runs
 | 3 | ChiMolly Pangu Double Corona [Box of 10] | $170.00 → **$139.40** | $13.94 | -18% on-site ($170.00 → $139.40, compare_at); no listing at all at the other retailers; also discounted on 2026-11-10 at $16.15 |
 | 4 | Liga Privada H99 Super Ancho [Box of 10] | $228.50 → **$199.00** | $19.90 | -13% on-site ($228.50 → $199.00, compare_at); -1% vs $20.20/stick at tccigar (in stock); also discounted on 2026-11-10 at $20.57 |
 | 5 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $207.50 → **$186.75** | $18.68 | -10% on-site ($207.50 → $186.75, compare_at); -5% vs $19.70/stick at tccigar (in stock); first time discounted |
+
+
+---
+
+# Monday Madness — 2026-12-12
+39 variants marked down on-site · these revert within ~24h
+compared against 10 retailers and 31 previous Monday Madness runs
+
+## Top 10 picks · $3,903.84 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Alma Fuerte Robustus Corto [Box of 20] | $299.80 → **$239.84** | $11.99 | -20% on-site ($299.80 → $239.84, compare_at); no listing at all at the other retailers; also discounted on 2026-12-11 at $11.99 |
+| 2 | Alma Fuerte Colorado Claro Eduardo I Toro [Box of 10] | $233.00 → **$186.40** | $18.64 | -20% on-site ($233.00 → $186.40, compare_at); -4% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-11 at $18.64 |
+| 3 | Liga Privada Unico Serie L40 [Box of 15] | $299.00 → **$269.10** | $17.94 | -10% on-site ($299.00 → $269.10, compare_at); -6% vs $19.00/stick at tccigar (in stock); also discounted on 2026-12-11 at $17.94 |
+| 4 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $207.50 → **$186.75** | $18.68 | -10% on-site ($207.50 → $186.75, compare_at); -5% vs $19.70/stick at tccigar (in stock); also discounted on 2026-12-11 at $18.68 |
+| 5 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $197.50 → **$177.75** | $17.77 | -10% on-site ($197.50 → $177.75, compare_at); -5% vs $18.70/stick at tccigar (in stock); also discounted on 2026-12-11 at $17.77 |
+| 6 | Destino al Siglo de Amor [Box of 13] | $650.00 → **$585.00** | $45.00 | -10% on-site ($650.00 → $585.00, compare_at); sole in-stock source; nearest $25.00 at jackschwartz (out); also discounted on 2026-12-11 at $45.00 |
+| 7 | Winston Churchill Blenheim - Discontinued [Box of 25] | $1,050.00 → **$945.00** | $37.80 | -10% on-site ($1,050.00 → $945.00, compare_at); no listing at all at the other retailers; also discounted on 2026-12-11 at $37.80 |
+| 8 | Plasencia Year of the Ox (LE 2021) [Box 8] | $520.00 → **$468.00** | $58.50 | -10% on-site ($520.00 → $468.00, compare_at); no listing at all at the other retailers; also discounted on 2026-12-11 at $58.50 |
+| 9 | Liga Privada Unico Serie Year of the Ox LE [Box of 8] | $350.00 → **$315.00** | $39.38 | -10% on-site ($350.00 → $315.00, compare_at); no listing at all at the other retailers; also discounted on 2026-12-11 at $39.38 |
+| 10 | Plasencia Year of the Horse (LE 2026) [Box of 10] | $590.00 → **$531.00** | $53.10 | -10% on-site ($590.00 → $531.00, compare_at); sole in-stock source; nearest $59.00 at cigargod (out); also discounted on 2026-12-11 at $53.10 |
+
+## Top 5 picks · $1,059.84 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Alma Fuerte Robustus Corto [Box of 20] | $299.80 → **$239.84** | $11.99 | -20% on-site ($299.80 → $239.84, compare_at); no listing at all at the other retailers; also discounted on 2026-12-11 at $11.99 |
+| 2 | Alma Fuerte Colorado Claro Eduardo I Toro [Box of 10] | $233.00 → **$186.40** | $18.64 | -20% on-site ($233.00 → $186.40, compare_at); -4% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-11 at $18.64 |
+| 3 | Liga Privada Unico Serie L40 [Box of 15] | $299.00 → **$269.10** | $17.94 | -10% on-site ($299.00 → $269.10, compare_at); -6% vs $19.00/stick at tccigar (in stock); also discounted on 2026-12-11 at $17.94 |
+| 4 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $207.50 → **$186.75** | $18.68 | -10% on-site ($207.50 → $186.75, compare_at); -5% vs $19.70/stick at tccigar (in stock); also discounted on 2026-12-11 at $18.68 |
+| 5 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $197.50 → **$177.75** | $17.77 | -10% on-site ($197.50 → $177.75, compare_at); -5% vs $18.70/stick at tccigar (in stock); also discounted on 2026-12-11 at $17.77 |

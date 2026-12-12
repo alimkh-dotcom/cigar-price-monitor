@@ -5927,3 +5927,11 @@ previous run 2026-12-11T12:02:02+00:00 · 37,492 variants tracked
 - `iheart` Don Carlos Personal Reserve [Single] = $37.00/stick — $37.00
 - `tobaccoreserve` Sencillo Black Lancero - 2025 Edition [Default Title] — $12.00
 - `iheart` Deadwood Sweet Jane [Single] = $10.50/stick — $10.50
+
+
+---
+
+# Cigar price monitor — 2026-12-12T00:01:52+00:00
+previous run 2026-12-11T22:01:58+00:00 · 37,492 variants tracked
+
+**No actionable changes.**
