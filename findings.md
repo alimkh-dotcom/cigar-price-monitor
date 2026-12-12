@@ -5956,3 +5956,22 @@ previous run 2026-12-12T00:01:52+00:00 · 37,492 variants tracked
 
 ## Cheap restocks  (1)
 - `tccigar` Tatiana Classic Chocolate [Box of 25] = $3.28/stick — back at $81.95 (66% of its next tier)
+
+
+---
+
+# Cigar price monitor — 2026-12-12T22:02:02+00:00
+previous run 2026-12-12T12:01:56+00:00 · 37,497 variants tracked
+
+## ⚑ Standing watch  (4)
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X LBMF Toymaker Vintage 2015 Default Title — $115.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X The Greatest Show Default Title — $159.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Vintage Toymaker Belicoso XXX Default Title — $85.00
+- **Rare Pink** — NEW listing: `tobaccoreserve` Arturo Fuente Rare Pink Signature Default Title — $22.00
+
+## New products  (5)
+- `tobaccoreserve` Opus X The Greatest Show [Default Title] — $159.00
+- `tobaccoreserve` Opus X LBMF Toymaker Vintage 2015 [Default Title] — $115.00
+- `tobaccoreserve` Opus X Vintage Toymaker Belicoso XXX [Default Title] — $85.00
+- `tobaccoreserve` Arturo Fuente Queen of Hearts [Default Title] — $27.50
+- `tobaccoreserve` Arturo Fuente Rare Pink Signature [Default Title] — $22.00
