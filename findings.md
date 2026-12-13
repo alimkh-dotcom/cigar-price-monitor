@@ -5975,3 +5975,19 @@ previous run 2026-12-12T12:01:56+00:00 · 37,497 variants tracked
 - `tobaccoreserve` Opus X Vintage Toymaker Belicoso XXX [Default Title] — $85.00
 - `tobaccoreserve` Arturo Fuente Queen of Hearts [Default Title] — $27.50
 - `tobaccoreserve` Arturo Fuente Rare Pink Signature [Default Title] — $22.00
+
+
+---
+
+# Cigar price monitor — 2026-12-13T00:02:02+00:00
+previous run 2026-12-12T22:02:02+00:00 · 37,505 variants tracked
+
+## New products  (8)
+- `jackschwartz` Viaje Piña Green Makana [Box of 24] = $10.80/stick — $259.20
+- `jackschwartz` Viaje Piña Green Nohea [Box of 24] = $10.80/stick — $259.20
+- `jackschwartz` Viaje Piña Yellow Makana [Box of 24] = $10.35/stick — $248.40
+- `jackschwartz` Viaje Piña Yellow Nohea [Box of 24] = $10.35/stick — $248.40
+- `jackschwartz` Viaje Piña Green Makana [Single] = $12.25/stick — $12.25
+- `jackschwartz` Viaje Piña Green Nohea [Single] = $12.25/stick — $12.25
+- `jackschwartz` Viaje Piña Yellow Makana [Single] = $11.75/stick — $11.75
+- `jackschwartz` Viaje Piña Yellow Nohea [Single] = $11.75/stick — $11.75
