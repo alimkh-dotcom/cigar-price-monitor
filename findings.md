@@ -5991,3 +5991,73 @@ previous run 2026-12-12T22:02:02+00:00 · 37,505 variants tracked
 - `jackschwartz` Viaje Piña Green Nohea [Single] = $12.25/stick — $12.25
 - `jackschwartz` Viaje Piña Yellow Makana [Single] = $11.75/stick — $11.75
 - `jackschwartz` Viaje Piña Yellow Nohea [Single] = $11.75/stick — $11.75
+
+
+---
+
+# Cigar price monitor — 2026-12-13T12:02:07+00:00
+previous run 2026-12-13T00:02:02+00:00 · 37,526 variants tracked
+
+## ⚑ Standing watch  (20)
+- **OpusX** — GONE from the catalogue (was $1,995.00): `tampa` Arturo Fuente OpusX 2023 La Gran Fumada Collection Set 
+- **OpusX Heaven & Earth** — NEW listing: `tampa` FFOX Opus5 Red Set  — $395.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Big B Pre-order single – ships Dec 19 — $85.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Carlito's X Rare Purple Diadema 56 Pre-order single – ships Dec 19 — $75.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2025 Edition Pre-order single – ships Dec 19 — $72.50
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Natural – 2024 Edition – 2 Years Aged Pre-order single – ships Dec 19 — $72.50
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Purple Rain Torpedo Pre-order single – ships Dec 19 — $75.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Rare Black Diadema 56 Pre-order single – ships Dec 19 — $75.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Rare Black Torpedo Pre-order single – ships Dec 19 — $75.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Scorpio Maduro Pre-order single – ships Dec 19 — $75.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Maduro Pre-order single – ships Dec 19 — $75.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Natural Pre-order single – ships Dec 19 — $75.00
+- **Rare Pink** — GONE from the catalogue (was $1,000.00): `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Black Panther Box of 25
+- **Rare Pink** — NEW listing: `greenwich` Arturo Fuente Black Pink Black Panther Reserve 10-Cigar Sampler 10-Cigar Sampler = $40.00/stick — $400.00
+- **Rare Pink** — NEW listing: `greenwich` Arturo Fuente Black Pink Happy Ending & Don Carlos 12-Cigar Sampler 12-Cigar Sampler = $31.25/stick — $375.00
+- **Rare Pink** — NEW listing: `greenwich` Arturo Fuente Black Pink Signature & Añejo 12-Cigar Sampler 12-Cigar Sampler = $31.25/stick — $375.00
+- **Rare Pink** — NEW listing: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Black Panther Box of 20 = $50.00/stick — $1,000.00
+- **Rare Pink** — NEW listing: `greenwich` Arturo Fuente Black Pink Work of Art & Hemingway 12-Cigar Sampler 12-Cigar Sampler = $31.25/stick — $375.00
+- **Rare Pink** — NEW listing: `tampa` Arturo Fuente Rare Pink Happy Ending Mini Box of 5 Cigars  = $19.59/stick — $97.95
+- **Rare Pink** — NEW listing: `tampa` Arturo Fuente Rare Pink Signature Mini Box of 5 Cigars  = $16.79/stick — $83.95
+
+## New products  (26)
+- `tampa` FFOX Opus8 Macassar Set [] — $595.00
+- `tampa` FFOX Opus7 Yellow Set [] — $539.00
+- `tampa` FFOX Lost City Piramide [Box of 10] = $42.30/stick — $422.95
+- `greenwich` Arturo Fuente Black Pink Black Panther Reserve 10-Cigar Sampler [10-Cigar Sampler] = $40.00/stick — $400.00
+- `tampa` FFOX Opus5 Red Set [] — $395.00
+- `tampa` FFOX Lost City Robusto [Box of 10] = $37.80/stick — $377.95
+- `greenwich` Arturo Fuente Black Pink Happy Ending & Don Carlos 12-Cigar Sampler [12-Cigar Sampler] = $31.25/stick — $375.00
+- `greenwich` Arturo Fuente Black Pink Signature & Añejo 12-Cigar Sampler [12-Cigar Sampler] = $31.25/stick — $375.00
+- `greenwich` Arturo Fuente Black Pink Work of Art & Hemingway 12-Cigar Sampler [12-Cigar Sampler] = $31.25/stick — $375.00
+- `tampa` Cuesta-Rey Centenario Cameo Tin (Cigarillos/Short Filler) [Case of 10] = $24.65/stick — $246.50
+- `tampa` FFOX 25th Aniversario Sampler II [] — $235.00
+- `tampa` FFOX Lost City Piramide [Pack of 5] = $44.65/stick — $223.25
+- `tampa` FFOX Lost City Robusto [Pack of 5] = $39.90/stick — $199.50
+- `tampa` Brick House Mighty Mighty Classic Natural [Box of 25] = $7.96/stick — $198.95
+- `tampa` 2024 Arturo Fuente Xtra Rare AGED Collection [] — $179.95
+- `tampa` 2026 Arturo Fuente Xtra Rare Collection [] — $179.95
+- `tampa` Cuesta-Rey Centenario Cameo Tin (Cigarillos/Short Filler) [5 Tins] — $134.66
+- `tampa` Hemingway Untold Story Maduro [] — $107.70
+- `tampa` Arturo Fuente Rare Pink Happy Ending Mini Box of 5 Cigars [] = $19.59/stick — $97.95
+- `tampa` Brick House Mighty Mighty Classic Natural [10 Singles] — $86.93
+- `tampa` Arturo Fuente Rare Pink Signature Mini Box of 5 Cigars [] = $16.79/stick — $83.95
+- `tampa` FFOX Lost City Piramide [Single] = $47.00/stick — $47.00
+- `tampa` Brick House Mighty Mighty Classic Natural [5 Singles] — $45.75
+- `tampa` FFOX Lost City Robusto [Single] = $42.00/stick — $42.00
+- `tampa` Cuesta-Rey Centenario Cameo Tin (Cigarillos/Short Filler) [Tin of 10] = $2.83/stick — $28.35 · **12% of its next tier**
+- `tampa` Brick House Mighty Mighty Classic Natural [Single] = $9.15/stick — $9.15
+
+## New variants on existing products  (12)
+- `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Black Panther [Box of 20] = $50.00/stick — $1,000.00
+- `tobaccoreserve` Opus X Heaven & Earth Big B [Pre-order single – ships Dec 19] — $85.00
+- `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Natural [Pre-order single – ships Dec 19] — $75.00
+- `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Maduro [Pre-order single – ships Dec 19] — $75.00
+- `tobaccoreserve` Opus X Heaven & Earth Carlito's X Rare Purple Diadema 56 [Pre-order single – ships Dec 19] — $75.00
+- `tobaccoreserve` Opus X Heaven & Earth Purple Rain Torpedo [Pre-order single – ships Dec 19] — $75.00
+- `tobaccoreserve` Opus X Heaven & Earth Rare Black Double Corona – 2025 Edition [Pre-order single – ships Dec 19] — $75.00 _(out of stock)_
+- `tobaccoreserve` Opus X Heaven & Earth Rare Black Diadema 56 [Pre-order single – ships Dec 19] — $75.00
+- `tobaccoreserve` Opus X Heaven & Earth Rare Black Torpedo [Pre-order single – ships Dec 19] — $75.00
+- `tobaccoreserve` Opus X Heaven & Earth Scorpio Maduro [Pre-order single – ships Dec 19] — $75.00
+- `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2025 Edition [Pre-order single – ships Dec 19] — $72.50
+- `tobaccoreserve` Opus X Heaven & Earth El Escorpion Natural – 2024 Edition – 2 Years Aged [Pre-order single – ships Dec 19] — $72.50
