@@ -6061,3 +6061,18 @@ previous run 2026-12-13T00:02:02+00:00 · 37,526 variants tracked
 - `tobaccoreserve` Opus X Heaven & Earth Scorpio Maduro [Pre-order single – ships Dec 19] — $75.00
 - `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2025 Edition [Pre-order single – ships Dec 19] — $72.50
 - `tobaccoreserve` Opus X Heaven & Earth El Escorpion Natural – 2024 Edition – 2 Years Aged [Pre-order single – ships Dec 19] — $72.50
+
+
+---
+
+# Cigar price monitor — 2026-12-13T22:02:00+00:00
+previous run 2026-12-13T12:02:07+00:00 · 37,526 variants tracked
+
+## ⚑ Standing watch  (4)
+- **OpusX** — back IN STOCK: `tccigar` Arturo Fuente Opus X Templo de Oro No. 1 Single Cigar = $49.80/stick — $49.80
+- **OpusX** — back IN STOCK: `tccigar` Arturo Fuente Opus X Templo de Oro No. 3 Single Cigar = $47.25/stick — $47.25
+- **OpusX** — price cut 9% from $115.00: `tobaccoreserve` Opus X LBMF Toymaker Vintage 2015 Default Title — $105.00
+- **OpusX** — price cut 15% from $159.00: `tobaccoreserve` Opus X The Greatest Show Default Title — $135.00
+
+## New products  (1)
+- `mrbundles` KELNER MRBUNDLES "UFB" (5 Pack) [Default Title] — $190.00
