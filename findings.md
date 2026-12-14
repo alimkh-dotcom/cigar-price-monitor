@@ -6116,3 +6116,107 @@ previous run 2026-12-14T00:01:58+00:00 · 37,531 variants tracked
 - **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art 5-Pack = $30.80/stick — $154.00
 - **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art Box of 25 = $26.40/stick — $660.00
 - **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art Single = $30.80/stick — $30.80
+
+
+---
+
+# Cigar price monitor — 2026-12-14T22:03:02+00:00
+previous run 2026-12-14T12:02:01+00:00 · 37,532 variants tracked
+
+## ⚑ Standing watch  (17)
+- **OpusX** — GONE from the catalogue (was $260.00): `iheart` Arturo Fuente OpusX Perfecxion 888 + Plasencia Alma del Cielo Amanecer Hexagono (Black Friday Combo) 10 Cigars
+- **OpusX** — price cut 5% from $419.99: `cigargod` December 2026 Rare OpusX assortment Vol 4 Default Title — $399.99
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Fuente Fuente (5⅝ × 46) — $65.00
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles PerfecXion No. 4 (5 3/16 × 43) — $65.00
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles PerfecXion X (6¼ × 48) — $65.00
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Reserva d'Chateau (7 × 48) — $65.00
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Robusto (5¼ × 50) — $65.00
+- **OpusX** — price cut 7% from $135.00: `tobaccoreserve` Opus X The Greatest Show Default Title — $125.00
+- **OpusX** — NEW listing: `cigargod` OpusX 20th Blue Robusto Tin of 3 & Best Seller Maduro Box of 25 Combo Default Title — $356.04
+- **OpusX** — price cut 25% from $406.25: `iheart` OpusX Arena D'Amor 5 Pack = $60.94/stick — $304.69
+- **OpusX** — price cut 25% from $219.00: `iheart` OpusX Double Robusto 5 Pack = $32.85/stick — $164.25
+- **OpusX** — price cut 25% from $145.00: `iheart` OpusX OXO Oro Oscuro Robusto Tin Tin of 3 = $36.25/stick — $108.75
+- **OpusX** — price cut 25% from $140.00: `iheart` OpusX Pussy Cats 5 Pack = $21.00/stick — $105.00
+- **OpusX Heaven & Earth** — price cut 25% from $178.00: `iheart` OpusX Angel's Share Reserva D'Chateau Tin Box of 3 = $44.50/stick — $133.50
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` OpusX BBMF combo (To ship by Dec 18) Default Title — $1,639.70
+- **Rare Pink** — price cut 35% from $129.00: `iheart` Rare Pink Vintage 1960's Short Story Box of 5 = $16.77/stick — $83.85
+- **Rare Pink** — price cut 35% from $185.00: `iheart` Rare Pink Vintage 1960's Signature Box of 5 = $24.05/stick — $120.25
+
+## Price drops ≥20%  (61)
+- **45%** **BIG** `iheart` Davidoff Art Edition 2014 Forms of Freedom 1 [5 Pack] = $49.50/stick — $450.00 → **$247.50**
+- **40%** **BIG** `iheart` Winston Churchill Blenheim - Discontinued [Box of 4] = $25.20/stick — $168.00 → **$100.80**
+- **40%** **BIG** `iheart` Puro d'Oro Magnificos - Discontinued [5 Pack] = $38.40/stick — $320.00 → **$192.00**
+- **38%** **BIG** `iheart` El Septimo Sacred Arts Collection Michelangelo [5 Pack] = $11.16/stick — $90.00 → **$55.80**
+- **38%** **BIG** `iheart` El Septimo Sacred Arts Collection Botticelli [5 Pack] = $18.60/stick — $150.00 → **$93.00**
+- **35%** **BIG** `iheart` Rare Pink Vintage 1960's Short Story [Box of 5] = $16.77/stick — $129.00 → **$83.85**
+- **35%** **BIG** `iheart` Signature No.2 [5 Pack] = $16.12/stick — $124.00 → **$80.60**
+- **35%** **BIG** `iheart` Special C (Without Coffin) - Discontinued [Bundle of 3] = $16.25/stick — $75.00 → **$48.75**
+- **35%** **BIG** `iheart` Rare Pink Vintage 1960's Signature [Box of 5] = $24.05/stick — $185.00 → **$120.25**
+- **35%** **BIG** `iheart` Colorado Claro Special R [5 Pack] = $19.50/stick — $150.00 → **$97.50**
+- **35%** **BIG** `iheart` Signature 6000 [Box of 25] = $16.12/stick — $620.00 → **$403.00**
+- **33%** `iheart` Viking Norseman Toro [5 Pack] = $12.00/stick — $90.00 → **$60.00**
+- **33%** `iheart` Viking Valhalla Heidrun Torpito [5 Pack] = $12.00/stick — $90.00 → **$60.00**
+- **33%** `iheart` Avo XO Intermezzo [Box of 20] = $7.95/stick — $238.50 → **$159.00**
+- **33%** `iheart` Aksum Maduro Robusto [5 Pack] = $11.00/stick — $81.80 → **$55.00**
+- **31%** `iheart` EGM Petit Encantos [5 Pack] = $12.00/stick — $87.25 → **$60.00**
+- **31%** `iheart` Liga Undercrown 10 Factory Floor Edition Lonsdale [Box of 20] = $8.68/stick — $252.00 → **$173.60**
+- **31%** `iheart` EGM Media Coronas [5 Pack] = $11.40/stick — $82.45 → **$57.00**
+- **30%** `iheart` Aksum Claro Corona Gorda [5 Pack] = $10.70/stick — $76.70 → **$53.50**
+- **30%** `iheart` illusione Fume D'Amour Clementes [5 Pack] = $8.75/stick — $62.50 → **$43.75**
+- **30%** `iheart` Signature 2000 702 Series [Box of 5] = $31.50/stick — $225.00 → **$157.50**
+- **28%** `iheart` Foundation 10th Aniversario Salomon [5 Pack] = $27.00/stick — $187.50 → **$135.00**
+- **28%** `iheart` Liga Privada Unico Serie L40 [Box of 15] = $12.96/stick — $269.10 → **$194.35**
+- **28%** `iheart` Liga Undercrown Maduro Corona Doble [Box of 25] = $7.80/stick — $270.00 → **$195.00**
+- **28%** `iheart` Liga Undercrown Shade Corona Doble [Box of 25] = $7.80/stick — $270.00 → **$195.00**
+- **28%** `iheart` Avo Improvisation LE2019 Toro - Discontinued [Box of 20] = $14.30/stick — $396.00 → **$286.00**
+- **28%** `iheart` Liga Privada Unico Serie Year of the Ox LE 2021 [Box of 8] = $28.44/stick — $315.00 → **$227.50**
+- **28%** `iheart` Freud Alterego Robusto [Box of 10] = $16.90/stick — $234.00 → **$169.00**
+- **28%** `iheart` Freud Limited Edition Collaboration 2023 - Chapter One: The Disruptor Sigmund [Box of 10] = $27.30/stick — $378.00 → **$273.00**
+- **28%** `iheart` Liga Privada Year of the Pig Connecticut River Valley Sampler - 2019 Release [Box of 8] = $17.88/stick — $198.00 → **$143.00**
+- **28%** `iheart` Plasencia Year of the Horse (LE 2026) [Box of 10] = $38.35/stick — $531.00 → **$383.50**
+- **28%** `iheart` Plasencia Year of the Ox (LE 2021) [Box 8] = $42.25/stick — $468.00 → **$338.00**
+- **28%** `iheart` Liga Privada H99 Toro [Box of 24] = $11.86/stick — $394.20 → **$284.70**
+- **28%** `iheart` Liga Undercrown Shade Gordito [Box of 25] = $8.26/stick — $285.75 → **$206.38**
+- **28%** `iheart` Liga Undercrown Sun Grown Toro Tubo - Discontinued [Box of 25] = $7.48/stick — $258.75 → **$186.88**
+- **28%** `iheart` Arturo Fuente Hemingway Untold Story Maduro [Box of 25] = $14.96/stick — $517.50 → **$374.00**
+- **26%** `iheart` The Tabernacle Havana CT142 Corona [5 Pack] = $9.00/stick — $60.80 → **$45.00**
+- **25%** `iheart` Liga Privada H99 Super Ancho [Box of 10] = $14.85/stick — $199.00 → **$148.53**
+- **25%** `iheart` Alma Fuerte Robustus Corto [Box of 20] = $8.99/stick — $239.84 → **$179.88**
+- **25%** `iheart` OpusX Pussy Cats [5 Pack] = $21.00/stick — $140.00 → **$105.00**
+
+## New products  (19)
+- `cigargod` OpusX BBMF combo (To ship by Dec 18) [Default Title] — $1,639.70
+- `iheart` Millennium Petit Corona [Box of 25] = $16.80/stick — $420.00
+- `iheart` Viking Ragnarok Gordo II [Box of 25] = $15.00/stick — $375.00
+- `cigargod` OpusX 20th Blue Robusto Tin of 3 & Best Seller Maduro Box of 25 Combo [Default Title] — $356.04
+- `cigargod` Viaje Piña Green & Yellow pre-order [Green R Box of 24] = $10.54/stick — $253.00
+- `cigargod` Viaje Piña Green & Yellow pre-order [Green T Box of 24] = $10.54/stick — $253.00
+- `cigargod` Viaje Piña Green & Yellow pre-order [Yellow R Box of 24] = $10.12/stick — $243.00
+- `cigargod` Viaje Piña Green & Yellow pre-order [Yellow T Box of 24] = $10.12/stick — $243.00
+- `cigargod` Plasencia Alma Fuerte Sixto II [Box of 10] = $22.20/stick — $221.99
+- `iheart` Aniversario No.2 - Discontinued [Box of 4] = $40.00/stick — $160.00
+- `cigargod` Plasencia Alma Fuerte Sixto II [5 Pack] = $22.20/stick — $111.00
+- `iheart` Millennium Petit Corona [5 Pack] = $19.90/stick — $99.50
+- `iheart` Viking Ragnarok Gordo II [5 Pack] = $17.00/stick — $85.00
+- `iheart` Winston Churchill The Late Hour Petit Panetela [Box of 5] = $9.80/stick — $49.00
+- `iheart` Aniversario No.2 - Discontinued [Single] = $40.00/stick — $40.00
+- `cigargod` Plasencia Alma Fuerte Sixto II [Single] = $22.99/stick — $22.99
+- `iheart` Millennium Petit Corona [Single] = $19.90/stick — $19.90
+- `iheart` Viking Ragnarok Gordo II [Single] = $17.00/stick — $17.00
+- `iheart` Winston Churchill The Late Hour Petit Panetela [Single] = $10.90/stick — $10.90 _(out of stock)_
+
+## New variants on existing products  (1)
+- `cigargod` Rocky Patel America 250 [Bundle of 25] = $13.50/stick — $337.50
+
+## Cheap restocks  (1)
+- `cigarsdirect` Macanudo Cafe Miniatures [80 Cigarillos] = $1.83/stick — back at $146.61 (61% of its next tier)
+
+## Cheaper than the same cigar elsewhere  (8) — _unverified, check the vitola_
+- **35% under** `iheart` Freud Alterego Robusto [Box of 10] = $16.90/stick vs $26.00/stick at `cigarsdirect` (Freud AlterEgo Robusto)
+- **34% under** `iheart` Sobremesa Brulee Wagashi [Box of 13] = $12.55/stick vs $18.95/stick at `greenwich` (Sobremesa Brulee Wagashi)
+- **32% under** `iheart` Liga Privada Unico Serie L40 [Box of 15] = $12.96/stick vs $19.00/stick at `tccigar` (Liga Privada Unico Serie L40)
+- **31% under** `iheart` EGM Media Coronas [5 Pack] = $11.40/stick vs $16.50/stick at `mrbundles` (EGM Media Coronas)
+- **31% under** `iheart` The Tabernacle Broadleaf Corona [Box of 24] = $8.17/stick vs $11.79/stick at `sunofagun` (The Tabernacle Corona Broadleaf)
+- **30% under** `iheart` Tatuaje Surrogates Bone Crusher [Box of 20] = $6.65/stick vs $9.50/stick at `greenwich` (Tatuaje Surrogates Bone Crusher)
+- **27% under** `iheart` Rare Pink Vintage 1960's Short Story [Box of 5] = $16.77/stick vs $23.00/stick at `greenwich` (Arturo Fuente Rare Pink Vintage 1960s Series Short Story)
+- **26% under** `iheart` Liga Privada H99 Super Ancho [Box of 10] = $14.85/stick vs $20.20/stick at `tccigar` (Liga Privada H99 Super Ancho)

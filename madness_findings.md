@@ -2110,3 +2110,35 @@ compared against 10 retailers and 33 previous Monday Madness runs
 | 3 | Liga Privada Unico Serie L40 [Box of 15] | $299.00 → **$269.10** | $17.94 | -10% on-site ($299.00 → $269.10, compare_at); -6% vs $19.00/stick at tccigar (in stock); also discounted on 2026-12-13 at $17.94 |
 | 4 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $207.50 → **$186.75** | $18.68 | -10% on-site ($207.50 → $186.75, compare_at); -5% vs $19.70/stick at tccigar (in stock); also discounted on 2026-12-13 at $18.68 |
 | 5 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $197.50 → **$177.75** | $17.77 | -10% on-site ($197.50 → $177.75, compare_at); -5% vs $18.70/stick at tccigar (in stock); also discounted on 2026-12-13 at $17.77 |
+
+
+---
+
+# Monday Madness — 2026-12-14
+77 variants marked down on-site · these revert within ~24h
+compared against 10 retailers and 33 previous Monday Madness runs
+
+## Top 10 picks · $1,853.68 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Liga Privada Unico Serie L40 [Box of 15] | $299.00 → **$194.35** | $12.96 | -35% on-site ($299.00 → $194.35, compare_at); -32% vs $19.00/stick at tccigar (in stock); also discounted on 2026-12-13 at $17.94 |
+| 2 | Arturo Fuente Hemingway Untold Story Madur [Box of 25] | $575.00 → **$374.00** | $14.96 | -35% on-site ($575.00 → $374.00, compare_at); -28% vs $20.92/stick at cigargod (in stock); also discounted on 2026-12-13 at $20.70 |
+| 3 | Alma Fuerte Colorado Claro Eduardo I Toro [Box of 10] | $233.00 → **$139.80** | $13.98 | -40% on-site ($233.00 → $139.80, compare_at); -28% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-13 at $18.64 |
+| 4 | Liga Privada H99 Super Ancho [Box of 10] | $228.50 → **$148.53** | $14.85 | -35% on-site ($228.50 → $148.53, compare_at); -26% vs $20.20/stick at tccigar (in stock); also discounted on 2026-12-13 at $19.90 |
+| 5 | Freud Alterego Robusto [Box of 10] | $260.00 → **$169.00** | $16.90 | -35% on-site ($260.00 → $169.00, compare_at); -35% vs $26.00/stick at cigarsdirect (in stock); also discounted on 2026-12-13 at $23.40 |
+| 6 | Avo XO Intermezzo [Box of 20] | $265.00 → **$159.00** | $7.95 | -40% on-site ($265.00 → $159.00, compare_at); -23% vs $10.29/stick at sunofagun (in stock); also discounted on 2026-12-13 at $11.93 |
+| 7 | Liga Privada H99 Toro [Box of 24] | $438.00 → **$284.70** | $11.86 | -35% on-site ($438.00 → $284.70, compare_at); -18% vs $14.49/stick at sunofagun (in stock); also discounted on 2026-12-13 at $16.43 |
+| 8 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $207.50 → **$145.25** | $14.53 | -30% on-site ($207.50 → $145.25, compare_at); -26% vs $19.70/stick at tccigar (in stock); also discounted on 2026-12-13 at $18.68 |
+| 9 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $197.50 → **$138.25** | $13.82 | -30% on-site ($197.50 → $138.25, compare_at); -26% vs $18.70/stick at tccigar (in stock); also discounted on 2026-12-13 at $17.77 |
+| 10 | Winston Churchill Blenheim - Discontinued [Box of 4] | $168.00 → **$100.80** | $25.20 | -40% on-site ($168.00 → $100.80, compare_at); no listing at all at the other retailers; also discounted on 2026-12-13 at $37.80 |
+
+## Top 5 picks · $1,025.68 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Liga Privada Unico Serie L40 [Box of 15] | $299.00 → **$194.35** | $12.96 | -35% on-site ($299.00 → $194.35, compare_at); -32% vs $19.00/stick at tccigar (in stock); also discounted on 2026-12-13 at $17.94 |
+| 2 | Arturo Fuente Hemingway Untold Story Madur [Box of 25] | $575.00 → **$374.00** | $14.96 | -35% on-site ($575.00 → $374.00, compare_at); -28% vs $20.92/stick at cigargod (in stock); also discounted on 2026-12-13 at $20.70 |
+| 3 | Alma Fuerte Colorado Claro Eduardo I Toro [Box of 10] | $233.00 → **$139.80** | $13.98 | -40% on-site ($233.00 → $139.80, compare_at); -28% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-13 at $18.64 |
+| 4 | Liga Privada H99 Super Ancho [Box of 10] | $228.50 → **$148.53** | $14.85 | -35% on-site ($228.50 → $148.53, compare_at); -26% vs $20.20/stick at tccigar (in stock); also discounted on 2026-12-13 at $19.90 |
+| 5 | Freud Alterego Robusto [Box of 10] | $260.00 → **$169.00** | $16.90 | -35% on-site ($260.00 → $169.00, compare_at); -35% vs $26.00/stick at cigarsdirect (in stock); also discounted on 2026-12-13 at $23.40 |
