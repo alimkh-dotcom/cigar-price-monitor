@@ -6076,3 +6076,26 @@ previous run 2026-12-13T12:02:07+00:00 · 37,526 variants tracked
 
 ## New products  (1)
 - `mrbundles` KELNER MRBUNDLES "UFB" (5 Pack) [Default Title] — $190.00
+
+
+---
+
+# Cigar price monitor — 2026-12-14T00:01:58+00:00
+previous run 2026-12-13T22:02:00+00:00 · 37,531 variants tracked
+
+## ⚑ Standing watch  (8)
+- **OpusX** — price cut 5% from $55.00: `tobaccoreserve` Arturo Fuente Opus X No. 77 Baby Shark Single cigar = $52.50/stick — $52.50
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Fuente Fuente (5⅝ × 46) — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles PerfecXion No. 4 (5 3/16 × 43) — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles PerfecXion X (6¼ × 48) — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Reserva d'Chateau (7 × 48) — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Robusto (5¼ × 50) — $75.00
+- **Rare Pink** — price cut 9% from $27.50: `tobaccoreserve` Arturo Fuente Rare Pink Queen of Hearts Default Title — $25.00
+- **Rare Pink** — price cut 9% from $22.00: `tobaccoreserve` Arturo Fuente Rare Pink Signature Default Title — $20.00
+
+## New products  (5)
+- `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [Reserva d'Chateau (7 × 48)] — $75.00
+- `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [PerfecXion X (6¼ × 48)] — $75.00
+- `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [Fuente Fuente (5⅝ × 46)] — $75.00
+- `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [Robusto (5¼ × 50)] — $75.00
+- `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [PerfecXion No. 4 (5 3/16 × 43)] — $75.00
