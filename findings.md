@@ -6099,3 +6099,20 @@ previous run 2026-12-13T22:02:00+00:00 · 37,531 variants tracked
 - `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [Fuente Fuente (5⅝ × 46)] — $75.00
 - `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [Robusto (5¼ × 50)] — $75.00
 - `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles [PerfecXion No. 4 (5 3/16 × 43)] — $75.00
+
+
+---
+
+# Cigar price monitor — 2026-12-14T12:02:01+00:00
+previous run 2026-12-14T00:01:58+00:00 · 37,531 variants tracked
+
+## ⚑ Standing watch  (9)
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Happy Ending 5-Pack = $30.80/stick — $154.00
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Happy Ending Box of 10 = $33.00/stick — $330.00
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Happy Ending Single = $30.80/stick — $30.80
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Signature 5-Pack = $29.70/stick — $148.50
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Signature Box of 25 = $26.40/stick — $660.00
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Signature Single = $29.70/stick — $29.70
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art 5-Pack = $30.80/stick — $154.00
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art Box of 25 = $26.40/stick — $660.00
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Black Pink Vintage 1960s Series Work of Art Single = $30.80/stick — $30.80
