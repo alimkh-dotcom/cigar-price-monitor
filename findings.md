@@ -6315,3 +6315,38 @@ previous run 2026-12-14T22:03:02+00:00 · 37,536 variants tracked
 - `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau [Box of 32] = $48.28/stick — $1,545.00
 - `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau [5 Pack] = $48.28/stick — $241.40
 - `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau [Single] = $42.29/stick — $42.29
+
+
+---
+
+# Cigar price monitor — 2026-12-15T12:02:08+00:00
+previous run 2026-12-15T00:01:59+00:00 · 37,539 variants tracked
+
+## ⚑ Standing watch  (6)
+- **OpusX** — GONE from the catalogue (was $356.04): `cigargod` OpusX 20th Blue Robusto Tin of 3 & Best Seller Maduro Box of 25 Combo Default Title
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X Belicoso XXX Toymaker Vintage Series 2014 Default Title — $202.50
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X El Gran Opus Toymaker Vintage Series 2020 Default Title — $295.35
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X Forbidden X Belicoso Toymaker Vintage Series 2021 Default Title — $143.40
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X Forbidden X Gran Robusto Toymaker Vintage Series 2021 Default Title — $244.75
+- **OpusX** — NEW listing: `cigargod` OpusX 20th Blue Robusto Tin of 3 & Best Seller Maduro Box of 25 Combo Best seller box replaced with short story box of 25 = $14.24/stick — $356.04
+
+## Price drops ≥20%  (12)
+- **20%** `tobaccoreserve` God of Fire Serie B [Robusto / Single] — $29.00 → **$23.20**
+- **20%** `tobaccoreserve` God of Fire Serie B [Robusto Gordo 54 / 5-Pack] — $156.00 → **$124.80**
+- **20%** `tobaccoreserve` God of Fire Serie B [Robusto Gordo 54 / Box of 10] = $24.96/stick — $312.00 → **$249.60**
+- **20%** `tobaccoreserve` God of Fire Serie B [Gran Toro / 5-Pack] — $164.00 → **$131.20** _(out of stock)_
+- **20%** `tobaccoreserve` God of Fire Serie B [Gran Toro / Box of 10] = $26.24/stick — $328.00 → **$262.40** _(out of stock)_
+- **20%** `tobaccoreserve` God of Fire Carlito [Diadema 56 / Single] — $34.00 → **$27.20**
+- **20%** `tobaccoreserve` God of Fire Don Carlos [Robusto Gordo 54 / 5-Pack] — $156.00 → **$124.80**
+- **20%** `tobaccoreserve` God of Fire Don Carlos [Robusto Gordo 54 / Box of 10] = $24.96/stick — $312.00 → **$249.60**
+- **20%** `tobaccoreserve` God of Fire Don Carlos [Toro / Single] — $30.70 → **$24.56**
+- **20%** `tobaccoreserve` God of Fire Don Carlos [Toro / 5-Pack] — $153.50 → **$122.80**
+- **20%** `tobaccoreserve` God of Fire Don Carlos [Toro / Box of 10] = $24.56/stick — $307.00 → **$245.60**
+- **20%** `tobaccoreserve` God of Fire Serie Aniversario [Diadema 60 / Single] — $33.70 → **$26.96**
+
+## New products  (5)
+- `cigargod` OpusX 20th Blue Robusto Tin of 3 & Best Seller Maduro Box of 25 Combo [Best seller box replaced with short story box of 25] = $14.24/stick — $356.04
+- `tccigar` Arturo Fuente Opus X El Gran Opus Toymaker Vintage Series 2020 [Default Title] — $295.35
+- `tccigar` Arturo Fuente Opus X Forbidden X Gran Robusto Toymaker Vintage Series 2021 [Default Title] — $244.75
+- `tccigar` Arturo Fuente Opus X Belicoso XXX Toymaker Vintage Series 2014 [Default Title] — $202.50
+- `tccigar` Arturo Fuente Opus X Forbidden X Belicoso Toymaker Vintage Series 2021 [Default Title] — $143.40
