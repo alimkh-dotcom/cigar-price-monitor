@@ -2142,3 +2142,35 @@ compared against 10 retailers and 33 previous Monday Madness runs
 | 3 | Alma Fuerte Colorado Claro Eduardo I Toro [Box of 10] | $233.00 → **$139.80** | $13.98 | -40% on-site ($233.00 → $139.80, compare_at); -28% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-13 at $18.64 |
 | 4 | Liga Privada H99 Super Ancho [Box of 10] | $228.50 → **$148.53** | $14.85 | -35% on-site ($228.50 → $148.53, compare_at); -26% vs $20.20/stick at tccigar (in stock); also discounted on 2026-12-13 at $19.90 |
 | 5 | Freud Alterego Robusto [Box of 10] | $260.00 → **$169.00** | $16.90 | -35% on-site ($260.00 → $169.00, compare_at); -35% vs $26.00/stick at cigarsdirect (in stock); also discounted on 2026-12-13 at $23.40 |
+
+
+---
+
+# Monday Madness — 2026-12-15
+77 variants marked down on-site · these revert within ~24h
+compared against 10 retailers and 34 previous Monday Madness runs
+
+## Top 10 picks · $1,595.53 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Liga Privada Unico Serie L40 [Box of 15] | $299.00 → **$194.35** | $12.96 | -35% on-site ($299.00 → $194.35, compare_at); -32% vs $19.00/stick at tccigar (in stock); also discounted on 2026-12-14 at $12.96 |
+| 2 | Alma Fuerte Colorado Claro Eduardo I Toro [Box of 10] | $233.00 → **$139.80** | $13.98 | -40% on-site ($233.00 → $139.80, compare_at); -28% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-14 at $13.98 |
+| 3 | Arturo Fuente Hemingway Untold Story Madur [Box of 25] | $575.00 → **$374.00** | $14.96 | -35% on-site ($575.00 → $374.00, compare_at); -28% vs $20.92/stick at cigargod (in stock); also discounted on 2026-12-14 at $14.96 |
+| 4 | Rare Pink Vintage 1960's Short Story [Box of 5] | $129.00 → **$83.85** | $16.77 | -35% on-site ($129.00 → $83.85, compare_at); -27% vs $23.00/stick at greenwich (in stock); also discounted on 2026-12-14 at $16.77 |
+| 5 | Liga Privada H99 Super Ancho [Box of 10] | $228.50 → **$148.53** | $14.85 | -35% on-site ($228.50 → $148.53, compare_at); -26% vs $20.20/stick at tccigar (in stock); also discounted on 2026-12-14 at $14.85 |
+| 6 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $207.50 → **$145.25** | $14.53 | -30% on-site ($207.50 → $145.25, compare_at); -26% vs $19.70/stick at tccigar (in stock); also discounted on 2026-12-14 at $14.53 |
+| 7 | Liga Privada 10 Aniversario Seleccion Merc [Box of 10] | $197.50 → **$138.25** | $13.82 | -30% on-site ($197.50 → $138.25, compare_at); -26% vs $18.70/stick at tccigar (in stock); also discounted on 2026-12-14 at $13.82 |
+| 8 | Freud Alterego Robusto [Box of 10] | $260.00 → **$169.00** | $16.90 | -35% on-site ($260.00 → $169.00, compare_at); -35% vs $26.00/stick at cigarsdirect (in stock); also discounted on 2026-12-14 at $16.90 |
+| 9 | Colorado Claro Special R [5 Pack] | $150.00 → **$97.50** | $19.50 | -35% on-site ($150.00 → $97.50, compare_at); -35% vs $30.00/stick at cigarsdirect (in stock); also discounted on 2026-12-14 at $19.50 |
+| 10 | OpusX Pussy Cats [5 Pack] | $140.00 → **$105.00** | $21.00 | -25% on-site ($140.00 → $105.00, compare_at); -26% vs $28.21/stick at greenwich (in stock); also discounted on 2026-12-14 at $21.00 |
+
+## Top 5 picks · $940.53 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Liga Privada Unico Serie L40 [Box of 15] | $299.00 → **$194.35** | $12.96 | -35% on-site ($299.00 → $194.35, compare_at); -32% vs $19.00/stick at tccigar (in stock); also discounted on 2026-12-14 at $12.96 |
+| 2 | Alma Fuerte Colorado Claro Eduardo I Toro [Box of 10] | $233.00 → **$139.80** | $13.98 | -40% on-site ($233.00 → $139.80, compare_at); -28% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-14 at $13.98 |
+| 3 | Arturo Fuente Hemingway Untold Story Madur [Box of 25] | $575.00 → **$374.00** | $14.96 | -35% on-site ($575.00 → $374.00, compare_at); -28% vs $20.92/stick at cigargod (in stock); also discounted on 2026-12-14 at $14.96 |
+| 4 | Rare Pink Vintage 1960's Short Story [Box of 5] | $129.00 → **$83.85** | $16.77 | -35% on-site ($129.00 → $83.85, compare_at); -27% vs $23.00/stick at greenwich (in stock); also discounted on 2026-12-14 at $16.77 |
+| 5 | Liga Privada H99 Super Ancho [Box of 10] | $228.50 → **$148.53** | $14.85 | -35% on-site ($228.50 → $148.53, compare_at); -26% vs $20.20/stick at tccigar (in stock); also discounted on 2026-12-14 at $14.85 |

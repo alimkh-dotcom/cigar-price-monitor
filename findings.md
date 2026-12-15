@@ -6220,3 +6220,98 @@ previous run 2026-12-14T12:02:01+00:00 · 37,532 variants tracked
 - **30% under** `iheart` Tatuaje Surrogates Bone Crusher [Box of 20] = $6.65/stick vs $9.50/stick at `greenwich` (Tatuaje Surrogates Bone Crusher)
 - **27% under** `iheart` Rare Pink Vintage 1960's Short Story [Box of 5] = $16.77/stick vs $23.00/stick at `greenwich` (Arturo Fuente Rare Pink Vintage 1960s Series Short Story)
 - **26% under** `iheart` Liga Privada H99 Super Ancho [Box of 10] = $14.85/stick vs $20.20/stick at `tccigar` (Liga Privada H99 Super Ancho)
+
+
+---
+
+# Cigar price monitor — 2026-12-15T00:01:59+00:00
+previous run 2026-12-14T22:03:02+00:00 · 37,536 variants tracked
+
+## ⚑ Standing watch  (81)
+- **OpusX** — price cut 10% from $52.50: `tobaccoreserve` Arturo Fuente Opus X No. 77 Baby Shark Single cigar = $47.25/stick — $47.25
+- **OpusX** — price cut 10% from $31.65: `tobaccoreserve` Arturo Fuente Opus X Oro Oscuro Belicoso XXX Single cigar = $28.49/stick — $28.49
+- **OpusX** — price cut 10% from $40.47: `tobaccoreserve` Arturo Fuente Opus X PerfecXion 77 Shark Single cigar = $36.42/stick — $36.42
+- **OpusX** — price cut 10% from $34.05: `tobaccoreserve` Arturo Fuente Opus X Robusto Single cigar = $30.65/stick — $30.65
+- **OpusX** — price cut 10% from $800.00: `tobaccoreserve` Arturo Fuente Opus X Summer of Love Sampler (10 Cigars) Box of 10 = $72.00/stick — $720.00
+- **OpusX** — price cut 10% from $85.00: `tobaccoreserve` Fuente Fuente Forbidden X Maduro — Single Cigar Churchill Maduro — $76.50
+- **OpusX** — price cut 10% from $85.00: `tobaccoreserve` Fuente Fuente Forbidden X Maduro — Single Cigar Toro Maduro — $76.50
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Double Robusto — $58.50
+- **OpusX** — price cut 10% from $62.50: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Robusto — $56.25
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Fuente Fuente Forbidden X — Single Cigar Toro — $58.50
+- **OpusX** — price cut 10% from $105.00: `tobaccoreserve` Fuente Fuente Opus X 2020 Dubai Arena d’Amor Single cigar = $94.50/stick — $94.50
+- **OpusX** — price cut 10% from $80.00: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Father & Son Single cigar = $72.00/stick — $72.00
+- **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Fuente Fuente Opus X 888 Especiale Natural Default Title — $67.50
+- **OpusX** — price cut 10% from $125.00: `tobaccoreserve` Fuente Fuente Opus X Fuente Fuente Corona 5 Pack = $22.50/stick — $112.50
+- **OpusX** — price cut 10% from $25.00: `tobaccoreserve` Fuente Fuente Opus X Fuente Fuente Corona Single = $22.50/stick — $22.50
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Fuente Fuente Opus X Magnum O Default Title — $58.50
+- **OpusX** — price cut 10% from $42.50: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Fuente Fuente — Single Cigar Single cigar = $38.25/stick — $38.25
+- **OpusX** — price cut 10% from $40.00: `tobaccoreserve` Fuente Fuente Opus X OXO Oro Oscuro Robusto — Single Cigar Single cigar = $36.00/stick — $36.00
+- **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Piramide 56 Especiale Default Title — $67.50
+- **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Shark Default Title — $67.50
+- **OpusX** — price cut 10% from $68.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Carlito's A / Single — $61.20
+- **OpusX** — price cut 10% from $232.50: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto / 5-Pack — $209.25
+- **OpusX** — price cut 10% from $465.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto / Box of 10 = $41.85/stick — $418.50
+- **OpusX** — price cut 10% from $46.50: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto / Single — $41.85
+- **OpusX** — price cut 10% from $48.75: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto Tubo / Single — $43.88
+- **OpusX** — price cut 10% from $47.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Piramide / Single — $42.30
+- **OpusX** — price cut 10% from $210.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / 5-Pack — $189.00
+- **OpusX** — price cut 10% from $420.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / Box of 10 = $37.80/stick — $378.00
+- **OpusX** — price cut 10% from $42.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / Single — $37.80
+- **OpusX** — price cut 10% from $47.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Toro / Single — $42.30
+- **OpusX** — price cut 10% from $67.50: `tobaccoreserve` Fuente Fuente Opus X Tiger Shark Default Title — $60.75
+- **OpusX** — price cut 10% from $55.00: `tobaccoreserve` Fuente Fuente OpusX ForbiddenX 13 Amor Sensual Single cigar = $49.50/stick — $49.50
+- **OpusX** — price cut 10% from $177.60: `tobaccoreserve` Fuente Opus X USA 250 Elie Bleu Exclusive — Single Cigar (Pre-Order) Single cigar = $159.84/stick — $159.84
+- **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Opus X Forbidden X PerfecXion X – Toymaker Vintage Series 2021 — Single Cigar Single cigar = $67.50/stick — $67.50
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Fuente Fuente (5⅝ × 46) — $58.50
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles PerfecXion No. 4 (5 3/16 × 43) — $58.50
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles PerfecXion X (6¼ × 48) — $58.50
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Reserva d'Chateau (7 × 48) — $58.50
+- **OpusX** — price cut 10% from $65.00: `tobaccoreserve` Opus X Holiday Collection Rare Sampler – Destino al Siglo Singles Robusto (5¼ × 50) — $58.50
+- **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Opus X Keeper of the Flame – Toymaker Vintage Series 2020 — Single Cigar Single cigar = $67.50/stick — $67.50
+- **OpusX** — price cut 10% from $105.00: `tobaccoreserve` Opus X LBMF Toymaker Vintage 2015 Default Title — $94.50
+- **OpusX** — price cut 10% from $75.00: `tobaccoreserve` Opus X ReXilient Churchill Single cigar = $67.50/stick — $67.50
+- **OpusX** — price cut 10% from $1,600.00: `tobaccoreserve` Opus X Society Blue – La Edición de la Sociedad Box of 20 = $72.00/stick — $1,440.00
+- **OpusX** — price cut 10% from $87.50: `tobaccoreserve` Opus X Society Blue – La Edición de la Sociedad Single cigar = $78.75/stick — $78.75
+- **OpusX** — price cut 10% from $1,080.00: `tobaccoreserve` Opus X Society Gold & Bullet Box of 12 = $81.00/stick — $972.00
+- **OpusX** — price cut 10% from $105.00: `tobaccoreserve` Opus X Society Gold & Bullet Single cigar = $94.50/stick — $94.50
+- **OpusX** — price cut 10% from $125.00: `tobaccoreserve` Opus X The Greatest Show Default Title — $112.50
+- **OpusX** — price cut 10% from $85.00: `tobaccoreserve` Opus X Vintage Toymaker Belicoso XXX Default Title — $76.50
+- **OpusX** — NEW listing: `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau 5 Pack = $48.28/stick — $241.40
+- **OpusX** — NEW listing: `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau Box of 32 = $48.28/stick — $1,545.00
+- **OpusX** — NEW listing: `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau Single = $42.29/stick — $42.29
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Fuente Aged Selection Opus X Angel's Share Toro Default Title — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Fuente Fuente Opus X Tauros the Bull Default Title — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $110.00: `tobaccoreserve` Opus X 20th Anniversary Heaven & Earth (New Vitola) — Single Cigar (Pre-Order) Default Title — $99.00
+- **OpusX Heaven & Earth** — price cut 10% from $100.00: `tobaccoreserve` Opus X Angel's Share Stairway to Heaven Single cigar = $90.00/stick — $90.00
+- **OpusX Heaven & Earth** — price cut 10% from $85.00: `tobaccoreserve` Opus X Heaven & Earth Big B Pre-order single – ships Dec 19 — $76.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Carlito's X Rare Purple Diadema 56 Pre-order single – ships Dec 19 — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $72.50: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2024 Edition – Aged 2 Years Default Title — $65.25
+- **OpusX Heaven & Earth** — price cut 10% from $72.50: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2025 Edition Pre-order single – ships Dec 19 — $65.25
+- **OpusX Heaven & Earth** — price cut 10% from $72.50: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Maduro – 2025 Edition Single cigar = $65.25/stick — $65.25
+- **OpusX Heaven & Earth** — price cut 10% from $72.50: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Natural – 2024 Edition – 2 Years Aged Pre-order single – ships Dec 19 — $65.25
+- **OpusX Heaven & Earth** — price cut 10% from $72.50: `tobaccoreserve` Opus X Heaven & Earth El Escorpion Natural – 2024 Edition – 2 Years Aged Single cigar = $65.25/stick — $65.25
+- **OpusX Heaven & Earth** — price cut 10% from $395.00: `tobaccoreserve` Opus X Heaven & Earth Opus 5 Opus 5 Set — $355.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Purple Rain Torpedo Pre-order single – ships Dec 19 — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Purple Rain Torpedo Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $450.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Cigar Selection (6) 6-Cigar Selection = $67.50/stick — $405.00
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Diadema 54 Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Diadema 56 Pre-order single – ships Dec 19 — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Diadema 56 Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Diadema 60 Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Double Corona – 2025 Edition Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $80.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Torpedo – 2024 Edition – 2 Years Aged Default Title — $72.00
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Torpedo Pre-order single – ships Dec 19 — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Rare Black Torpedo Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $750.00: `tobaccoreserve` Opus X Heaven & Earth Scorpio Maduro Box of 10 = $67.50/stick — $675.00
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Scorpio Maduro Pre-order single – ships Dec 19 — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Scorpio Maduro Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Maduro Pre-order single – ships Dec 19 — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Maduro Single cigar = $67.50/stick — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Natural Pre-order single – ships Dec 19 — $67.50
+- **OpusX Heaven & Earth** — price cut 10% from $75.00: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Natural Single cigar = $67.50/stick — $67.50
+
+## New products  (4)
+- `mrbundles` LA FLOR DOMINICANA ANDALUSIAN BULL S.T. DUPONT [Default Title] — $2,200.00
+- `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau [Box of 32] = $48.28/stick — $1,545.00
+- `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau [5 Pack] = $48.28/stick — $241.40
+- `iheart` OpusX OXO Oro Oscuro Reserva D'Chateau [Single] = $42.29/stick — $42.29
