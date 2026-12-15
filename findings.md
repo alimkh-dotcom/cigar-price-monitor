@@ -6350,3 +6350,39 @@ previous run 2026-12-15T00:01:59+00:00 · 37,539 variants tracked
 - `tccigar` Arturo Fuente Opus X Forbidden X Gran Robusto Toymaker Vintage Series 2021 [Default Title] — $244.75
 - `tccigar` Arturo Fuente Opus X Belicoso XXX Toymaker Vintage Series 2014 [Default Title] — $202.50
 - `tccigar` Arturo Fuente Opus X Forbidden X Belicoso Toymaker Vintage Series 2021 [Default Title] — $143.40
+
+
+---
+
+# Cigar price monitor — 2026-12-15T22:02:08+00:00
+previous run 2026-12-15T12:02:08+00:00 · 37,551 variants tracked
+
+## ⚑ Standing watch  (5)
+- **OpusX** — GONE from the catalogue (was $200.00): `jackschwartz` OpusX 25th Anniversary Perfecto Single
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X LBMF Toymaker Vintage Series 2015 Default Title — $151.90
+- **OpusX** — price cut 22% from $255.00: `cigarsdirect` Arturo Fuente OpusX 25 Year Perfecto 1 Cigar = $200.00/stick — $200.00
+- **OpusX** — price cut 22% from $5,100.00: `cigarsdirect` Arturo Fuente OpusX 25 Year Perfecto Box of 20 = $200.00/stick — $4,000.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Tributo Default Title — $95.00
+
+## Price drops ≥20%  (2)
+- **22%** `cigarsdirect` Arturo Fuente OpusX 25 Year Perfecto [1 Cigar] = $200.00/stick — $255.00 → **$200.00**
+- **22%** `cigarsdirect` Arturo Fuente OpusX 25 Year Perfecto [Box of 20] = $200.00/stick — $5,100.00 → **$4,000.00**
+
+## New products  (13)
+- `cigargod` Arturo Fuente Don Carlos Sangre de Toro combo [Default Title] — $264.35 _(out of stock)_
+- `jackschwartz` Opus X 25th Anniversary GREEN Reserva D'Chateau Tin [Tin of 3] = $76.67/stick — $230.00 _(out of stock)_
+- `jackschwartz` Plasencia Alma del Cielo Celeste [Box of 10] = $22.73/stick — $227.25
+- `jackschwartz` Opus X 25th Anniversary GREEN Perfecto X Tin of 3 [Tin of 3] = $75.00/stick — $225.00 _(out of stock)_
+- `jackschwartz` Opus X 25th Anniversary GREEN Robusto Tin [Tin of 3] = $73.33/stick — $220.00 _(out of stock)_
+- `jackschwartz` Arturo Fuente Brevas Royale Maduro [Box of 50] = $4.36/stick — $218.00
+- `tccigar` Arturo Fuente Opus X LBMF Toymaker Vintage Series 2015 [Default Title] — $151.90
+- `iheart` Fuente Fan Favourites - Sampler (5 Cigars) [5 Pack] = $25.00/stick — $125.00
+- `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Tributo [Default Title] — $95.00
+- `iheart` Maduro Night - Sampler (5 Cigars) [5 Pack] = $11.00/stick — $55.00
+- `iheart` Everyday Fiver - Sampler (5 Cigars) [5 Pack] = $9.20/stick — $46.00
+- `iheart` Le Bijou Flight - Sampler (5 Cigars) [5 Pack] = $9.20/stick — $46.00
+- `jackschwartz` Plasencia Alma del Cielo Celeste [Single] = $25.50/stick — $25.50
+
+## Newly inflated variants  (2)
+- `iheart` illusione Fume D'Amour Clementes [5 Pack] = $12.50/stick — $43.75 → $62.50; now $12.50/stick vs $10.25 for its sibling
+- `iheart` Foundation 10th Aniversario Salomon [5 Pack] = $37.50/stick — $135.00 → $187.50; now $37.50/stick vs $31.50 for its sibling
