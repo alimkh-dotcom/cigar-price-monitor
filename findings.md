@@ -6386,3 +6386,15 @@ previous run 2026-12-15T12:02:08+00:00 · 37,551 variants tracked
 ## Newly inflated variants  (2)
 - `iheart` illusione Fume D'Amour Clementes [5 Pack] = $12.50/stick — $43.75 → $62.50; now $12.50/stick vs $10.25 for its sibling
 - `iheart` Foundation 10th Aniversario Salomon [5 Pack] = $37.50/stick — $135.00 → $187.50; now $37.50/stick vs $31.50 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-16T00:02:01+00:00
+previous run 2026-12-15T22:02:08+00:00 · 37,552 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth BBMF Natural Single = $92.50/stick — $92.50
+
+## New products  (1)
+- `iheart` Davidoff Discovery - Sampler (5 Cigars) [5 Pack] = $17.40/stick — $87.00
