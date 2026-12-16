@@ -6398,3 +6398,35 @@ previous run 2026-12-15T22:02:08+00:00 · 37,552 variants tracked
 
 ## New products  (1)
 - `iheart` Davidoff Discovery - Sampler (5 Cigars) [5 Pack] = $17.40/stick — $87.00
+
+
+---
+
+# Cigar price monitor — 2026-12-16T12:02:09+00:00
+previous run 2026-12-16T00:02:01+00:00 · 37,561 variants tracked
+
+## ⚑ Standing watch  (11)
+- **OpusX** — price cut 6% from $61.20: `tobaccoreserve` Fuente Fuente Opus X The Lost City Carlito's A / Single — $57.80
+- **OpusX** — price cut 6% from $209.25: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto / 5-Pack — $197.63
+- **OpusX** — price cut 6% from $418.50: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto / Box of 10 = $39.52/stick — $395.25
+- **OpusX** — price cut 6% from $41.85: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto / Single — $39.53
+- **OpusX** — price cut 6% from $43.88: `tobaccoreserve` Fuente Fuente Opus X The Lost City Double Robusto Tubo / Single — $41.44
+- **OpusX** — price cut 6% from $42.30: `tobaccoreserve` Fuente Fuente Opus X The Lost City Piramide / Single — $39.95
+- **OpusX** — price cut 6% from $189.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / 5-Pack — $178.50
+- **OpusX** — price cut 6% from $378.00: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / Box of 10 = $35.70/stick — $357.00
+- **OpusX** — price cut 6% from $37.80: `tobaccoreserve` Fuente Fuente Opus X The Lost City Robusto / Single — $35.70
+- **OpusX** — price cut 6% from $42.30: `tobaccoreserve` Fuente Fuente Opus X The Lost City Toro / Single — $39.95
+- **Rare Pink** — price cut 6% from $20.00: `tobaccoreserve` Arturo Fuente Rare Pink Signature Default Title — $18.75
+
+## New products  (8)
+- `mrbundles` Lampert Edicion Oscura Toro [BOX OF 10] = $20.00/stick — $200.00
+- `mrbundles` FOUNDATION OLMEC MADURO TORO [Box of 12] = $16.44/stick — $197.28
+- `mrbundles` Lampert Edicion Oscura Toro [5 PACK] = $20.00/stick — $100.00
+- `mrbundles` FOUNDATION OLMEC MADURO TORO [6 Pack] = $16.44/stick — $98.64
+- `sunofagun` The Midnight Ten — New Year's Eve Cigar Sampler, 10 Cigars [Default Title] — $79.95
+- `sunofagun` The Chateau Fuente Sun Grown Vertical — Chateau Fuente Sun Grown Cigar Sampler, Six Sizes [Default Title] — $64.95
+- `sunofagun` The Rosado Magnum Vertical — Fuente Rosado Magnum R Cigar Sampler, All Six Sizes [Default Title] — $64.95
+- `sunofagun` Blackened S84 Tin of 10 [Tin of 10] = $2.80/stick — $27.99
+
+## New variants on existing products  (1)
+- `tobaccoreserve` God of Fire Carlito [Piramide / Single] — $30.40

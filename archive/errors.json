@@ -65,16 +65,16 @@
   "variant": "Single"
  },
  "Lampert 1593 Edicion Oscura Toro": {
-  "fair": 19.29,
+  "fair": 19.72,
   "first_seen": "2026-12-15",
   "last_seen": "2026-12-16",
   "price": 128.0,
   "ps": 12.8,
   "q": 10,
-  "ratio": 0.663,
-  "rival": 20.4,
-  "saving": 0.373,
-  "site": "luxurycigar",
+  "ratio": 0.649,
+  "rival": 20.0,
+  "saving": 0.36,
+  "site": "mrbundles",
   "variant": "Box of 10"
  },
  "Long Live The King My Style Is Jalapeno": {
@@ -143,7 +143,7 @@
   "variant": "Box 20"
  },
  "M81 Corona Doble": {
-  "fair": 10.28,
+  "fair": 10.29,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-16",
   "price": 132.0,
@@ -156,26 +156,26 @@
   "variant": "Box of 20"
  },
  "Oliva Master Blends 3 Churchill": {
-  "fair": 13.41,
+  "fair": 13.42,
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-16",
   "price": 190.0,
   "ps": 9.5,
   "q": 20,
-  "ratio": 0.709,
+  "ratio": 0.708,
   "rival": 12.9,
   "saving": 0.264,
   "site": "sunofagun",
   "variant": "Box of 20"
  },
  "Oliva Master Blends 3 Torpedo": {
-  "fair": 13.98,
+  "fair": 13.99,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-16",
   "price": 159.57,
   "ps": 7.98,
   "q": 20,
-  "ratio": 0.571,
+  "ratio": 0.57,
   "rival": 13.45,
   "saving": 0.407,
   "site": "sunofagun",
@@ -260,13 +260,13 @@
   "variant": "Box of 20"
  },
  "Signature Maduro Belicoso": {
-  "fair": 18.81,
+  "fair": 18.83,
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-16",
   "price": 243.0,
   "ps": 12.15,
   "q": 20,
-  "ratio": 0.646,
+  "ratio": 0.645,
   "rival": 18.1,
   "saving": 0.329,
   "site": "sunofagun",
