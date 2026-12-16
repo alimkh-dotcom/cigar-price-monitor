@@ -6430,3 +6430,50 @@ previous run 2026-12-16T00:02:01+00:00 · 37,561 variants tracked
 
 ## New variants on existing products  (1)
 - `tobaccoreserve` God of Fire Carlito [Piramide / Single] — $30.40
+
+
+---
+
+# Cigar price monitor — 2026-12-16T22:02:01+00:00
+previous run 2026-12-16T12:02:09+00:00 · 37,575 variants tracked
+
+## ⚑ Standing watch  (9)
+- **OpusX** — back IN STOCK: `tccigar` Arturo Fuente Opus X 25th Anniversary Robusto Tin of 3 Cigars Tin of 3 = $43.33/stick — $130.00
+- **OpusX** — back IN STOCK: `cigarsdirect` Arturo Fuente Opus X Lost City Robusto Box of 10 = $37.80/stick — $378.00
+- **OpusX** — back IN STOCK: `cigarsdirect` Arturo Fuente Opus X Lost City Variety 5 Cigars = $44.65/stick — $223.25
+- **OpusX** — price cut 5% from $95.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Tributo Default Title — $90.00
+- **OpusX** — back IN STOCK: `cigargod` Opus X Lost City Robusto Box of 10 = $42.00/stick — $420.00
+- **OpusX Heaven & Earth** — GONE from the catalogue (was $260.00): `tobaccoreserve` PRE-ORDER — Tobacco Reserve BBMF Maduro Pack Default
+- **OpusX Heaven & Earth** — back IN STOCK: `cigarsdirect` FFOX Heaven and Earth BBMF Natural Macassar — $1,399.90
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X BBMF Maduro Pack Default Title — $200.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Rare Purple 6 Cigar Collection Default Title — $450.00
+
+## New products  (18)
+- `jackschwartz` OpusX 20th Anniversary Heaven and Earth [Box of 20] = $53.50/stick — $1,070.00 _(out of stock)_
+- `jackschwartz` OpusX Templo De ORO #3 [Box of 20] = $47.25/stick — $945.00 _(out of stock)_
+- `mrbundles` Padron 1964 Imperial Natural [BOX OF 25] = $22.00/stick — $550.00
+- `tobaccoreserve` God of Fire KKP Ten Cigar Collection [Default Title] — $450.00
+- `tobaccoreserve` Opus X Rare Purple 6 Cigar Collection [Default Title] — $450.00
+- `tobaccoreserve` God of Fire KKP Special Reserve 6 Cigar Collection [Default Title] — $300.00
+- `tobaccoreserve` God of Fire KKP Never Back Down 6 Cigar Collection [Default Title] — $300.00
+- `jackschwartz` The Silver Jubilee Six [Default Title] — $299.00
+- `cigargod` OpusX Angel's Share Robusto Tin of 3 & 3 God of Fire KKP Never Back Down Piramide [Best seller box replaced with short story box of 25] = $9.07/stick — $226.64 _(out of stock)_
+- `jackschwartz` OpusX 20th Anniversary BLUE Robusto Tin of 3 [Tin of 3] = $71.67/stick — $215.00 _(out of stock)_
+- `tobaccoreserve` Opus X BBMF Maduro Pack [Default Title] — $200.00
+- `sunofagun` The Midnight Reserve — Luxury New Year's Eve Cigar Sampler, Six Cigars [Default Title] — $143.95
+- `mrbundles` Padron 1964 Imperial Natural [5 PACK] = $22.00/stick — $110.00
+- `jackschwartz` The Fuente Five [Default Title] — $99.00
+- `iheart` Bond Roberts Discovery - Sampler (5 Cigars) [5 Pack] = $13.60/stick — $68.00
+- `iheart` Ashton Classics - Sampler (5 Cigars) [5 Pack] = $11.60/stick — $58.00
+- `jackschwartz` OpusX 20th Anniversary Heaven and Earth [Single] = $53.50/stick — $53.50 _(out of stock)_
+- `jackschwartz` OpusX Templo De ORO #3 [Single] = $47.25/stick — $47.25 _(out of stock)_
+
+## New variants on existing products  (5)
+- `jackschwartz` Davidoff Primeros Escurio [Single] = $7.10/stick — $7.10 _(out of stock)_
+- `jackschwartz` Davidoff Primeros Nicaraguan Maduro [Single] = $7.10/stick — $7.10 _(out of stock)_
+- `jackschwartz` Davidoff Primeros Nicaraguan [Single] = $7.10/stick — $7.10 _(out of stock)_
+- `jackschwartz` Davidoff Primeros Dominican Maduro [Single] = $7.10/stick — $7.10 _(out of stock)_
+- `jackschwartz` Davidoff Primeros Dominican [Single] = $7.10/stick — $7.10 _(out of stock)_
+
+## Newly inflated variants  (1)
+- `tobaccoreserve` God of Fire Serie B [Double Robusto Tubo / Box of 8] = $35.00/stick — $224.00 → $280.00; now $35.00/stick vs $29.00 for its sibling
