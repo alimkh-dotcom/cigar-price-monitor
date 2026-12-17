@@ -6496,3 +6496,60 @@ previous run 2026-12-17T00:02:02+00:00 · 37,575 variants tracked
 ## ⚑ Standing watch  (2)
 - **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City 5 Cigar Assortment Box of 5 = $47.00/stick — $235.00
 - **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Robusto Box of 10 = $42.00/stick — $420.00
+
+
+---
+
+# Cigar price monitor — 2026-12-17T22:02:11+00:00
+previous run 2026-12-17T12:02:13+00:00 · 37,622 variants tracked
+
+## ⚑ Standing watch  (3)
+- **OpusX Heaven & Earth** — back IN STOCK: `cigargod` 2026 LE OpusX Carltio's X Rare Purple Black Ultimo X Default Title — $175.00
+- **OpusX Heaven & Earth** — back IN STOCK: `cigargod` 2026 LE OpusX Carltio's X Rare Purple White Magma X Default Title — $175.00
+- **OpusX Heaven & Earth** — back IN STOCK: `cigargod` 2026 LE OpusX Carltio's X Rare Purple White Ultimo X Default Title — $175.00
+
+## New products  (46)
+- `iheart` Tatuaje Havana Cazadores [Box of 25] = $11.20/stick — $280.00
+- `iheart` Tatuaje Noellas [Box of 25] = $9.60/stick — $240.00
+- `iheart` Tatuaje Black Private Reserve 20th Anniversary Torpedo [Box of 20] = $11.50/stick — $230.00
+- `iheart` Tatuaje Black Private Reserve 20th Anniversary Robusto [Box of 20] = $10.50/stick — $210.00
+- `iheart` Tatuaje Havana VI Verocu Red No.5 [Box of 50] = $4.20/stick — $210.00
+- `iheart` Tatuaje 10th Anniversary Bon Chasseur [Box of 20] = $9.95/stick — $199.00
+- `iheart` Tatuaje Havana VI Verocu Red No.2 [Box of 20] = $9.50/stick — $190.00
+- `iheart` Tatuaje Havana VI Verocu Red No.1 [Box of 20] = $9.50/stick — $190.00
+- `iheart` Tatuaje Havana VI Artistas [Box of 24] = $7.50/stick — $180.00
+- `iheart` Tatuaje Havana VI Gorditos [Box of 24] = $7.50/stick — $180.00
+- `iheart` Tatuaje Regios [Box of 25] = $7.20/stick — $180.00 · **55% of its next tier**
+- `iheart` Tatuaje Havana VI Verocu Red No.4 [Box of 20] = $8.50/stick — $170.00
+- `iheart` Tatuaje Havana VI Hermoso [Box of 24] = $6.67/stick — $160.00
+- `iheart` Tatuaje Havana VI Victorias [Box of 24] = $6.67/stick — $160.00
+- `iheart` Tatuaje Havana VI Angeles [Box of 24] = $5.83/stick — $140.00
+- `iheart` Tatuaje Skinny Monster Lancero Edition Sampler [Box of 10] = $9.90/stick — $99.00
+- `iheart` Tatuaje Black Private Reserve 20th Anniversary Torpedo [5 Pack] = $13.00/stick — $65.00
+- `iheart` Tatuaje Regios [5 Pack] = $13.00/stick — $65.00
+- `iheart` Tatuaje Havana Cazadores [5 Pack] = $13.00/stick — $65.00
+- `iheart` Tatuaje Black Private Reserve 20th Anniversary Robusto [5 Pack] = $12.00/stick — $60.00
+- `iheart` Tatuaje 10th Anniversary Bon Chasseur [5 Pack] = $11.00/stick — $55.00
+- `iheart` Tatuaje Noellas [5 Pack] = $11.00/stick — $55.00
+- `iheart` Tatuaje Havana VI Verocu Red No.2 [5 Pack] = $11.00/stick — $55.00
+- `iheart` Tatuaje Havana VI Verocu Red No.1 [5 Pack] = $11.00/stick — $55.00
+- `iheart` Tatuaje Havana VI Verocu Red No.1 [Single] = $55.00/stick — $55.00
+- `iheart` Tatuaje Havana VI Verocu Red No.4 [5 Pack] = $9.50/stick — $47.50
+- `iheart` Tatuaje Havana VI Artistas [5 Pack] = $9.00/stick — $45.00
+- `iheart` Tatuaje Havana VI Gorditos [5 Pack] = $9.00/stick — $45.00
+- `iheart` Tatuaje Havana VI Hermoso [5 Pack] = $7.75/stick — $38.75
+- `iheart` Tatuaje Havana VI Victorias [5 Pack] = $7.50/stick — $37.50
+- _…16 more_
+
+## New variants on existing products  (1)
+- `jackschwartz` La Flor Dominicana The Golden Bull [Single & Coffin] — $76.00 _(out of stock)_
+
+## Cheap restocks  (2)
+- `cigarsdirect` Plasencia Reserva Original Robusto [Box of 14] = $7.01/stick — back at $98.10 (64% of its next tier)
+- `cigarsdirect` Cohiba Black Pequenos [Pack of 30] = $3.53/stick — back at $106.00 (68% of its next tier)
+
+## Cheaper than the same cigar elsewhere  (1) — _unverified, check the vitola_
+- **29% under** `cigarsdirect` Plasencia Reserva Original Robusto [Box of 14] = $7.01/stick vs $9.90/stick at `jackschwartz` (Plasencia Reserva Original Robusto)
+
+## Newly inflated variants  (1)
+- `cigarsdirect` Alec Bradley Maxx The Fixx [1 Cigar] = $11.59/stick — $9.49 → $11.59; now $11.59/stick vs $9.83 for its sibling

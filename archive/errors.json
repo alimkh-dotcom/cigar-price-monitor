@@ -259,6 +259,32 @@
   "site": "sunofagun",
   "variant": "Box of 20"
  },
+ "Tatuaje Havana VI Hermoso": {
+  "fair": 9.79,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "price": 160.0,
+  "ps": 6.67,
+  "q": 24,
+  "ratio": 0.681,
+  "rival": 10.12,
+  "saving": 0.342,
+  "site": "jackschwartz",
+  "variant": "Box of 24"
+ },
+ "Tatuaje Havana VI Verocu Red No.5": {
+  "fair": 11.12,
+  "first_seen": "2026-12-17",
+  "last_seen": "2026-12-17",
+  "price": 4.75,
+  "ps": 4.75,
+  "q": 1,
+  "ratio": 0.427,
+  "rival": 11.5,
+  "saving": 0.587,
+  "site": "jackschwartz",
+  "variant": "Single"
+ },
  "The King Is Dead Toro": {
   "fair": 13.23,
   "first_seen": "2026-12-08",
