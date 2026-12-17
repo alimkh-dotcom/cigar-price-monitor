@@ -6486,3 +6486,13 @@ previous run 2026-12-16T22:02:01+00:00 · 37,575 variants tracked
 
 ## ⚑ Standing watch  (1)
 - **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth BBMF Maduro Single = $120.00/stick — $120.00
+
+
+---
+
+# Cigar price monitor — 2026-12-17T12:02:13+00:00
+previous run 2026-12-17T00:02:02+00:00 · 37,575 variants tracked
+
+## ⚑ Standing watch  (2)
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City 5 Cigar Assortment Box of 5 = $47.00/stick — $235.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Robusto Box of 10 = $42.00/stick — $420.00
