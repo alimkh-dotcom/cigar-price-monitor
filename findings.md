@@ -6477,3 +6477,12 @@ previous run 2026-12-16T12:02:09+00:00 · 37,575 variants tracked
 
 ## Newly inflated variants  (1)
 - `tobaccoreserve` God of Fire Serie B [Double Robusto Tubo / Box of 8] = $35.00/stick — $224.00 → $280.00; now $35.00/stick vs $29.00 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-17T00:02:02+00:00
+previous run 2026-12-16T22:02:01+00:00 · 37,575 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth BBMF Maduro Single = $120.00/stick — $120.00
