@@ -6588,3 +6588,117 @@ previous run 2026-12-18T00:02:05+00:00 · 37,635 variants tracked
 - `sunofagun` La Aroma de Cuba Habano Reserve Monarch [Single] = $10.99/stick — $10.99
 - `iheart` Tatuaje Black Private Reserve Corona Gorda [Single] = $10.00/stick — $10.00
 - `iheart` Lampert 1675 Edicion Azul Short Robusto [Single] = $8.00/stick — $8.00 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-12-18T22:01:58+00:00
+previous run 2026-12-18T12:01:59+00:00 · 37,719 variants tracked
+
+## ⚑ Standing watch  (20)
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X Templo de Oro No. 13 Default Title — $54.85
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Robusto — Tin of 3 (Pre-Order) Default Title — $225.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary PerfecXion — Tin of 3 (Pre-Order) Default Title — $265.00
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Reserva d’Chateau — Tin of 3 Default Title — $275.50
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Robusto — Tin of 3 Default Title — $255.50
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Romeo Santos Collaboration Cigar Default Title — $240.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Templo de Oro #1 (Pre-Order) Default Title — $67.50
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Templo de Oro #13 (Pre-Order) Default Title — $75.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Templo de Oro #8 (Pre-Order) Default Title — $73.50
+- **OpusX** — price cut 22% from $1,340.00: `iheart` OpusX 20th Anniversary Father and Son Box of 20 = $52.50/stick — $1,050.00
+- **OpusX** — price cut 25% from $406.25: `iheart` OpusX Arena D'Amor 5 Pack = $60.80/stick — $304.00
+- **OpusX** — price cut 28% from $150.00: `iheart` OpusX Belicoso XXX 5 Pack = $21.60/stick — $108.00
+- **OpusX** — price cut 26% from $1,344.00: `iheart` OpusX Perfecxion X Box of 32 = $31.22/stick — $999.00
+- **OpusX** — price cut 26% from $1,210.00: `iheart` OpusX Robusto Box of 29 = $31.00/stick — $899.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Angel's Share PerfecXion X — Tin of 3 (Pre-Order) Default Title — $125.00
+- **OpusX Heaven & Earth** — NEW listing: `greenwich` Fuente Opus X Scorpio & Sangre de Toro Ultimate Bundle 3-Box Set (54-Cigars) — $1,939.40
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X 20th Anniversary Heaven & Earth (New Vitola) — Single Cigar (Pre-Order) Default Title — $100.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Opus X Angel's Share Double Corona (Pre-Order) Default Title — $57.50
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Tauros The Bull Maduro Single cigar = $67.50/stick — $67.50
+- **Rare Pink** — price cut 46% from $185.00: `iheart` Rare Pink Vintage 1960's Signature Box of 5 = $19.80/stick — $99.00
+
+## Price drops ≥20%  (59)
+- **80%** **BIG** `iheart` Tatuaje Havana VI Verocu Red No.1 [Single] = $11.00/stick — $55.00 → **$11.00**
+- **46%** **BIG** `iheart` Rare Pink Vintage 1960's Signature [Box of 5] = $19.80/stick — $185.00 → **$99.00**
+- **40%** **BIG** `iheart` Winston Churchill Blenheim - Discontinued [5 Pack] = $25.20/stick — $210.00 → **$126.00**
+- **40%** **BIG** `iheart` Puro d'Oro Magnificos - Discontinued [5 Pack] = $38.40/stick — $320.00 → **$192.00**
+- **40%** **BIG** `iheart` White Edition LE 2012 - Discontinued [5 Pack] = $42.00/stick — $350.00 → **$210.00**
+- **40%** **BIG** `iheart` Winston Churchill Marrakesh - Discontinued [5 Pack] = $22.80/stick — $190.00 → **$114.00**
+- **40%** **BIG** `iheart` Alma del Cielo Amanecer Hexagono [5 Pack] = $18.30/stick — $152.50 → **$91.50**
+- **39%** **BIG** `iheart` Brick House Mighty Mighty Double Connecticut [Box of 25] = $4.18/stick — $171.38 → **$104.50**
+- **39%** **BIG** `iheart` Brick House Corona Larga Natural [Box of 25] = $4.54/stick — $186.14 → **$113.50**
+- **37%** **BIG** `iheart` Liga Privada Unico Serie Year of the Rabbit LE 2023 [Box of 8] = $20.62/stick — $261.00 → **$165.00**
+- **35%** **BIG** `iheart` Zino Platinum Scepter Shorty - Discontinued [5 Pack] = $9.10/stick — $70.00 → **$45.50**
+- **35%** **BIG** `iheart` Liga Privada No.9 Corona Doble [5 Pack] = $12.74/stick — $98.00 → **$63.70**
+- **35%** `iheart` Signature 6000 [Box of 25] = $16.20/stick — $620.00 → **$405.00**
+- **33%** `iheart` Ozgener Aramas A54 [Box of 20] = $9.00/stick — $270.00 → **$180.00**
+- **33%** `iheart` 20th Anniversary Maduro Gordo [Box of 24] = $6.88/stick — $246.00 → **$165.00**
+- **33%** `iheart` Legacy Shade Grown Gran Belicoso [Box of 10] = $8.25/stick — $123.00 → **$82.50**
+- **33%** `iheart` Signature 2000 Tubos [Box of 20] = $14.95/stick — $445.00 → **$299.00**
+- **32%** `iheart` Black Market Perfecto - Discontinued [Box of 10] = $11.00/stick — $162.00 → **$110.00**
+- **31%** `iheart` Escurio Gran Perfecto [5 Pack] = $14.00/stick — $102.00 → **$70.00**
+- **31%** `iheart` Eastern Standard Euro Express [Box of 24] = $7.10/stick — $247.80 → **$170.36**
+- **31%** `iheart` Caldwell Long Live the Queen Maduro Queen's Coronet [Box of 10] = $8.14/stick — $118.40 → **$81.40**
+- **31%** `iheart` El Septimo Sacred Arts Collection Pieta Van Gogh [Box of 20] = $27.50/stick — $800.00 → **$550.00**
+- **31%** `iheart` Joya de Nicaragua The Ultimate Jewel Collection (LE 2024) [Box of 14] = $7.35/stick — $149.60 → **$102.85**
+- **31%** `iheart` Joya Black Robusto [Box of 20] = $4.79/stick — $139.20 → **$95.70**
+- **31%** `iheart` Cavalier Geneve Bll Viso Jalapa Petit No.2 [Box of 20] = $6.50/stick — $188.60 → **$130.00**
+- **31%** `iheart` Cavalier Geneve Black Serie II Petit No.2 [Box of 20] = $6.50/stick — $188.60 → **$130.00**
+- **30%** `iheart` Winston Churchill The Late Hour Robusto [5 Pack] = $19.00/stick — $136.00 → **$95.00**
+- **30%** `iheart` Liga Privada Unico Serie L40 [Box of 15] = $12.60/stick — $269.10 → **$189.00**
+- **30%** `iheart` The Tabernacle Havana CT142 Doble Corona [5 Pack] = $11.00/stick — $78.10 → **$55.00**
+- **30%** `iheart` Alma del Cielo Boreal Toro [Box of 10] = $15.50/stick — $220.00 → **$155.00**
+- **29%** `iheart` El Septimo Culinary Art Collection Rioja [Box of 20] = $9.95/stick — $280.00 → **$199.00**
+- **29%** `iheart` Arturo Fuente Hemingway Untold Story Maduro [Box of 25] = $14.80/stick — $517.50 → **$370.00**
+- **28%** `iheart` OpusX Belicoso XXX [5 Pack] = $21.60/stick — $150.00 → **$108.00**
+- **28%** `iheart` Warped Isla Del Cocodrilo Toro Grande Limited Edition [Box of 15] = $11.70/stick — $243.00 → **$175.50**
+- **28%** `iheart` Warped Isla Del Cocodrilo Croc Bites [Box of 30] = $8.12/stick — $337.50 → **$243.75**
+- **28%** `iheart` Elite Seleccion Oscuro Small Churchill - Discontinued [Box of 20] = $7.15/stick — $198.00 → **$143.00**
+- **28%** `iheart` Elite Seleccion Oscuro Especial No.6 - Discontinued [Box of 20] = $8.12/stick — $225.00 → **$162.50**
+- **28%** `iheart` Pi Synesthesia Red Limited Edition 2023 [Box of 12] = $9.75/stick — $162.00 → **$117.00**
+- **28%** `iheart` ME II Robusto [Box of 15] = $7.28/stick — $151.20 → **$109.20**
+- **26%** `iheart` Plasencia Triunfal [Box of 10] = $39.90/stick — $539.10 → **$399.00**
+
+## New products  (86)
+- `greenwich` Fuente Opus X Scorpio & Sangre de Toro Ultimate Bundle [3-Box Set (54-Cigars)] — $1,939.40
+- `jackschwartz` Plasencia Year of the Goat [Box of 10] = $65.00/stick — $650.00
+- `iheart` Don Carlos No. 3 [Box of 25] = $13.82/stick — $345.38 _(out of stock)_
+- `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Reserva d’Chateau — Tin of 3 [Default Title] — $275.50
+- `iheart` Aniversario Entreacto [Box of 20] = $13.75/stick — $275.00
+- `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary PerfecXion — Tin of 3 (Pre-Order) [Default Title] — $265.00
+- `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Robusto — Tin of 3 [Default Title] — $255.50
+- `iheart` Tatuaje Broadleaf Unicos [Box of 25] = $10.00/stick — $250.00
+- `iheart` Tatuaje Cojonu 2018 [Box of 21] = $11.90/stick — $250.00
+- `iheart` Tatuaje Cojonu 2015 [Box of 21] = $11.43/stick — $240.00
+- `iheart` Tatuaje Cojonu 2012 TUXTLA [Box of 21] = $11.43/stick — $240.00
+- `iheart` Tatuaje Cojonu 2012 Corojo [Box of 21] = $11.43/stick — $240.00
+- `tobaccoreserve` Opus X Romeo Santos Collaboration Cigar [Default Title] — $240.00
+- `iheart` Tatuaje Havana VI Serie E [Box of 24] = $9.79/stick — $235.00
+- `iheart` Tatuaje Havana VI Serie B [Box of 24] = $9.79/stick — $235.00
+- `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Robusto — Tin of 3 (Pre-Order) [Default Title] — $225.00
+- `iheart` Tatuaje Reserva Broadleaf J21 [Box of 21] = $10.24/stick — $215.00
+- `iheart` Tatuaje Petite Cazadores Reserva [Box of 50] = $3.98/stick — $199.00
+- `iheart` Tatuaje Havana VI Almirantes [Box of 24] = $7.92/stick — $190.00
+- `iheart` Tatuaje Reserva Broadleaf Noellas [Box of 21] = $8.33/stick — $175.00
+- `iheart` Tatuaje Havana VI Nobles [Box of 24] = $6.46/stick — $155.00
+- `iheart` Lampert Oro Small Batch Short Perfecto [Box of 10] = $15.00/stick — $150.00
+- `iheart` Lampert Ocean Breeze Toro Grande [Box of 10] = $14.00/stick — $140.00
+- `iheart` Lampert Oro Don Patron [Box of 10] = $14.00/stick — $140.00
+- `iheart` Lampert 1675 Morado Toro [Box of 10] = $13.50/stick — $135.00
+- `iheart` Lampert 1675 Verde Oval Toro Grande [Box of 10] = $13.50/stick — $135.00
+- `tobaccoreserve` Fuente Fuente Opus X Angel's Share PerfecXion X — Tin of 3 (Pre-Order) [Default Title] — $125.00
+- `iheart` Lampert Ocean Breeze Robusto Grande [Box of 10] = $12.00/stick — $120.00
+- `iheart` Lampert Ocean Breeze Gordito [Box of 10] = $11.50/stick — $115.00
+- `iheart` Lampert Oro El Gringo Robusto [Box of 10] = $11.50/stick — $115.00
+- _…56 more_
+
+## Cheaper than the same cigar elsewhere  (9) — _unverified, check the vitola_
+- **47% under** `iheart` Brick House Mighty Mighty Double Connecticut [Box of 25] = $4.18/stick vs $7.96/stick at `tampa` (Brick House Mighty Mighty Double Connecticut)
+- **34% under** `iheart` Liga Privada Unico Serie L40 [Box of 15] = $12.60/stick vs $19.00/stick at `tccigar` (Liga Privada Unico Serie L40)
+- **32% under** `iheart` Brick House Corona Larga Natural [Box of 25] = $4.54/stick vs $6.71/stick at `tampa` (Brick House Corona Larga Natural)
+- **31% under** `iheart` OpusX 20th Anniversary Father and Son [Box of 20] = $52.50/stick vs $76.00/stick at `greenwich` (Fuente Fuente Opus X 20th Anniversary Father  Son)
+- **31% under** `iheart` The Tabernacle Broadleaf Corona [Box of 24] = $8.17/stick vs $11.79/stick at `sunofagun` (The Tabernacle Corona Broadleaf)
+- **30% under** `iheart` Tatuaje Havana Cazadores [Box of 25] = $8.45/stick vs $12.00/stick at `greenwich` (Tatuaje Havana Cazadores)
+- **29% under** `iheart` Plasencia Cosecha 149 La Vega Robusto [Box of 10] = $9.90/stick vs $14.00/stick at `sunofagun` (Plasencia Cosecha 149 La Vega Robusto)
+- **28% under** `iheart` Tatuaje Havana VI Angeles [Box of 24] = $4.39/stick vs $6.08/stick at `cigarsdirect` (Tatuaje Havana VI Angeles)
+- **26% under** `iheart` Liga Privada No.9 Corona Doble [5 Pack] = $12.74/stick vs $17.16/stick at `sunofagun` (Liga Privada No. 9 Corona Doble)

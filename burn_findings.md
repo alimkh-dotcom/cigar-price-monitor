@@ -438,3 +438,39 @@ compared against 10 retailers, iheart's own formats, and 8 previous Weekly Burn 
 - Davidoff Millennium Blend Lancero - Discontinu — $44.00 vs $29.00 at greenwich
 - Crowned Heads Moonflower Toro — $10.80 vs $9.45 at tobaccoreserve
 - Rare Pink Vintage 1960's Work of Art — $25.60 vs $25.10 at tccigar
+
+
+---
+
+# Weekly Burn — 2026-12-18
+135 in-stock singles · tiers: 5 sticks = 10% off, 10 sticks = 20% off
+compared against 10 retailers, iheart's own formats, and 9 previous Weekly Burn runs
+
+## Best 10 — the 20% tier · $180.50 (list $225.62)
+
+| # | cigar | list | @20% | why |
+|---|---|---|---|---|
+| 1 | Meerapfel Meir Robusto | $42.00 | **$33.60** | -30% vs $48.00 at greenwich (in stock); same list price in 1 previous run |
+| 2 | AJ Fernandez New World Dorado Figurado | $6.70 | **$5.36** | -56% vs $12.05 at tccigar (in stock); first appearance |
+| 3 | Hemingway Classic Maduro | $13.50 | **$10.80** | -28% vs $14.99 at sunofagun (in stock); same list price in 2 previous runs |
+| 4 | OpusX Petit Lancero | $36.00 | **$28.80** | no listing at all at the other retailers; first appearance; shorter than a toro |
+| 5 | Ashton ESG 23 Year Salute | $30.00 | **$24.00** | -20% vs $29.99 at sunofagun (in stock); first appearance |
+| 6 | VSG Belicoso No.1 | $16.00 | **$12.80** | -21% vs $16.25 at tobaccoreserve (in stock); first appearance |
+| 7 | Davidoff Grand Cru No.3 - Discontinued | $20.52 | **$16.42** | -20% vs $20.50 at greenwich (in stock); first appearance |
+| 8 | Liga Privada H99 Robusto | $17.40 | **$13.92** | -22% vs $17.85 at cigarsdirect (in stock); same list price in 5 previous runs |
+| 9 | Anejo Reserva No. 888 | $22.50 | **$18.00** | -18% vs $21.99 at sunofagun (in stock); first appearance |
+| 10 | Alma Fuerte Robustus I | $21.00 | **$16.80** | -18% vs $20.45 at tccigar (in stock); first appearance |
+
+## Best 5 — the 10% tier · $115.38 (list $128.20)
+
+| # | cigar | list | @10% | why |
+|---|---|---|---|---|
+| 1 | Meerapfel Meir Robusto | $42.00 | **$37.80** | -30% vs $48.00 at greenwich (in stock); same list price in 1 previous run |
+| 2 | AJ Fernandez New World Dorado Figurado | $6.70 | **$6.03** | -56% vs $12.05 at tccigar (in stock); first appearance |
+| 3 | Hemingway Classic Maduro | $13.50 | **$12.15** | -28% vs $14.99 at sunofagun (in stock); same list price in 2 previous runs |
+| 4 | OpusX Petit Lancero | $36.00 | **$32.40** | no listing at all at the other retailers; first appearance; shorter than a toro |
+| 5 | Ashton ESG 23 Year Salute | $30.00 | **$27.00** | -20% vs $29.99 at sunofagun (in stock); first appearance |
+
+## Priced at or above the market even after 20% (2) — skip
+- Tatuaje Havana VI Serie E — $8.80 vs $6.75 at cigarsdirect
+- La Imperiosa Dukes — $9.40 vs $8.23 at tobaccoreserve
