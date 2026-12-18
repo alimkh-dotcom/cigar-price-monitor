@@ -6553,3 +6553,12 @@ previous run 2026-12-17T12:02:13+00:00 · 37,622 variants tracked
 
 ## Newly inflated variants  (1)
 - `cigarsdirect` Alec Bradley Maxx The Fixx [1 Cigar] = $11.59/stick — $9.49 → $11.59; now $11.59/stick vs $9.83 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-18T00:02:05+00:00
+previous run 2026-12-17T22:02:11+00:00 · 37,622 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Carlito's X Rare Purple Diadema 60 Single cigar = $85.00/stick — $85.00
