@@ -190,27 +190,39 @@ tobaccoreserve lists this line as "Opus X Don Carlos Edicion de Anniversario" -
 everyone else sells it as an Arturo Fuente line, not an Opus X, so that prefix
 looks like their mislabel and is worth confirming before treating it as Opus X.
 
-**Rare Pink singles — split tccigar / Greenwich.** Verified in stock 2026-11-24:
+**Rare Pink -> Tampa first.** Re-verified live 2026-12-18. Tampa sells the line
+as 5-count mini boxes and is **cheapest per stick on five of the six vitolas**,
+against every shop tracked or not:
 
-| vitola | cheapest in-stock single | |
-|---|---|---|
-| Short Story | **$18.25** | tccigar |
-| Signature | **$24.35** | tccigar |
-| Work of Art | **$25.10** | tccigar |
-| Queen of Hearts | **$33.95** | tccigar |
-| Happy Ending | **$30.80** | greenwich (iheart $35.00) |
-| Sophisticated Hooker | **$40.00** | tobaccoreserve, 2026-12-05 (greenwich single now out; its 5-pack is $50/stick) |
+| vitola | Tampa mini box of 5 | per stick | cheapest single elsewhere |
+|---|---|---|---|
+| Short Story | $64.95 | **$12.99** | tccigar $18.25 |
+| Signature | $83.95 | **$16.79** | tccigar $24.35 |
+| Work of Art | $85.95 | **$17.19** | tccigar $25.10 |
+| Happy Ending | $97.95 | **$19.59** | greenwich $30.80 |
+| Queen of Hearts | $112.95 | **$22.59** | tccigar $33.95 |
+| Sophisticated Hooker | not carried | - | tobaccoreserve $40.00 (2026-12-05) |
 
-**Greenwich carries the entire Rare Pink line as singles, 5-packs and boxes, all
-in stock**, and is the only in-stock source for Sophisticated Hooker. This was
-invisible until 2026-11-24 because Greenwich never reached the matcher - the gap
-that was fixed the same day. Discount any "% under cigarsdirect" on Rare Pink.
+The Signature and Happy Ending mini boxes are new since the 2026-11-22 crawl.
+Tampa wins by 29-36% on those two. It will not sell fewer than five of a vitola,
+so singles are still the route for one-at-a-time.
 
-**The six as singles come to $182.45. Tampa's Rare Pink Sampler IV is $150.00 for
-all six** ($25.00/stick, one order, ships to NY) - still the best way to buy the
-line, by $32.45. A 2026-11-23 answer put that gap at $76.65 because Greenwich was
-not in the comparison. Greenwich's own Rare Pink 5-Cigar Assortment is $150.00
-for FIVE, so Tampa's beats it outright.
+**The six as singles come to $172.45** (the table's right-hand column). **Tampa's
+Rare Pink Sampler IV is $150.00 for all six** ($25.00/stick, one order, ships to
+NY) - still the best way to buy the line, now by $22.45. That gap was $32.45
+until Sophisticated Hooker dropped to $40.00 at tobaccoreserve on 2026-12-05;
+a 2026-11-23 answer put it at $76.65 because Greenwich was not in the comparison.
+Greenwich's own Rare Pink 5-Cigar Assortment is $150.00 for FIVE, so Tampa's
+beats it outright.
+
+**Greenwich carries most of the Rare Pink line** as singles, 5-packs and boxes.
+Discount any "% under cigarsdirect" on Rare Pink - cigarsdirect runs 2-3x the
+market on this line.
+
+**puffedcigars.com is cheaper than any tracked shop on two Rare Pink singles**
+(Short Story $16.50, Work of Art $22.00, vs tccigar's $18.25 / $25.10) but is
+deliberately NOT tracked - see RETAILERS.md. Tampa still beats it by 13-21%, so
+it only matters if Ali wants exactly one of those two rather than five.
 
 **Greenwich also lists Black Pink** (Happy Ending, Signature, Work of Art) but all
 out of stock and priced $0.00, which is its known broken-listing pattern. It is a
