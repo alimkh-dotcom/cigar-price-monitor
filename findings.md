@@ -6562,3 +6562,29 @@ previous run 2026-12-17T22:02:11+00:00 · 37,622 variants tracked
 
 ## ⚑ Standing watch  (1)
 - **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth Carlito's X Rare Purple Diadema 60 Single cigar = $85.00/stick — $85.00
+
+
+---
+
+# Cigar price monitor — 2026-12-18T12:01:59+00:00
+previous run 2026-12-18T00:02:05+00:00 · 37,635 variants tracked
+
+## Price drops ≥20%  (3)
+- **35%** **BIG** `tobaccoreserve` Ferio Tego Metropolitan 30 Years — Toro [Single Cigar] = $8.75/stick — $13.50 → **$8.75**
+- **28%** `tobaccoreserve` Ferio Tego Metropolitan 30 Years — Toro [Box of 10 — Save 10%] = $8.75/stick — $121.50 → **$87.50**
+- **27%** `tobaccoreserve` Ferio Tego Metropolitan 30 Years — Toro [5-Pack — Save 5%] = $9.35/stick — $64.13 → **$46.75**
+
+## New products  (13)
+- `sunofagun` La Aroma de Cuba Habano Reserve El Jefe [Box of 24] = $9.55/stick — $229.20
+- `sunofagun` La Aroma de Cuba Habano Reserve Monarch [Box of 25] = $8.99/stick — $224.75
+- `iheart` Tatuaje Black Private Reserve Corona Gorda [Box of 20] = $8.50/stick — $170.00
+- `iheart` Lampert 1675 Edicion Azul Short Robusto [Box of 20] = $8.00/stick — $160.00 _(out of stock)_
+- `iheart` Lampert 1675 Edicion Azul Short Robusto [Box of 10] = $8.00/stick — $80.00
+- `iheart` Tatuaje Black Private Reserve Corona Gorda [5 Pack] = $10.00/stick — $50.00
+- `sunofagun` La Aroma de Cuba Habano Reserve El Jefe [5-Pack] = $9.99/stick — $49.95
+- `sunofagun` La Aroma de Cuba Habano Reserve Monarch [5-Pack] = $9.49/stick — $47.45
+- `iheart` Lampert 1675 Edicion Azul Short Robusto [5 Pack] = $8.00/stick — $40.00 _(out of stock)_
+- `sunofagun` La Aroma de Cuba Habano Reserve El Jefe [Single] = $11.49/stick — $11.49
+- `sunofagun` La Aroma de Cuba Habano Reserve Monarch [Single] = $10.99/stick — $10.99
+- `iheart` Tatuaje Black Private Reserve Corona Gorda [Single] = $10.00/stick — $10.00
+- `iheart` Lampert 1675 Edicion Azul Short Robusto [Single] = $8.00/stick — $8.00 _(out of stock)_
