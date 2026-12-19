@@ -6702,3 +6702,34 @@ previous run 2026-12-18T12:01:59+00:00 · 37,719 variants tracked
 - **29% under** `iheart` Plasencia Cosecha 149 La Vega Robusto [Box of 10] = $9.90/stick vs $14.00/stick at `sunofagun` (Plasencia Cosecha 149 La Vega Robusto)
 - **28% under** `iheart` Tatuaje Havana VI Angeles [Box of 24] = $4.39/stick vs $6.08/stick at `cigarsdirect` (Tatuaje Havana VI Angeles)
 - **26% under** `iheart` Liga Privada No.9 Corona Doble [5 Pack] = $12.74/stick vs $17.16/stick at `sunofagun` (Liga Privada No. 9 Corona Doble)
+
+
+---
+
+# Cigar price monitor — 2026-12-19T00:02:01+00:00
+previous run 2026-12-18T22:01:58+00:00 · 37,723 variants tracked
+
+## ⚑ Standing watch  (10)
+- **OpusX** — GONE from the catalogue (was $54.85): `tccigar` Arturo Fuente Opus X Templo de Oro No. 13 Default Title
+- **OpusX** — GONE from the catalogue (was $215.00): `jackschwartz` OpusX 20th Anniversary BLUE Robusto Tin of 3 Tin of 3
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X Keeper of the Flame Toymaker's Vintage Series 2020 Default Title — $330.00
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X Templo de Oro No. 13 Single Cigar = $54.85/stick — $54.85
+- **OpusX** — NEW listing: `tccigar` Arturo Fuente Opus X Templo de Oro No. 8 Single Cigar = $54.00/stick — $54.00
+- **OpusX** — back IN STOCK: `mrbundles` Arturo Fuente OpusX Angel Share PerfeXion X(Tin of 3) Default Title — $130.00
+- **OpusX** — price cut 11% from $90.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Tributo Default Title — $80.00
+- **OpusX** — back IN STOCK: `mrbundles` OPUSX XI Blue (Opus 11) Default Title — $899.99
+- **OpusX** — back IN STOCK: `mrbundles` OpusX Angel Share Robusto Tins (3 Cigars) Default Title — $114.99
+- **OpusX Heaven & Earth** — GONE from the catalogue (was $226.64): `cigargod` OpusX Angel's Share Robusto Tin of 3 & 3 God of Fire KKP Never Back Down Piramide Best seller box replaced with short story box of 25
+
+## New products  (7)
+- `tccigar` Arturo Fuente Opus X Templo de Oro No. 13 [Box of 20] = $54.85/stick — $1,097.00 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X Templo de Oro No. 8 [Box of 20] = $54.00/stick — $1,080.00 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X Keeper of the Flame Toymaker's Vintage Series 2020 [Default Title] — $330.00
+- `jackschwartz` Padron Cigar of the Year Sampler [Box of 5] = $42.00/stick — $210.00
+- `jackschwartz` The Fuente Holiday Vault [Default Title] — $179.00
+- `tccigar` Arturo Fuente Opus X Templo de Oro No. 13 [Single Cigar] = $54.85/stick — $54.85
+- `tccigar` Arturo Fuente Opus X Templo de Oro No. 8 [Single Cigar] = $54.00/stick — $54.00
+
+## Cheaper than the same cigar elsewhere  (2) — _unverified, check the vitola_
+- **32% under** `tccigar` Arturo Fuente Opus X Templo de Oro No. 8 [Single Cigar] = $54.00/stick vs $80.00/stick at `sunofagun` (Arturo Fuente Opus X Templo de Oro #8)
+- **31% under** `tccigar` Arturo Fuente Opus X Templo de Oro No. 13 [Single Cigar] = $54.85/stick vs $80.00/stick at `sunofagun` (Arturo Fuente Opus X Templo de Oro #13)
