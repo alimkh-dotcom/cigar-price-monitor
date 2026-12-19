@@ -6733,3 +6733,15 @@ previous run 2026-12-18T22:01:58+00:00 · 37,723 variants tracked
 ## Cheaper than the same cigar elsewhere  (2) — _unverified, check the vitola_
 - **32% under** `tccigar` Arturo Fuente Opus X Templo de Oro No. 8 [Single Cigar] = $54.00/stick vs $80.00/stick at `sunofagun` (Arturo Fuente Opus X Templo de Oro #8)
 - **31% under** `tccigar` Arturo Fuente Opus X Templo de Oro No. 13 [Single Cigar] = $54.85/stick vs $80.00/stick at `sunofagun` (Arturo Fuente Opus X Templo de Oro #13)
+
+
+---
+
+# Cigar price monitor — 2026-12-19T12:02:12+00:00
+previous run 2026-12-19T00:02:01+00:00 · 37,723 variants tracked
+
+## ⚑ Standing watch  (4)
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Robusto — Tin of 3 (Pre-Order) Default Title — $225.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X 25th Anniversary Tributo Box of 25 = $120.00/stick — $3,000.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Lancero Default Title — $82.50
+- **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth BBMF Maduro Single = $120.00/stick — $120.00
