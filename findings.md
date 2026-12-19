@@ -6745,3 +6745,55 @@ previous run 2026-12-19T00:02:01+00:00 · 37,723 variants tracked
 - **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X 25th Anniversary Tributo Box of 25 = $120.00/stick — $3,000.00
 - **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Lancero Default Title — $82.50
 - **OpusX Heaven & Earth** — back IN STOCK: `tobaccoreserve` Opus X Heaven & Earth BBMF Maduro Single = $120.00/stick — $120.00
+
+
+---
+
+# Cigar price monitor — 2026-12-19T22:02:07+00:00
+previous run 2026-12-19T12:02:12+00:00 · 37,745 variants tracked
+
+## ⚑ Standing watch  (10)
+- **OpusX** — NEW listing: `tobaccoreserve` Forbidden X 13 Belicoso - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years Default Title — $225.00
+- **OpusX** — NEW listing: `tobaccoreserve` Forbidden X Double Robusto - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years Default Title — $190.00
+- **OpusX** — price cut 4% from $225.00: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Robusto — Tin of 3 (Pre-Order) Default Title — $215.00
+- **OpusX** — price cut 11% from $265.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary PerfecXion — Tin of 3 Default Title — $235.00
+- **OpusX** — price cut 9% from $275.50: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Reserva d’Chateau — Tin of 3 Default Title — $250.00
+- **OpusX** — price cut 12% from $255.50: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Robusto — Tin of 3 Default Title — $225.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Opus X USA 250 Elie Bleu Exclusive — Single Cigar Single cigar = $177.60/stick — $177.60
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Angel's Share Churchill - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years Default Title — $165.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Angel's Share Toro - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years Default Title — $165.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Tauros the Bull - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years Default Title — $182.50
+
+## New products  (28)
+- `tampa` Don Carlos No. 2 [Box of 25] = $15.52/stick — $387.95
+- `tampa` Don Carlos Presidente [Box of 25] = $13.64/stick — $340.95
+- `tampa` Don Carlos Double Robusto [Box of 25] = $12.68/stick — $316.95
+- `tobaccoreserve` BBMF Natural - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $250.00 _(out of stock)_
+- `tobaccoreserve` LFMF - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $225.00
+- `tobaccoreserve` King Power - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $225.00
+- `tobaccoreserve` Forbidden X 13 Belicoso - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $225.00
+- `tampa` La Aroma de Cuba Mi Amor - Churchill [] — $211.95
+- `tobaccoreserve` Oro Oscuro Reserva d'Chateau - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $200.00
+- `tobaccoreserve` 888 Especiale Natural - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $195.00
+- `tampa` 2026 Cigar Rights of America (CRA) 10 Cigar Freedom Sampler (Fall release) [] = $0.09/stick — $190.95
+- `tobaccoreserve` Shark - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $190.00
+- `tobaccoreserve` Forbidden X Double Robusto - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $190.00
+- `tobaccoreserve` Tauros the Bull - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $182.50
+- `tobaccoreserve` Oro Oscuro Robusto - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $180.00
+- `tobaccoreserve` Perfecxion No. 2 - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $175.00
+- `tobaccoreserve` Tiger Shark - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $175.00
+- `tampa` Don Carlos No. 2 [Pack of 10] = $17.35/stick — $173.47
+- `tobaccoreserve` Don Arturo Gran AniverXario Toro - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $165.00
+- `tobaccoreserve` Don Arturo Gran AniverXario Churchill - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $165.00
+- `tobaccoreserve` Angel's Share Toro - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $165.00
+- `tobaccoreserve` Angel's Share Churchill - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $165.00
+- `tobaccoreserve` Love Affair - Fuente Aged Selection - 2016 Opus 22 Edition - Aged 10 Years [Default Title] — $165.00
+- `tampa` Don Carlos Presidente [Pack of 10] = $15.26/stick — $152.57
+- `tampa` Don Carlos Double Robusto [Pack of 10] = $14.17/stick — $141.65
+- `tampa` Don Carlos No. 2 [Pack of 5] = $18.26/stick — $91.30
+- `tampa` Don Carlos Presidente [Pack of 5] = $16.06/stick — $80.30
+- `tampa` Don Carlos Double Robusto [Pack of 5] = $14.91/stick — $74.55
+
+## New variants on existing products  (2)
+- `tampa` Anejo No. 888 [2 Packs of 5] = $16.89/stick — $168.95
+- `tampa` Anejo No. 50 [2 Packs of 5 (10 Cigars)] = $16.25/stick — $162.50
