@@ -75,8 +75,15 @@ WATCH = [
     # and gets filed under the wrong watch - which it did, on the one listing
     # Ali most wanted to see. No genuine Heaven & Earth item says "rare pink" or
     # "black pink", so taking this first is safe.
+    # 'arturo fuente black' is the Tampa safety net. Arturo Fuente Jr. wrote on
+    # 2026-12-19 that the Rare Black samplers are assembled and ship early in the
+    # new year, and Tampa names its sets "Arturo Fuente Rare Pink <vitola>
+    # <format>". Every likely name already fires, but a bare "Arturo Fuente Black
+    # Sampler" matched nothing. Deliberately NOT 'rare black' here: that relabels
+    # 36 genuine Heaven & Earth items (Opus X Rare Black Diadema and friends) as
+    # Rare Pink. They still fire under the Heaven & Earth watch, just as before.
     ("Rare Pink",
-     re.compile(r'rare pink|black pink', re.I)),
+     re.compile(r'rare pink|black pink|arturo fuente black|\baf black\b', re.I)),
     ("OpusX Heaven & Earth",
      re.compile(r'heaven\s*(?:&|and)\s*earth|\bbbmf\b|tauros|el escorpion|'
                 r'rare black|rare purple|purple rain|\bscorpio\b|'

@@ -224,6 +224,24 @@ market on this line.
 deliberately NOT tracked - see RETAILERS.md. Tampa still beats it by 13-21%, so
 it only matters if Ali wants exactly one of those two rather than five.
 
+**BLACK PINK IS COMING BACK — early 2027.** Arturo Fuente Jr. replied to Ali
+direct on 2026-12-19: Tampa has *already received the Rare Blacks and finished
+assembling the samplers*, with release planned for "the beginning of the new
+year". Announcements go to tampasweethearts.com plus their Facebook and
+Instagram. This is the restock Ali has been waiting for since Tampa sold out in
+November - he has said he will not hesitate on it.
+
+Two things to know about catching it:
+
+- **The watch covers it.** `WATCH[0]` now also matches `arturo fuente black`,
+  because every likely Tampa name already fired except a bare "Arturo Fuente
+  Black Sampler". `rare black` was deliberately left out of that pattern - it
+  would relabel 36 genuine Heaven & Earth items as Rare Pink; they keep firing
+  under the Heaven & Earth watch instead.
+- **Tampa is crawled weekly**, so a January listing can go up to ~7 days
+  unnoticed. For a set that sold out last time, consider a daily check of
+  Tampa's samplers page through January, or just watch their Instagram.
+
 **Greenwich also lists Black Pink** (Happy Ending, Signature, Work of Art) but all
 out of stock and priced $0.00, which is its known broken-listing pattern. It is a
 restock source to watch, not a price.
