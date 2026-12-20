@@ -153,6 +153,7 @@ match later runs exactly.
 
     ./tampa.py              # crawl now
     ./tampa.py --if-stale   # crawl only if snapshots/tampa.json.gz is over 6 days old
+    ./tampa.py --samplers   # daily check of the two sampler sections only
 
 The Fuente family's own shop, and the only tracked retailer that is not Shopify or
 WooCommerce — no JSON API, no XML sitemap. It matters because it is frequently the
@@ -164,6 +165,28 @@ Weekly is deliberate. The Shopify sites moved 2% of variants in nine days and th
 shop is slower still, so a twice-daily crawl would spend hundreds of requests to
 learn nothing. `--if-stale` lets the scheduled run call it every time while only
 crawling about once a week, which avoids needing a second Routine.
+
+### The daily sampler check — `--samplers`
+
+Weekly is right for prices and wrong for releases. Arturo Fuente Jr. wrote to Ali
+on 2026-12-19 that Tampa has assembled the Rare Black samplers for release early
+in the new year; the previous Black Pink run sold out before he could buy, and a
+weekly crawl can miss a drop by six days.
+
+`--samplers` walks only `/samplers.aspx` and `/newarrivalssamplers.aspx`, which is
+**7 requests** against ~600 for the full crawl, so it is cheap enough to run every
+day. It keeps its own cache at `snapshots/tampa_samplers.json.gz` and never writes
+the main one, so it cannot disturb the weekly price snapshot.
+
+It prints new listings, delistings and price moves, and anything new that matches
+a `WATCH` pattern in `monitor.py` is flagged `*** WATCH HIT ***`. The first run on
+a fresh cache seeds silently rather than reporting all 86 listings as new, and a
+scan returning under 20 listings aborts without writing, so a parse break or a bad
+fetch cannot read as "everything was delisted".
+
+Paging past the last real page re-serves the last page's content rather than an
+empty one, so it stops when a page adds no name that section has not shown yet —
+not on an empty page, which never arrives.
 
 ### How it crawls
 
