@@ -154,6 +154,7 @@ match later runs exactly.
     ./tampa.py              # crawl now
     ./tampa.py --if-stale   # crawl only if snapshots/tampa.json.gz is over 6 days old
     ./tampa.py --samplers   # daily check of the two sampler sections only
+    ./tampa.py --samplers --force   # ignore the 20-hour throttle
 
 The Fuente family's own shop, and the only tracked retailer that is not Shopify or
 WooCommerce — no JSON API, no XML sitemap. It matters because it is frequently the
@@ -175,7 +176,9 @@ weekly crawl can miss a drop by six days.
 
 `--samplers` walks only `/samplers.aspx` and `/newarrivalssamplers.aspx`, which is
 **7 requests** against ~600 for the full crawl, so it is cheap enough to run every
-day. It keeps its own cache at `snapshots/tampa_samplers.json.gz` and never writes
+day. The Routine fires three times a day, so it throttles itself to one real scan
+per 20 hours rather than needing a second scheduled task — 20 and not 24 so a
+fixed-time daily run never skips itself by drifting a few minutes later. It keeps its own cache at `snapshots/tampa_samplers.json.gz` and never writes
 the main one, so it cannot disturb the weekly price snapshot.
 
 It prints new listings, delistings and price moves, and anything new that matches

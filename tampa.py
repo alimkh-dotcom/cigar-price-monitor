@@ -4,6 +4,7 @@
     ./tampa.py              # crawl now
     ./tampa.py --if-stale   # crawl only when the cache is older than 6 days
     ./tampa.py --samplers   # cheap daily check of the two sampler sections only
+                            # (self-throttling: scans at most once per 20 hours)
 
 Tampa Sweethearts is the Fuente family's own shop, so for OpusX, Anejo, Don Carlos
 and Destino it is one of the more relevant price references - and the only tracked
@@ -35,6 +36,11 @@ SAMP_CACHE = os.path.join(HERE, "snapshots", "tampa_samplers.json.gz")
 # family shop, versus ~600 for the full crawl, which is why this can run daily.
 SAMP_SEEDS = ["/samplers.aspx", "/newarrivalssamplers.aspx"]
 SAMP_MAXPAGES = 6
+# The Routine fires three times a day. Daily is the point of this check, so it
+# throttles itself rather than needing a second scheduled task - the same trick
+# --if-stale uses. 20h, not 24h, so a fixed-time daily run never skips itself by
+# drifting a few minutes later.
+SAMP_MIN_HOURS = 20
 HOST  = "https://www.tampasweethearts.com"
 SEEDS = ["/cigars.aspx", "/newarrivals.aspx"]
 MAXPAGES, PAUSE, STALE_DAYS = 600, 0.4, 6
@@ -170,6 +176,11 @@ def sampler_scan():
 
 
 def samplers():
+    if "--force" not in sys.argv:
+        age = cache_age_days(SAMP_CACHE)
+        if age is not None and age * 24 < SAMP_MIN_HOURS:
+            print(f"tampa samplers: checked {age*24:.1f}h ago, under {SAMP_MIN_HOURS} - skipping")
+            return 0
     rows = sampler_scan()
     if len(rows) < 20:
         # A parse break or a bad fetch must not look like "everything was delisted".
