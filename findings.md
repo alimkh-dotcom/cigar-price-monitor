@@ -6797,3 +6797,11 @@ previous run 2026-12-19T12:02:12+00:00 · 37,745 variants tracked
 ## New variants on existing products  (2)
 - `tampa` Anejo No. 888 [2 Packs of 5] = $16.89/stick — $168.95
 - `tampa` Anejo No. 50 [2 Packs of 5 (10 Cigars)] = $16.25/stick — $162.50
+
+
+---
+
+# Cigar price monitor — 2026-12-20T00:02:05+00:00
+previous run 2026-12-19T22:02:07+00:00 · 37,745 variants tracked
+
+**No actionable changes.**
