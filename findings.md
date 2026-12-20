@@ -6813,3 +6813,17 @@ previous run 2026-12-19T22:02:07+00:00 · 37,745 variants tracked
 previous run 2026-12-20T00:02:05+00:00 · 37,745 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-20T22:02:16+00:00
+previous run 2026-12-20T12:01:57+00:00 · 37,745 variants tracked
+
+## ⚑ Standing watch  (6)
+- **OpusX** — price cut 5% from $215.00: `tobaccoreserve` Fuente Fuente Opus X 20th Anniversary Robusto — Tin of 3 (Pre-Order) Default Title — $205.00
+- **OpusX** — price cut 9% from $235.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary PerfecXion — Tin of 3 Default Title — $215.00
+- **OpusX** — price cut 10% from $250.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Reserva d’Chateau — Tin of 3 Default Title — $225.00
+- **OpusX** — price cut 9% from $225.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Robusto — Tin of 3 Default Title — $205.00
+- **OpusX** — price cut 6% from $80.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Tributo Default Title — $75.00
+- **OpusX Heaven & Earth** — price cut 9% from $85.00: `tobaccoreserve` Opus X Heaven & Earth Carlito's X Rare Purple Diadema 60 Single cigar = $77.50/stick — $77.50

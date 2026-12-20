@@ -1276,3 +1276,55 @@ rival prices are adjusted for each site's measured markup before comparing
 - unusually cheap — Oliva Master Blends 3 Churchill [Box of 20] **$9.50/stick**, **26% under** the cheapest in stock among the retailers we track ($12.90 at sunofagun) · live since 2026-12-09
 - unusually cheap — Lost & Found 22 Minutes to Midnight Habano de Oro Robusto [Box 20] **$13.80/stick**, **27% under** the cheapest in stock among the retailers we track ($18.90 at cigarsdirect) · live since 2026-12-07
 - unusually cheap — Rocky Patel Tavicusa Robusto [Box of 20] **$10.09/stick**, **26% under** the cheapest in stock among the retailers we track ($13.59 at cigarsdirect) · live since 2026-12-09
+
+
+---
+
+# Pricing errors (iheart, greenwich) — 2026-12-20
+40 live · 0 new · 1 fixed since last run
+rival prices are adjusted for each site's measured markup before comparing
+
+## Still live (40)
+- **likely error** — Oliva Serie G Double Robusto [Box of 25] **$4.41/stick**, **57% under** the cheapest in stock among the retailers we track ($10.34 at cigarsdirect) · live since 2026-12-07
+- **likely error** — Tatuaje Havana VI Verocu Red No.5 [Single] **$4.75/stick**, **59% under** the cheapest in stock among the retailers we track ($11.50 at jackschwartz) · live since 2026-12-17
+- **likely error** — Lost & Found 22 Minutes to Midnight Criollo Classico Corona Extra [Box 20] **$8.00/stick**, **51% under** the cheapest in stock among the retailers we track ($16.20 at cigarsdirect) · live since 2026-12-08
+- **likely error** — Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto [Single] **$10.50/stick**, **50% under** the cheapest in stock among the retailers we track ($21.00 at cigarsdirect) · live since 2026-11-19
+- **likely error** — Long Live The King My Style Is Jalapeno [Box of 24] **$6.46/stick**, **50% under** the cheapest in stock among the retailers we track ($12.80 at cigarsdirect) · live since 2026-12-08
+- **likely error** — Brick House Mighty Mighty Double Connecticut [Box of 25] **$4.18/stick**, **48% under** the cheapest in stock among the retailers we track ($7.96 at tampasweet) · live since 2026-12-18
+- **likely error** — The King Is Dead Toro [Box 24] **$6.77/stick**, **49% under** the cheapest in stock among the retailers we track ($13.23 at cigarsdirect) · live since 2026-12-08
+- **likely error** — AJ Fernandez New World Dorado Figurado [Single] **$6.70/stick**, **44% under** the cheapest in stock among the retailers we track ($12.05 at tccigar) · live since 2026-10-22
+- **likely error** ★ — greenwich · Davidoff Millennium Lancero [Single] **$29.00/stick**, **47% under** the cheapest in stock among the retailers we track ($55.00 at iheart) · live since 2026-10-23
+- **likely error** — AJ Fernandez Dias de Gloria Brazil Corona [Box of 20] **$7.00/stick**, **44% under** the cheapest in stock among the retailers we track ($12.60 at cigarsdirect) · live since 2026-12-08
+- **likely error** — AJ Fernandez Dias de Gloria Brazil Figurado [Box of 20] **$7.75/stick**, **44% under** the cheapest in stock among the retailers we track ($13.95 at cigarsdirect) · live since 2026-12-08
+- **likely error** — 20th Anniversary Maduro Gordo [Box of 24] **$6.88/stick**, **40% under** the cheapest in stock among the retailers we track ($11.50 at tccigar) · live since 2026-12-18
+- **likely error** — Oliva Master Blends 3 Torpedo [Box of 20] **$7.98/stick**, **41% under** the cheapest in stock among the retailers we track ($13.45 at sunofagun) · live since 2026-12-08
+- unusually cheap — AJ Fernandez New World Decenio Gordo [Box of 20] **$8.25/stick**, **39% under** the cheapest in stock among the retailers we track ($13.50 at cigarsdirect) · live since 2026-12-08
+- unusually cheap ★ — Liga Privada Unico Serie L40 [Box of 15] **$12.60/stick**, **34% under** the cheapest in stock among the retailers we track ($19.00 at tccigar) · live since 2026-12-18
+- unusually cheap — Joya Black Robusto [Box of 20] **$4.79/stick**, **33% under** the cheapest in stock among the retailers we track ($7.15 at tccigar) · live since 2026-12-18
+- unusually cheap — Rocky Patel Tavicusa Sixty [Box of 20] **$9.96/stick**, **36% under** the cheapest in stock among the retailers we track ($15.66 at cigarsdirect) · live since 2026-12-09
+- unusually cheap — Signature 2000 Tubos [Box of 20] **$14.95/stick**, **36% under** the cheapest in stock among the retailers we track ($23.20 at greenwich) · live since 2026-12-18
+- unusually cheap — Lampert 1593 Edicion Oscura Toro [Box of 10] **$12.80/stick**, **36% under** the cheapest in stock among the retailers we track ($20.00 at mrbundles) · live since 2026-12-15
+- unusually cheap — M81 Corona Doble [Box of 20] **$6.60/stick**, **33% under** the cheapest in stock among the retailers we track ($9.89 at sunofagun) · live since 2026-12-08
+- unusually cheap — Signature Maduro Belicoso [Box of 20] **$12.15/stick**, **33% under** the cheapest in stock among the retailers we track ($18.10 at sunofagun) · live since 2026-12-05
+- unusually cheap — Brick House Corona Larga Natural [Box of 25] **$4.54/stick**, **32% under** the cheapest in stock among the retailers we track ($6.71 at tampasweet) · live since 2026-12-18
+- unusually cheap — The Oscar Habano Toro [Box of 11] **$9.11/stick**, **33% under** the cheapest in stock among the retailers we track ($13.68 at cigarsdirect) · live since 2026-12-08
+- unusually cheap — The Oscar Habano Sixty [Box of 11] **$9.89/stick**, **33% under** the cheapest in stock among the retailers we track ($14.83 at cigarsdirect) · live since 2026-12-08
+- unusually cheap — Rocky Patel Hamlet 2020 Robusto [Box of 20] **$9.06/stick**, **33% under** the cheapest in stock among the retailers we track ($13.59 at cigarsdirect) · live since 2026-12-09
+- unusually cheap — The Tabernacle Broadleaf Corona [Box of 24] **$8.17/stick**, **31% under** the cheapest in stock among the retailers we track ($11.79 at sunofagun) · live since 2026-12-18
+- unusually cheap — Escurio Gran Perfecto [5 Pack] **$14.00/stick**, **31% under** the cheapest in stock among the retailers we track ($20.16 at sunofagun) · live since 2026-12-18
+- unusually cheap — Tatuaje Havana VI Hermoso [Box of 24] **$6.67/stick**, **34% under** the cheapest in stock among the retailers we track ($10.12 at jackschwartz) · live since 2026-12-17
+- unusually cheap ★ — Plasencia Cosecha 149 La Vega Robusto [Box of 10] **$9.90/stick**, **29% under** the cheapest in stock among the retailers we track ($14.00 at sunofagun) · live since 2026-12-18
+- unusually cheap — Quorum Maduro Churchill [Box of 20] **$2.40/stick**, **29% under** the cheapest in stock among the retailers we track ($3.38 at tampasweet) · live since 2026-12-10
+- unusually cheap — AJ Fernandez Dias de Gloria Brazil Robusto [Box of 20] **$7.25/stick**, **27% under** the cheapest in stock among the retailers we track ($9.90 at tccigar) · live since 2026-12-08
+- unusually cheap — illusione OneOff Black Robusto [Box of 10] **$10.40/stick**, **34% under** the cheapest in stock among the retailers we track ($15.65 at luxurycigar) · live since 2026-12-18
+- unusually cheap — Tatuaje Havana Cazadores [Box of 25] **$8.45/stick**, **30% under** the cheapest in stock among the retailers we track ($12.00 at greenwich) · live since 2026-12-18
+- unusually cheap — Alma del Cielo Boreal Toro [Box of 10] **$15.50/stick**, **27% under** the cheapest in stock among the retailers we track ($21.20 at sunofagun) · live since 2026-12-18
+- unusually cheap — Oliva Master Blends 3 Churchill [Box of 20] **$9.50/stick**, **26% under** the cheapest in stock among the retailers we track ($12.90 at sunofagun) · live since 2026-12-09
+- unusually cheap — Alma del Cielo Celeste Robusto [Box 10] **$15.00/stick**, **26% under** the cheapest in stock among the retailers we track ($20.19 at sunofagun) · live since 2026-12-18
+- unusually cheap ★ — Liga Privada No.9 Corona Doble [5 Pack] **$12.74/stick**, **26% under** the cheapest in stock among the retailers we track ($17.16 at sunofagun) · live since 2026-12-18
+- unusually cheap — Tatuaje Havana VI Angeles [Box of 24] **$4.39/stick**, **28% under** the cheapest in stock among the retailers we track ($6.08 at cigarsdirect) · live since 2026-12-18
+- unusually cheap — Lost & Found 22 Minutes to Midnight Habano de Oro Robusto [Box 20] **$13.80/stick**, **27% under** the cheapest in stock among the retailers we track ($18.90 at cigarsdirect) · live since 2026-12-07
+- unusually cheap — Rocky Patel Tavicusa Robusto [Box of 20] **$10.09/stick**, **26% under** the cheapest in stock among the retailers we track ($13.59 at cigarsdirect) · live since 2026-12-09
+
+## Fixed or gone (1)
+- Lost & Found 22 Minutes to Midnight Connecticut Radiante Toro (live 2026-12-08 → 2026-12-20)
