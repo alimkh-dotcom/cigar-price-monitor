@@ -179,9 +179,18 @@ def fetch(domain, page, tries=6):
                            capture_output=True)
         if r.returncode == 0:
             try:
-                return json.loads(r.stdout).get("products", []), True
+                doc = json.loads(r.stdout)
             except Exception:
-                pass
+                doc = None
+            # A dict WITHOUT "products" is an error body that happens to be valid
+            # JSON - Shopify answers a throttle or a bad path with {"errors": ...}
+            # and HTTP 200, and curl exits 0 for it. Returning ok=True there makes
+            # scrape() read the empty list as the end of pagination and silently
+            # truncate that shop's catalogue, which is worse than aborting: the
+            # run commits a baseline missing a whole retailer and every later diff
+            # is measured against it. Only an explicit "products" key is an answer.
+            if isinstance(doc, dict) and "products" in doc:
+                return doc["products"], True
         time.sleep(min(2 ** attempt, 20))
     return [], False
 
