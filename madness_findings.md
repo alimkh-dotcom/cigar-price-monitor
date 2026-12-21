@@ -2206,3 +2206,35 @@ compared against 10 retailers and 34 previous Monday Madness runs
 | 3 | Arturo Fuente Hemingway Untold Story Madur [Box of 25] | $575.00 → **$374.00** | $14.96 | -35% on-site ($575.00 → $374.00, compare_at); -28% vs $20.92/stick at cigargod (in stock); also discounted on 2026-12-14 at $14.96 |
 | 4 | Rare Pink Vintage 1960's Short Story [Box of 5] | $129.00 → **$83.85** | $16.77 | -35% on-site ($129.00 → $83.85, compare_at); -27% vs $23.00/stick at greenwich (in stock); also discounted on 2026-12-14 at $16.77 |
 | 5 | Liga Privada H99 Super Ancho [Box of 10] | $228.50 → **$148.53** | $14.85 | -35% on-site ($228.50 → $148.53, compare_at); -26% vs $20.20/stick at tccigar (in stock); also discounted on 2026-12-14 at $14.85 |
+
+
+---
+
+# Monday Madness — 2026-12-21
+104 variants marked down on-site · these revert within ~24h
+compared against 10 retailers and 35 previous Monday Madness runs
+
+## Top 10 picks · $1,897.12 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Liga Privada No.9 Flying Pig [Box of 12] | $240.00 → **$148.80** | $12.40 | -38% on-site ($240.00 → $148.80, compare_at); -32% vs $18.33/stick at cigarsdirect (in stock); also discounted on 2026-11-03 at $21.60 |
+| 2 | Alma Fuerte Sixto I Colorado Claro [Box 10] | $245.00 → **$151.90** | $15.19 | -38% on-site ($245.00 → $151.90, compare_at); -25% vs $20.19/stick at sunofagun (in stock); also discounted on 2026-11-24 at $23.70 |
+| 3 | Liga Privada H99 Flying Pig [Box of 12] | $242.40 → **$157.56** | $13.13 | -35% on-site ($242.40 → $157.56, compare_at); -37% vs $20.83/stick at cigarsdirect (in stock); also discounted on 2026-11-17 at $18.18 |
+| 4 | Liga Privada H99 Robusto [Box of 24] | $408.00 → **$265.20** | $11.05 | -35% on-site ($408.00 → $265.20, compare_at); -34% vs $16.62/stick at sunofagun (in stock); also discounted on 2026-11-17 at $15.66 |
+| 5 | Liga Privada No.9 Corona Doble [Box of 24] | $468.00 → **$304.20** | $12.67 | -35% on-site ($468.00 → $304.20, compare_at); -26% vs $17.16/stick at sunofagun (in stock); also discounted on 2026-11-17 at $17.64 |
+| 6 | Liga Privada T52 Robusto [Box of 24] | $414.00 → **$269.10** | $11.21 | -35% on-site ($414.00 → $269.10, compare_at); -28% vs $15.54/stick at sunofagun (in stock); also discounted on 2026-11-17 at $14.94 |
+| 7 | Alma Fuerte Generacion V Salomon [Box of 10] | $279.00 → **$172.98** | $17.30 | -38% on-site ($279.00 → $172.98, compare_at); -18% vs $21.09/stick at sunofagun (in stock); also discounted on 2026-11-17 at $25.20 |
+| 8 | Liga Privada Unico Serie Ratzilla [Box of 10] | $197.50 → **$128.38** | $12.84 | -35% on-site ($197.50 → $128.38, compare_at); -23% vs $16.69/stick at sunofagun (in stock); also discounted on 2026-11-24 at $17.78 |
+| 9 | Liga Privada Unico Serie Dirty Rat [Box of 12] | $220.00 → **$143.00** | $11.92 | -35% on-site ($220.00 → $143.00, compare_at); -22% vs $15.24/stick at sunofagun (in stock); also discounted on 2026-11-24 at $16.50 |
+| 10 | Liga Privada T52 Flying Pig [Box of 12] | $240.00 → **$156.00** | $13.00 | -35% on-site ($240.00 → $156.00, compare_at); -22% vs $16.57/stick at sunofagun (in stock); also discounted on 2026-11-24 at $18.00 |
+
+## Top 5 picks · $1,027.66 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Liga Privada No.9 Flying Pig [Box of 12] | $240.00 → **$148.80** | $12.40 | -38% on-site ($240.00 → $148.80, compare_at); -32% vs $18.33/stick at cigarsdirect (in stock); also discounted on 2026-11-03 at $21.60 |
+| 2 | Alma Fuerte Sixto I Colorado Claro [Box 10] | $245.00 → **$151.90** | $15.19 | -38% on-site ($245.00 → $151.90, compare_at); -25% vs $20.19/stick at sunofagun (in stock); also discounted on 2026-11-24 at $23.70 |
+| 3 | Liga Privada H99 Flying Pig [Box of 12] | $242.40 → **$157.56** | $13.13 | -35% on-site ($242.40 → $157.56, compare_at); -37% vs $20.83/stick at cigarsdirect (in stock); also discounted on 2026-11-17 at $18.18 |
+| 4 | Liga Privada H99 Robusto [Box of 24] | $408.00 → **$265.20** | $11.05 | -35% on-site ($408.00 → $265.20, compare_at); -34% vs $16.62/stick at sunofagun (in stock); also discounted on 2026-11-17 at $15.66 |
+| 5 | Liga Privada No.9 Corona Doble [Box of 24] | $468.00 → **$304.20** | $12.67 | -35% on-site ($468.00 → $304.20, compare_at); -26% vs $17.16/stick at sunofagun (in stock); also discounted on 2026-11-17 at $17.64 |
