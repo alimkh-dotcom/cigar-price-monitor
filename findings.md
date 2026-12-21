@@ -6835,3 +6835,15 @@ previous run 2026-12-20T12:01:57+00:00 · 37,745 variants tracked
 previous run 2026-12-20T22:02:16+00:00 · 37,745 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-21T12:02:04+00:00
+previous run 2026-12-21T00:01:58+00:00 · 37,746 variants tracked
+
+## New products  (1)
+- `jackschwartz` Test Cigar [Default Title] — $0.00
+
+## Newly inflated variants  (1)
+- `iheart` Alma del Cielo Amanecer Hexagono [5 Pack] = $30.50/stick — $91.50 → $152.50; now $30.50/stick vs $24.40 for its sibling

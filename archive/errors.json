@@ -1,17 +1,4 @@
 {
- "20th Anniversary Maduro Gordo": {
-  "fair": 12.18,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 165.0,
-  "ps": 6.88,
-  "q": 24,
-  "ratio": 0.564,
-  "rival": 11.5,
-  "saving": 0.402,
-  "site": "tccigar",
-  "variant": "Box of 24"
- },
  "AJ Fernandez Dias de Gloria Brazil Corona": {
   "fair": 12.6,
   "first_seen": "2026-12-08",
@@ -39,13 +26,13 @@
   "variant": "Box of 20"
  },
  "AJ Fernandez Dias de Gloria Brazil Robusto": {
-  "fair": 10.49,
+  "fair": 10.5,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-21",
   "price": 145.0,
   "ps": 7.25,
   "q": 20,
-  "ratio": 0.691,
+  "ratio": 0.69,
   "rival": 9.9,
   "saving": 0.267,
   "site": "tccigar",
@@ -65,95 +52,17 @@
   "variant": "Box of 20"
  },
  "AJ Fernandez New World Dorado Figurado": {
-  "fair": 12.77,
+  "fair": 12.79,
   "first_seen": "2026-10-22",
   "last_seen": "2026-12-21",
   "price": 6.7,
   "ps": 6.7,
   "q": 1,
-  "ratio": 0.525,
+  "ratio": 0.524,
   "rival": 12.05,
   "saving": 0.444,
   "site": "tccigar",
   "variant": "Single"
- },
- "Alma del Cielo Boreal Toro": {
-  "fair": 21.87,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 155.0,
-  "ps": 15.5,
-  "q": 10,
-  "ratio": 0.709,
-  "rival": 21.2,
-  "saving": 0.269,
-  "site": "sunofagun",
-  "variant": "Box of 10"
- },
- "Alma del Cielo Celeste Robusto": {
-  "fair": 20.82,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 150.0,
-  "ps": 15.0,
-  "q": 10,
-  "ratio": 0.72,
-  "rival": 20.19,
-  "saving": 0.257,
-  "site": "sunofagun",
-  "variant": "Box 10"
- },
- "Brick House Corona Larga Natural": {
-  "fair": 6.94,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 113.5,
-  "ps": 4.54,
-  "q": 25,
-  "ratio": 0.654,
-  "rival": 6.71,
-  "saving": 0.323,
-  "site": "tampasweet",
-  "variant": "Box of 25"
- },
- "Brick House Mighty Mighty Double Connecticut": {
-  "fair": 8.24,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 104.5,
-  "ps": 4.18,
-  "q": 25,
-  "ratio": 0.508,
-  "rival": 7.96,
-  "saving": 0.475,
-  "site": "tampasweet",
-  "variant": "Box of 25"
- },
- "Escurio Gran Perfecto": {
-  "fair": 20.79,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 70.0,
-  "ps": 14.0,
-  "q": 5,
-  "ratio": 0.673,
-  "rival": 20.16,
-  "saving": 0.306,
-  "site": "sunofagun",
-  "variant": "5 Pack"
- },
- "Joya Black Robusto": {
-  "fair": 7.57,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 95.7,
-  "ps": 4.79,
-  "q": 20,
-  "ratio": 0.632,
-  "rival": 7.15,
-  "saving": 0.331,
-  "site": "tccigar",
-  "variant": "Box of 20"
  },
  "Lampert 1593 Edicion Oscura Toro": {
   "fair": 19.83,
@@ -167,32 +76,6 @@
   "saving": 0.36,
   "site": "mrbundles",
   "variant": "Box of 10"
- },
- "Liga Privada No.9 Corona Doble": {
-  "fair": 17.7,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 63.7,
-  "ps": 12.74,
-  "q": 5,
-  "ratio": 0.72,
-  "rival": 17.16,
-  "saving": 0.258,
-  "site": "sunofagun",
-  "variant": "5 Pack"
- },
- "Liga Privada Unico Serie L40": {
-  "fair": 20.13,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 189.0,
-  "ps": 12.6,
-  "q": 15,
-  "ratio": 0.626,
-  "rival": 19.0,
-  "saving": 0.337,
-  "site": "tccigar",
-  "variant": "Box of 15"
  },
  "Long Live The King My Style Is Jalapeno": {
   "fair": 12.8,
@@ -247,39 +130,39 @@
   "variant": "Box 20"
  },
  "M81 Corona Doble": {
-  "fair": 10.2,
+  "fair": 10.27,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-21",
   "price": 132.0,
   "ps": 6.6,
   "q": 20,
-  "ratio": 0.647,
+  "ratio": 0.643,
   "rival": 9.89,
   "saving": 0.333,
   "site": "sunofagun",
   "variant": "Box of 20"
  },
  "Oliva Master Blends 3 Churchill": {
-  "fair": 13.3,
+  "fair": 13.39,
   "first_seen": "2026-12-09",
   "last_seen": "2026-12-21",
   "price": 190.0,
   "ps": 9.5,
   "q": 20,
-  "ratio": 0.714,
+  "ratio": 0.709,
   "rival": 12.9,
   "saving": 0.264,
   "site": "sunofagun",
   "variant": "Box of 20"
  },
  "Oliva Master Blends 3 Torpedo": {
-  "fair": 13.87,
+  "fair": 13.96,
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-21",
   "price": 159.57,
   "ps": 7.98,
   "q": 20,
-  "ratio": 0.575,
+  "ratio": 0.571,
   "rival": 13.45,
   "saving": 0.407,
   "site": "sunofagun",
@@ -297,19 +180,6 @@
   "saving": 0.573,
   "site": "cigarsdirect",
   "variant": "Box of 25"
- },
- "Plasencia Cosecha 149 La Vega Robusto": {
-  "fair": 14.44,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 99.0,
-  "ps": 9.9,
-  "q": 10,
-  "ratio": 0.686,
-  "rival": 14.0,
-  "saving": 0.293,
-  "site": "sunofagun",
-  "variant": "Box of 10"
  },
  "Quorum Maduro Churchill": {
   "fair": 3.49,
@@ -363,57 +233,18 @@
   "site": "cigarsdirect",
   "variant": "Box of 20"
  },
- "Signature 2000 Tubos": {
-  "fair": 23.2,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 299.0,
-  "ps": 14.95,
-  "q": 20,
-  "ratio": 0.644,
-  "rival": 23.2,
-  "saving": 0.356,
-  "site": "greenwich",
-  "variant": "Box of 20"
- },
  "Signature Maduro Belicoso": {
-  "fair": 18.67,
+  "fair": 18.8,
   "first_seen": "2026-12-05",
   "last_seen": "2026-12-21",
   "price": 243.0,
   "ps": 12.15,
   "q": 20,
-  "ratio": 0.651,
+  "ratio": 0.646,
   "rival": 18.1,
   "saving": 0.329,
   "site": "sunofagun",
   "variant": "Box of 20"
- },
- "Tatuaje Havana Cazadores": {
-  "fair": 12.0,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 211.25,
-  "ps": 8.45,
-  "q": 25,
-  "ratio": 0.704,
-  "rival": 12.0,
-  "saving": 0.296,
-  "site": "greenwich",
-  "variant": "Box of 25"
- },
- "Tatuaje Havana VI Angeles": {
-  "fair": 6.08,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 105.3,
-  "ps": 4.39,
-  "q": 24,
-  "ratio": 0.722,
-  "rival": 6.08,
-  "saving": 0.278,
-  "site": "cigarsdirect",
-  "variant": "Box of 24"
  },
  "Tatuaje Havana VI Hermoso": {
   "fair": 9.75,
@@ -480,19 +311,6 @@
   "site": "cigarsdirect",
   "variant": "Box of 11"
  },
- "The Tabernacle Broadleaf Corona": {
-  "fair": 12.16,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 196.0,
-  "ps": 8.17,
-  "q": 24,
-  "ratio": 0.672,
-  "rival": 11.79,
-  "saving": 0.307,
-  "site": "sunofagun",
-  "variant": "Box of 24"
- },
  "greenwich \u00b7 Davidoff Millennium Lancero": {
   "fair": 55.0,
   "first_seen": "2026-10-23",
@@ -505,18 +323,5 @@
   "saving": 0.473,
   "site": "iheart",
   "variant": "Single"
- },
- "illusione OneOff Black Robusto": {
-  "fair": 14.8,
-  "first_seen": "2026-12-18",
-  "last_seen": "2026-12-21",
-  "price": 104.0,
-  "ps": 10.4,
-  "q": 10,
-  "ratio": 0.703,
-  "rival": 15.65,
-  "saving": 0.335,
-  "site": "luxurycigar",
-  "variant": "Box of 10"
  }
 }
