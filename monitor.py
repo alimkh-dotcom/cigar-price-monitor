@@ -171,6 +171,9 @@ def matchtokens(full):
     return keytokens(p) | keytokens(v, keep_nums=False)
 
 # ---------------------------------------------------------------- scraping
+# Committed, unlike the terminal output: a scheduled run's session cannot be read
+# afterwards, so an abort that is only printed leaves nothing to diagnose from.
+FAILLOG = os.path.join(HERE, "run_failures.md")
 FETCH_ERR = {}      # domain -> why its last failed fetch failed, for the ABORT line
 
 def fail_reason(r, body, status):
@@ -597,6 +600,8 @@ def main():
         why = "; ".join(f"{s} ({FETCH_ERR.get(SITES[s], 'no reason recorded')})" for s in bad)
         print(f"ABORT: {len(bad)} of {len(SITES)} catalogs incomplete: {why}; "
               f"state not updated", file=sys.stderr)
+        with open(FAILLOG, "a") as f:
+            f.write(f"- **{ts}** — {len(bad)} of {len(SITES)} catalogs incomplete: {why}\n")
         print(f"# Cigar price monitor — {ts}\n\n**Run aborted** — could not fully "
               f"fetch {len(bad)} of {len(SITES)}: {why}. State left untouched; next run will diff normally.")
         return 2
