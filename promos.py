@@ -107,31 +107,18 @@ def norm(s):
     return re.sub(r'[^a-z0-9]', '', s.lower())        # FULL name - truncating paired vitolas
 
 # ------------------------------------------------------------------ fetching
-def collection(handle, tries=6):
-    """Page a collection. Paced, because this used to fire five requests
-    back-to-back with no delay while monitor.py sleeps 1.5s between pages with
-    the comment "iheart 429s without this" - and on 2026-11-25 both promo scripts
-    failed twice against an iheart bot interstitial."""
+def collection(handle):
+    """Page a collection, paced and rate-limited like monitor.py: on 2026-11-25
+    this fired five requests back-to-back and drew an iheart bot interstitial."""
     out = []
     for page in range(1, 6):
-        url = f"https://iheartcigars.com/collections/{handle}/products.json?limit=250&page={page}"
-        got = None
-        for a in range(tries):
-            r = subprocess.run(["curl", "-sS", "-m", "90", "-A", M.UA, url],
-                               capture_output=True)
-            body = r.stdout.decode("utf-8", "replace")[:2000]
-            if r.returncode == 0:
-                try:
-                    got = json.loads(r.stdout).get("products", []); break
-                except Exception:
-                    if M.CHALLENGE.search(body):
-                        print(f"  {handle} p{page}: bot challenge from iheart, "
-                              f"backing off {min(2 ** a, 20)}s", file=sys.stderr)
-            time.sleep(min(2 ** a, 20))
-        if got is None:
+        got, ok = M.get_products(
+            f"https://iheartcigars.com/collections/{handle}/products.json?limit=250&page={page}",
+            handle, f"page {page}")
+        if not ok:
             raise SystemExit(
-                f"ABORT: iheart refused {handle} page {page} after {tries} tries. "
-                f"If this is a bot challenge it is a deliberate block - do not try "
+                f"ABORT: could not read iheart's {handle} ({M.FETCH_ERR[handle]}). "
+                f"A bot challenge or a 429 is a deliberate refusal - do not try "
                 f"to defeat it; report that the promo could not be read.")
         if not got: break
         out += got
@@ -141,11 +128,13 @@ def collection(handle, tries=6):
 def lux_products():
     out = []
     for page in range(1, 20):
-        r = subprocess.run(["curl", "-sS", "-m", "90", "-A", M.UA,
-                            f"https://{LUX}/products.json?limit=250&page={page}"],
-                           capture_output=True)
-        try: ps = json.loads(r.stdout).get("products", [])
-        except Exception: break
+        ps, ok = M.fetch(LUX, page)
+        if not ok:
+            # Extra comparison prices, not worth losing the promo over - but say so,
+            # because a partial list used to look exactly like a complete one.
+            print(f"  {LUX}: INCOMPLETE, {len(out)} products ({M.FETCH_ERR[LUX]})",
+                  file=sys.stderr)
+            break
         time.sleep(1.0)
         if not ps: break
         out += ps

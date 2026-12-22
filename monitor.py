@@ -176,6 +176,15 @@ def matchtokens(full):
 FAILLOG = os.path.join(HERE, "run_failures.md")
 FETCH_ERR = {}      # domain -> why its last failed fetch failed, for the ABORT line
 
+# Shopify limits automated clients per caller, ACROSS shops: on 2026-12-22 all
+# eight answered "429 local_rate_limited" to the first request of the run. So a
+# 429 from one shop is an answer for every shop. Wait as long as Retry-After asks,
+# and if we are still refused, stop the whole run - the old loop went on to try
+# each remaining shop six times. See "Shopify rate limiting" in RETAILERS.md.
+MAX_WAIT  = 90      # longest Retry-After worth sitting through, seconds
+MAX_WAITS = 4       # waits per run once something has loaded; before that, just 1
+LIMIT = {"waits": 0, "loaded": False, "stopped": False}
+
 def fail_reason(r, body, status):
     """One short line saying why a response was not a product page.
 
@@ -189,14 +198,21 @@ def fail_reason(r, body, status):
     text = re.sub(r"\s+", " ", text).strip()[:120]
     return f"HTTP {status}: {text or 'empty body'}"
 
-def fetch(domain, page, tries=6):
-    """(products, ok). ok=False is a failed request, not an empty page."""
-    url = f"https://{domain}/products.json?limit=250&page={page}"
-    for attempt in range(tries):
-        r = subprocess.run(["curl", "-sS", "-m", "90", "-A", UA,
-                            "-w", "\n%{http_code}", url], capture_output=True)
-        body, _, code = r.stdout.rpartition(b"\n")
-        status = code.decode("ascii", "replace").strip() or "?"
+def get_products(url, who, what):
+    """(products, ok) from any Shopify products.json URL. ok=False is a failed
+    request, not an empty page; the reason is left in FETCH_ERR[who]."""
+    if LIMIT["stopped"]:
+        FETCH_ERR[who] = "not tried: Shopify is rate-limiting this run"
+        return [], False
+    failures, tries = 0, 6
+    while True:
+        r = subprocess.run(["curl", "-sS", "-m", "90", "-A", UA, "-w",
+                            "\n%{http_code}|%header{retry-after}|%header{x-request-id}|%header{cf-ray}",
+                            url], capture_output=True)
+        body, _, meta = r.stdout.rpartition(b"\n")
+        status, retry_after, req_id, ray = \
+            (meta.decode("ascii", "replace").strip().split("|") + [""] * 4)[:4]
+        status = status or "?"
         if r.returncode == 0:
             try:
                 doc = json.loads(body)
@@ -210,15 +226,35 @@ def fetch(domain, page, tries=6):
             # run commits a baseline missing a whole retailer and every later diff
             # is measured against it. Only an explicit "products" key is an answer.
             if isinstance(doc, dict) and "products" in doc:
+                LIMIT["loaded"] = True
                 return doc["products"], True
         why = fail_reason(r, body, status)
-        FETCH_ERR[domain] = f"page {page}, {why}"
-        print(f"  {domain} page {page} try {attempt + 1}/{tries}: {why}", file=sys.stderr)
-        if "bot challenge" in why:
-            break                       # the shop is refusing us; do not hammer it
-        if attempt < tries - 1:
-            time.sleep(min(2 ** attempt, 20))
-    return [], False
+        FETCH_ERR[who] = f"{what}, {why}"
+        print(f"  {who} {what}: {why}", file=sys.stderr)
+        # A challenge page or a 430 ("Shopify Security Rejection") is a refusal,
+        # not a queue. Do not hammer it.
+        if "bot challenge" in why or status == "430":
+            return [], False
+        if status == "429":
+            wait = int(retry_after) if retry_after.isdigit() else 60
+            if wait > MAX_WAIT or LIMIT["waits"] >= (MAX_WAITS if LIMIT["loaded"] else 1):
+                LIMIT["stopped"] = True
+                # Shopify staff ask for these ids when looking into a 429.
+                FETCH_ERR[who] += (f" after {LIMIT['waits']} wait(s), retry-after {wait}s, "
+                                   f"x-request-id {req_id or '?'}, cf-ray {ray or '?'}")
+                return [], False
+            LIMIT["waits"] += 1
+            print(f"  waiting {wait}s as Shopify asks", file=sys.stderr)
+            time.sleep(wait)
+            continue
+        failures += 1
+        if failures >= tries:
+            return [], False
+        time.sleep(min(2 ** (failures - 1), 20))
+
+def fetch(domain, page):
+    return get_products(f"https://{domain}/products.json?limit=250&page={page}",
+                        domain, f"page {page}")
 
 def qty(title):
     """Cigars in this variant, or None when the label doesn't say.

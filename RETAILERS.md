@@ -37,6 +37,38 @@ in-stock Black Pink at a sane price), so **if it ever ships to NY it is worth
 re-adding** — that is one line back into `sites.json`, since the `CIGAR_ONLY`
 whitelist and `variant_qty()` it needed are still in `monitor.py`, marked dormant.
 
+## Shopify rate limiting — why whole runs abort (measured 2026-12-22)
+
+All eight tracked Shopify shops, and luxurycigarclub, sit behind **one** Shopify
+bot limit. From the 2026-12-21 22:00 UTC run onward the scheduled runs saved
+nothing; the 2026-12-22 12:02 run recorded why: every shop refused its first
+request with `HTTP 429: local_rate_limited` or a bot-check page. The same code
+loaded all eight from another session that same day, so it is not our code and
+not one shop.
+
+What Shopify says:
+- **2026-05-07, developer changelog:** stricter limits for bots on hosted store
+  pages; unsigned bots get the strictest.
+  https://shopify.dev/changelog/bots-and-agents-should-identify-themselves-via-web-bot-auth
+- **Staff, 2026-10-09:** signing alone is not enough, the bot must also be
+  registered with Shopify. https://community.shopify.dev/t/38215
+- **Staff, 2026-11-03:** registering only affects the limit. `products.json` is
+  still under Shopify's API terms, and registration does not authorize product
+  indexing. https://community.shopify.dev/t/39291
+- Other small price trackers report the same sudden block from about 2026-10-21,
+  and that waiting 60 seconds or many hours often does not clear it. **No Shopify
+  notice was found for a December change**, so why it reached us on 12-21 is not
+  known.
+
+What to do with it:
+- An aborted run with this reason is **expected behaviour, not a bug to chase**.
+  The next good run diffs against the last good baseline. Report it in one line.
+- `monitor.py` waits as long as Shopify asks, then stops the whole run. Do not
+  raise the retries, re-run it, change the user agent, or route around it.
+- Tampa and Greenwich are not on Shopify and are unaffected.
+- The official alternative (Global Catalog) caps price caching at 10 minutes, so
+  it cannot hold a price history. It could only serve live look-ups.
+
 ## The traps that have produced bad findings
 
 - **Inflated base.** A percentage off `compare_at_price` is meaningless if

@@ -84,7 +84,9 @@ Only `state.json.gz` persists between runs; product names come from the live pul
 - Per-stick figures appear only where the variant label states a count. `Default Title`
   and similar are tracked but never assigned a quantity — guessing there produced false
   60%+ "discounts" in earlier manual passes.
-- `monitor.py` retries each page 6× with backoff and **aborts without touching state** if
+- `monitor.py` retries a failed page up to 6×, but treats a 429 as Shopify-wide: it waits as
+  long as `Retry-After` asks (once if nothing has loaded yet, at most 4 times a run) and then
+  stops. See "Shopify rate limiting" in `RETAILERS.md`. It **aborts without touching state** if
   any catalog comes back incomplete; a truncated pull would otherwise read as thousands of
   delistings.
 - A 1.5 s pause between pages is required — at least one retailer rate-limits without it.
