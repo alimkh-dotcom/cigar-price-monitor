@@ -65,6 +65,9 @@ What to do with it:
   The next good run diffs against the last good baseline. Report it in one line.
 - `monitor.py` waits as long as Shopify asks, then stops the whole run. Do not
   raise the retries, re-run it, change the user agent, or route around it.
+- Runs moved from :00 to :25 past the hour on 2026-12-22 as a test. The failed runs
+  all started about :02; loads at other minutes got through. Unproven: if runs at
+  :25 are refused too, the start time was not the cause.
 - Tampa and Greenwich are not on Shopify and are unaffected.
 - The official alternative (Global Catalog) caps price caching at 10 minutes, so
   it cannot hold a price history. It could only serve live look-ups.
