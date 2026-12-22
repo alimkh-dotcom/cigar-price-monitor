@@ -6847,3 +6847,61 @@ previous run 2026-12-21T00:01:58+00:00 · 37,746 variants tracked
 
 ## Newly inflated variants  (1)
 - `iheart` Alma del Cielo Amanecer Hexagono [5 Pack] = $30.50/stick — $91.50 → $152.50; now $30.50/stick vs $24.40 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-22T22:25:33+00:00
+previous run 2026-12-21T12:02:04+00:00 · 37,795 variants tracked
+
+## ⚑ Standing watch  (14)
+- **OpusX** — GONE from the catalogue (was $225.00): `jackschwartz` Opus X 25th Anniversary GREEN Perfecto X Tin of 3 Tin of 3
+- **OpusX** — back IN STOCK: `cigarsdirect` Arturo Fuente OpusX Baby Shark No.77 Box of 30 = $66.67/stick — $2,000.00
+- **OpusX** — price cut 8% from $186.99: `sunofagun` Fire & the Lost City — Opus X Lost City & God of Fire Cigar Sampler 6-Cigar Sampler = $28.66/stick — $171.95
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Reserva d'Chateau — Tin of 3 (Pre-Order) Default Title — $145.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Dubai Black Exclusivo #56 (Pre-Order) Default Title — $100.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Opus X Hemingway Single cigar = $175.00/stick — $175.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X LBMF Toymaker Sampler of 3 (Pre-Order) Default Title — $300.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Stefano Ricci Collaboration Cigar Default Title — $250.00
+- **OpusX** — price cut 11% from $252.95: `sunofagun` The Collector's Fire — God of Fire KKP & Opus X Lost City Collector Sampler 6-Cigar Sampler = $37.49/stick — $224.95
+- **OpusX Heaven & Earth** — NEW listing: `sunofagun` Arturo Fuente Opus X BBMF Maduro Private Reserve: 5 Allocated Cigars Default Title — $275.95
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Angel's Share PerfecXion X — Tin of 3 (Pre-Order) Default Title — $145.00
+- **OpusX Heaven & Earth** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Angel's Share Robusto — Tin of 3 (Pre-Order) Default Title — $135.00
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` OpusX BBMF Maduro 5 box combo (To ship by Early Jan 18) Default Title — $2,021.00
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` OpusX Carlito's X Rare Purple 6 cigar Selection combo (To ship by Early Jan) Default Title — $1,075.00
+
+## New products  (62)
+- `cigargod` OpusX BBMF Maduro 5 box combo (To ship by Early Jan 18) [Default Title] — $2,021.00
+- `cigargod` OpusX Carlito's X Rare Purple 6 cigar Selection combo (To ship by Early Jan) [Default Title] — $1,075.00
+- `iheart` God of Fire KKP Special Reserve Gran Toro 56 [Box of 10] = $55.00/stick — $549.99
+- `iheart` God of Fire KKP Special Reserve Toro Extra 54 [Box of 10] = $54.00/stick — $539.99
+- `iheart` God of Fire KKP Never Back Down Diadema 56 [Box of 10] = $52.50/stick — $525.00
+- `iheart` God of Fire KKP Never Back Down Piramide 58 [Box of 10] = $49.50/stick — $495.00
+- `iheart` God of Fire KKP Special Reserve Diadema 60 [Box of 10] = $49.50/stick — $495.00
+- `iheart` God of Fire Serie Aniversario 56 [Box of 10] = $35.00/stick — $350.00
+- `iheart` God of Fire by Carlito Diadema 56 [Box of 10] = $34.00/stick — $340.00
+- `iheart` God of Fire by Carlito Churchill [Box of 10] = $33.50/stick — $335.00
+- `iheart` God of Fire Serie B Gran Toro [Box of 10] = $32.80/stick — $328.00
+- `iheart` God of Fire by Carlito Double Robusto [Box of 10] = $31.50/stick — $315.00
+- `iheart` God of Fire Serie B Double Robusto [Box of 10] = $31.50/stick — $315.00
+- `iheart` God of Fire Serie B Robusto Gordo [Box of 10] = $31.20/stick — $312.00
+- `tobaccoreserve` Opus X LBMF Toymaker Sampler of 3 (Pre-Order) [Default Title] — $300.00
+- `iheart` Dunbarton Overseas No.1 + Plasencia Alma del Cielo Celeste Robusto [20 Cigars] = $14.95/stick — $299.00
+- `iheart` God of Fire by Don Carlos Robusto [Box of 10] = $29.00/stick — $290.00
+- `iheart` God of Fire Serie B Robusto [Box of 10] = $29.00/stick — $290.00
+- `sunofagun` Arturo Fuente Opus X BBMF Maduro Private Reserve: 5 Allocated Cigars [Default Title] — $275.95
+- `iheart` God of Fire KKP Special Reserve Gran Toro 56 [5 Pack] = $55.00/stick — $275.00 _(out of stock)_
+- `iheart` God of Fire KKP Special Reserve Toro Extra 54 [5 Pack] = $54.00/stick — $270.00 _(out of stock)_
+- `iheart` God of Fire KKP Never Back Down Diadema 56 [5 Pack] = $52.50/stick — $262.50
+- `iheart` God of Fire Serie B Robusto Tubo [Box of 8] = $32.50/stick — $260.00
+- `tobaccoreserve` Opus X Stefano Ricci Collaboration Cigar [Default Title] — $250.00
+- `iheart` God of Fire KKP Never Back Down Piramide 58 [5 Pack] = $49.50/stick — $247.50
+- `iheart` God of Fire KKP Special Reserve Diadema 60 [5 Pack] = $49.50/stick — $247.50
+- `iheart` God of Fire Serie Aniversario Assortment [Box of 5] = $36.00/stick — $180.00
+- `iheart` God of Fire Serie Aniversario 56 [5 Pack] = $35.00/stick — $175.00
+- `iheart` Arturo Fuente Don Carlos Eye of the Shark + Warped Isla Del Cocodrilo Croc Bites [10 Cigars] = $17.50/stick — $175.00
+- `iheart` God of Fire Serie B Assortment [Box of 5] = $34.00/stick — $170.00
+- _…32 more_
+
+## New variants on existing products  (1)
+- `tobaccoreserve` Fuente Fuente Opus X Angel's Share PerfecXion X — Tin of 3 (Pre-Order) [Default Title] — $145.00
