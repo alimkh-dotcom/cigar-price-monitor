@@ -171,15 +171,32 @@ def matchtokens(full):
     return keytokens(p) | keytokens(v, keep_nums=False)
 
 # ---------------------------------------------------------------- scraping
+FETCH_ERR = {}      # domain -> why its last failed fetch failed, for the ABORT line
+
+def fail_reason(r, body, status):
+    """One short line saying why a response was not a product page.
+
+    Two runs aborted on 2026-12-21/22 and nobody could say why: a blocked network,
+    a rate limit and a bot check all printed the same "incomplete catalogs"."""
+    if r.returncode:
+        return f"curl {r.returncode}: {r.stderr.decode('utf-8', 'replace').strip()[:160]}"
+    text = body.decode("utf-8", "replace")
+    if CHALLENGE.search(text):
+        return f"HTTP {status}: bot challenge page"
+    text = re.sub(r"\s+", " ", text).strip()[:120]
+    return f"HTTP {status}: {text or 'empty body'}"
+
 def fetch(domain, page, tries=6):
     """(products, ok). ok=False is a failed request, not an empty page."""
     url = f"https://{domain}/products.json?limit=250&page={page}"
     for attempt in range(tries):
-        r = subprocess.run(["curl", "-sS", "-m", "90", "-A", UA, url],
-                           capture_output=True)
+        r = subprocess.run(["curl", "-sS", "-m", "90", "-A", UA,
+                            "-w", "\n%{http_code}", url], capture_output=True)
+        body, _, code = r.stdout.rpartition(b"\n")
+        status = code.decode("ascii", "replace").strip() or "?"
         if r.returncode == 0:
             try:
-                doc = json.loads(r.stdout)
+                doc = json.loads(body)
             except Exception:
                 doc = None
             # A dict WITHOUT "products" is an error body that happens to be valid
@@ -191,7 +208,13 @@ def fetch(domain, page, tries=6):
             # is measured against it. Only an explicit "products" key is an answer.
             if isinstance(doc, dict) and "products" in doc:
                 return doc["products"], True
-        time.sleep(min(2 ** attempt, 20))
+        why = fail_reason(r, body, status)
+        FETCH_ERR[domain] = f"page {page}, {why}"
+        print(f"  {domain} page {page} try {attempt + 1}/{tries}: {why}", file=sys.stderr)
+        if "bot challenge" in why:
+            break                       # the shop is refusing us; do not hammer it
+        if attempt < tries - 1:
+            time.sleep(min(2 ** attempt, 20))
     return [], False
 
 def qty(title):
@@ -571,9 +594,11 @@ def main():
     ts = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     cur, names, bad = scrape()
     if bad:
-        print(f"ABORT: incomplete catalogs {bad}; state not updated", file=sys.stderr)
+        why = "; ".join(f"{s} ({FETCH_ERR.get(SITES[s], 'no reason recorded')})" for s in bad)
+        print(f"ABORT: {len(bad)} of {len(SITES)} catalogs incomplete: {why}; "
+              f"state not updated", file=sys.stderr)
         print(f"# Cigar price monitor — {ts}\n\n**Run aborted** — could not fully "
-              f"fetch: {', '.join(bad)}. State left untouched; next run will diff normally.")
+              f"fetch {len(bad)} of {len(SITES)}: {why}. State left untouched; next run will diff normally.")
         return 2
 
     # RIVALS stays Shopify-only: promos.py loads Tampa and Greenwich itself and

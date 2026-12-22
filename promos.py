@@ -171,7 +171,8 @@ def rivals(cached=None):
         print(f"  rivals: reusing {os.path.basename(cached)}", file=sys.stderr)
     else:
         cur, names, bad = M.scrape()
-        if bad: raise SystemExit(f"ABORT: incomplete catalogs {bad}")
+        if bad: raise SystemExit("ABORT: incomplete catalogs " + "; ".join(
+            f"{s} ({M.FETCH_ERR.get(M.SITES[s], 'no reason recorded')})" for s in bad))
     rows = []
     def add(full, price, q, site, avail):
         if not q: return
