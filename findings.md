@@ -6933,3 +6933,49 @@ previous run 2026-12-22T22:25:33+00:00 · 37,800 variants tracked
 - `sunofagun` Arturo Fuente Opus X PerfecXion No. 77 Shark [Single] = $39.99/stick — $39.99
 - `sunofagun` Arturo Fuente Opus X PerfecXion X [Single] = $39.99/stick — $39.99
 - `sunofagun` Arturo Fuente Opus X Fuente Fuente [Single] = $32.99/stick — $32.99
+
+
+---
+
+# Cigar price monitor — 2026-12-23T22:25:31+00:00
+previous run 2026-12-23T00:25:38+00:00 · 37,843 variants tracked
+
+## ⚑ Standing watch  (5)
+- **OpusX** — price cut 13% from $75.00: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Tributo Default Title — $65.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Toro Single = $46.50/stick — $46.50
+- **OpusX** — back IN STOCK: `sunofagun` Fuente Fuente OpusX Society Gold & Bullet Box of 12 = $106.66/stick — $1,279.92
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Pussy Juice (Pre-Order) Default Title — $650.00
+- **OpusX Heaven & Earth** — GONE from the catalogue (was $125.00): `tobaccoreserve` Fuente Fuente Opus X Angel's Share PerfecXion X — Tin of 3 (Pre-Order) Default Title
+
+## New products  (44)
+- `tobaccoreserve` Opus X Pussy Juice (Pre-Order) [Default Title] — $650.00
+- `iheart` Tatuaje Cojonu 2009 [Box of 25] = $16.00/stick — $400.00
+- `iheart` Tatuaje Cojonu 2003 [Box of 25] = $16.00/stick — $400.00
+- `iheart` Tatuaje Reserva SW [Box of 25] = $13.00/stick — $325.00
+- `iheart` El Septimo Travel Time Paris [Box of 15] = $20.00/stick — $300.00
+- `iheart` Tatuaje Reserva J21 [Box of 25] = $11.96/stick — $299.00
+- `iheart` Tatuaje Reserva Short SW [Box of 25] = $11.00/stick — $275.00
+- `sunofagun` San Cristobal Golden Hour Ocaso [Box of 25] = $10.92/stick — $272.95
+- `sunofagun` San Cristobal Golden Hour Angelico [Box of 25] = $10.40/stick — $259.95
+- `sunofagun` San Cristobal Golden Hour Bonito [Box of 25] = $10.32/stick — $257.95
+- `iheart` LE 2007 - Discontinued [5 Pack] = $50.00/stick — $250.00
+- `sunofagun` San Cristobal Golden Hour Magico [Box of 25] = $9.80/stick — $244.95
+- `iheart` LE 2012 La Trompeta - Discontinued [5 Pack] = $45.00/stick — $225.00
+- `iheart` LE 2010 Super Robusto - Discontinued [5 Pack] = $45.00/stick — $225.00
+- `sunofagun` La Flor Dominicana Ligero Cabinet L-400 Oscuro [Box of 24] = $9.24/stick — $221.76
+- `iheart` Dunbarton Tobacco & Trust Cosmic Corona Sampler [Box of 14] = $13.57/stick — $190.00
+- `iheart` El Septimo Travel Time Paris [5 Pack] = $20.00/stick — $100.00
+- `iheart` Dunbarton Tobacco & Trust Essentials Sampler [Box of 7] = $14.14/stick — $99.00
+- `iheart` Tatuaje Cojonu 2009 [5 Pack] = $16.00/stick — $80.00
+- `iheart` Tatuaje Cojonu 2003 [5 Pack] = $16.00/stick — $80.00
+- `iheart` Tatuaje Reserva SW [5 Pack] = $15.00/stick — $75.00
+- `iheart` Tatuaje Reserva J21 [5 Pack] = $14.00/stick — $70.00
+- `iheart` Tatuaje Reserva Short SW [5 Pack] = $13.00/stick — $65.00
+- `iheart` CigarSmiths Rhum Cake 1st Edition Corona Gorda [Box of 5] = $11.99/stick — $59.95
+- `sunofagun` San Cristobal Golden Hour Ocaso [5-Pack] = $11.79/stick — $58.95
+- `sunofagun` San Cristobal Golden Hour Angelico [5-Pack] = $11.39/stick — $56.95
+- `sunofagun` San Cristobal Golden Hour Bonito [5-Pack] = $11.39/stick — $56.95
+- `sunofagun` San Cristobal Golden Hour Magico [5-Pack] = $10.39/stick — $51.95
+- `iheart` LE 2007 - Discontinued [Single] = $50.00/stick — $50.00
+- `sunofagun` La Flor Dominicana Ligero Cabinet L-400 Oscuro [5-Pack] = $9.99/stick — $49.95
+- _…14 more_
