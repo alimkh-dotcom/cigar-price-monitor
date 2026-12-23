@@ -37,14 +37,40 @@ in-stock Black Pink at a sane price), so **if it ever ships to NY it is worth
 re-adding** — that is one line back into `sites.json`, since the `CIGAR_ONLY`
 whitelist and `variant_qty()` it needed are still in `monitor.py`, marked dormant.
 
-## Shopify rate limiting — why whole runs abort (measured 2026-12-22)
+## Shopify rate limiting — why whole runs abort (updated 2026-12-23)
 
 All eight tracked Shopify shops, and luxurycigarclub, sit behind **one** Shopify
-bot limit. From the 2026-12-21 22:00 UTC run onward the scheduled runs saved
-nothing; the 2026-12-22 12:02 run recorded why: every shop refused its first
-request with `HTTP 429: local_rate_limited` or a bot-check page. The same code
-loaded all eight from another session that same day, so it is not our code and
-not one shop.
+bot limit. When it is hit, every shop answers the first request with `HTTP 429:
+local_rate_limited` (or a bot-check page) and the run saves nothing.
+
+**Most likely cause: we share our outgoing addresses.** Cloud sessions go out
+through one block of Anthropic addresses (160.79.104.0/21), picked per connection,
+that every Claude customer shares. Other people's traffic can use up Shopify's
+allowance before our first request. Measured: the 2026-12-22 12:02 run was refused
+on every shop and every retry, so it is not one bad address; and all four refusals
+had cleared by the next check:
+
+| refused (UTC) | next check that loaded | gap |
+|---|---|---|
+| 12-21 22:01 | 22:24 | 23 min |
+| 12-22 00:01 | 00:45 | 44 min |
+| 12-22 12:02 | 12:35 | 33 min |
+| 12-23 12:25 | 12:37 | 12 min |
+
+The gap is when we next looked, so the real refusal may be shorter. Start time is
+not the cause: moving from :00 to :25 on 12-22 gave two good runs, then a refusal.
+
+What to do with it:
+- `./monitor.py` gives up after one 60-second wait. **`python3 monitor.py --wait`**
+  is the second try: one request every 10 minutes, about 40 minutes in all. The
+  Routine prompt says when to use it. Once per run, never in a loop.
+- Every `--wait` run adds a line to `run_failures.md`: how long it waited, or that
+  it was refused throughout. Tune `WAIT_PLAN` from those lines, not from guesses.
+- If `--wait` fails too, report it in one line. The next good run diffs against
+  the last good baseline, so no change is lost, only late.
+- **A bot-check page is different: it is a refusal of us. Never retry it.** Never
+  change the user agent or use proxies to get past either one.
+- Tampa and Greenwich are not on Shopify and are unaffected.
 
 What Shopify says:
 - **2026-05-07, developer changelog:** stricter limits for bots on hosted store
@@ -55,22 +81,11 @@ What Shopify says:
 - **Staff, 2026-11-03:** registering only affects the limit. `products.json` is
   still under Shopify's API terms, and registration does not authorize product
   indexing. https://community.shopify.dev/t/39291
-- Other small price trackers report the same sudden block from about 2026-10-21,
-  and that waiting 60 seconds or many hours often does not clear it. **No Shopify
-  notice was found for a December change**, so why it reached us on 12-21 is not
-  known.
-
-What to do with it:
-- An aborted run with this reason is **expected behaviour, not a bug to chase**.
-  The next good run diffs against the last good baseline. Report it in one line.
-- `monitor.py` waits as long as Shopify asks, then stops the whole run. Do not
-  raise the retries, re-run it, change the user agent, or route around it.
-- Runs moved from :00 to :25 past the hour on 2026-12-22 as a test. The failed runs
-  all started about :02; loads at other minutes got through. Unproven: if runs at
-  :25 are refused too, the start time was not the cause.
-- Tampa and Greenwich are not on Shopify and are unaffected.
-- The official alternative (Global Catalog) caps price caching at 10 minutes, so
-  it cannot hold a price history. It could only serve live look-ups.
+- Being registered would have us judged as ourselves rather than by the shared
+  address, so it is the lasting fix. It needs Ali: a Shopify account, a public web
+  address, and a straight answer from Shopify on those terms first.
+- The official Global Catalog is not a substitute: its rules cap price caching at
+  10 minutes and forbid automated data collection.
 
 ## The traps that have produced bad findings
 

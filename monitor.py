@@ -178,12 +178,32 @@ FETCH_ERR = {}      # domain -> why its last failed fetch failed, for the ABORT 
 
 # Shopify limits automated clients per caller, ACROSS shops: on 2026-12-22 all
 # eight answered "429 local_rate_limited" to the first request of the run. So a
-# 429 from one shop is an answer for every shop. Wait as long as Retry-After asks,
-# and if we are still refused, stop the whole run - the old loop went on to try
-# each remaining shop six times. See "Shopify rate limiting" in RETAILERS.md.
-MAX_WAIT  = 90      # longest Retry-After worth sitting through, seconds
-MAX_WAITS = 4       # waits per run once something has loaded; before that, just 1
-LIMIT = {"waits": 0, "loaded": False, "stopped": False}
+# 429 from one shop is an answer for every shop. Wait, and if we are still refused
+# stop the whole run - the old loop tried each remaining shop six times.
+#
+# The "caller" is not us alone. Cloud sessions share one block of outgoing
+# addresses with every other Claude user, so the allowance can be spent before our
+# first request, and it comes back when they go quiet: the four refusals of
+# 2026-12-21/23 had each cleared by the next check, 12-44 minutes later. Hence
+# --wait: one request every 10 minutes, about 40 minutes in all. See "Shopify rate
+# limiting" in RETAILERS.md.
+PATIENT = False                             # set by --wait
+WAIT_PLAN = [60, 600, 600, 600, 600]        # seconds between tries under --wait
+LIMIT = {"waits": 0, "waited": 0, "loaded": False, "stopped": ""}
+
+def next_wait(asked):
+    """Seconds to wait after a 429, or None to give up. Never less than asked."""
+    n = LIMIT["waits"]
+    if PATIENT:
+        return max(asked, WAIT_PLAN[n]) if n < len(WAIT_PLAN) and asked <= 900 else None
+    return asked if n < (4 if LIMIT["loaded"] else 1) and asked <= 90 else None
+
+def address_block():
+    """The /24 we go out from, for the failure log: is it the shared block again?"""
+    r = subprocess.run(["curl", "-sS", "-m", "15", "-A", UA,
+                        "https://www.cloudflare.com/cdn-cgi/trace"], capture_output=True)
+    m = re.search(r"^ip=(\d+\.\d+\.\d+)\.", r.stdout.decode("ascii", "replace"), re.M)
+    return m.group(1) + ".x" if m else "unknown"
 
 def fail_reason(r, body, status):
     """One short line saying why a response was not a product page.
@@ -202,7 +222,7 @@ def get_products(url, who, what):
     """(products, ok) from any Shopify products.json URL. ok=False is a failed
     request, not an empty page; the reason is left in FETCH_ERR[who]."""
     if LIMIT["stopped"]:
-        FETCH_ERR[who] = "not tried: Shopify is rate-limiting this run"
+        FETCH_ERR[who] = f"not tried: {LIMIT['stopped']}"
         return [], False
     failures, tries = 0, 6
     while True:
@@ -236,15 +256,18 @@ def get_products(url, who, what):
         if "bot challenge" in why or status == "430":
             return [], False
         if status == "429":
-            wait = int(retry_after) if retry_after.isdigit() else 60
-            if wait > MAX_WAIT or LIMIT["waits"] >= (MAX_WAITS if LIMIT["loaded"] else 1):
-                LIMIT["stopped"] = True
+            asked = int(retry_after) if retry_after.isdigit() else 60
+            wait = next_wait(asked)
+            if wait is None:
+                LIMIT["stopped"] = "Shopify is rate-limiting this run"
                 # Shopify staff ask for these ids when looking into a 429.
-                FETCH_ERR[who] += (f" after {LIMIT['waits']} wait(s), retry-after {wait}s, "
+                FETCH_ERR[who] += (f" after {LIMIT['waits']} wait(s), retry-after {asked}s, "
                                    f"x-request-id {req_id or '?'}, cf-ray {ray or '?'}")
                 return [], False
             LIMIT["waits"] += 1
-            print(f"  waiting {wait}s as Shopify asks", file=sys.stderr)
+            LIMIT["waited"] += wait
+            print(f"  waiting {wait}s (Shopify asks {asked}s), wait {LIMIT['waits']}",
+                  file=sys.stderr, flush=True)
             time.sleep(wait)
             continue
         failures += 1
@@ -367,7 +390,10 @@ def scrape():
                     n += 1
             time.sleep(1.5)                          # iheart 429s without this
         print(f"  {site:14} {n:6}{'  INCOMPLETE' if failed else ''}", file=sys.stderr)
-        if failed: bad.append(site)
+        if failed:
+            bad.append(site)
+            if PATIENT and not LIMIT["stopped"]:    # the run is lost: do not wait on
+                LIMIT["stopped"] = f"{site} already failed"
     return cur, names, bad
 
 # ---------------------------------------------------------------- cross-retailer
@@ -637,10 +663,17 @@ def main():
         print(f"ABORT: {len(bad)} of {len(SITES)} catalogs incomplete: {why}; "
               f"state not updated", file=sys.stderr)
         with open(FAILLOG, "a") as f:
-            f.write(f"- **{ts}** — {len(bad)} of {len(SITES)} catalogs incomplete: {why}\n")
+            f.write(f"- **{ts}**{' (--wait)' if PATIENT else ''} — {len(bad)} of {len(SITES)} "
+                    f"catalogs incomplete: {why}; sent from {address_block()}\n")
         print(f"# Cigar price monitor — {ts}\n\n**Run aborted** — could not fully "
               f"fetch {len(bad)} of {len(SITES)}: {why}. State left untouched; next run will diff normally.")
         return 2
+    if PATIENT:
+        # Say how long the refusal lasted, so WAIT_PLAN can be tuned from evidence.
+        ts = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
+        with open(FAILLOG, "a") as f:
+            f.write(f"- **{ts}** (--wait) — recovered: all {len(SITES)} catalogs loaded "
+                    f"after waiting {LIMIT['waited'] // 60} min; sent from {address_block()}\n")
 
     # RIVALS stays Shopify-only: promos.py loads Tampa and Greenwich itself and
     # would double-count them. Write it before folding the snapshots in.
@@ -674,4 +707,7 @@ def main():
     return 0
 
 if __name__ == "__main__":
+    if sys.argv[1:] not in ([], ["--wait"]):
+        sys.exit("usage: monitor.py [--wait]")
+    PATIENT = sys.argv[1:] == ["--wait"]
     sys.exit(main())

@@ -75,7 +75,7 @@ the *other* retailer is expensive, not that this one is a steal.
 | `monitor.py` | the whole pipeline |
 | `snapshots/state.json.gz` | last run's prices, names stripped (~212 KB) |
 | `findings.md` | append-only log of every report |
-| `run_failures.md` | one line per aborted monitor run: which shops failed and why (created on the first abort) |
+| `run_failures.md` | one line per aborted monitor run (which shops failed and why) and per `--wait` run (how long it waited) |
 
 Only `state.json.gz` persists between runs; product names come from the live pull.
 
@@ -86,7 +86,8 @@ Only `state.json.gz` persists between runs; product names come from the live pul
   60%+ "discounts" in earlier manual passes.
 - `monitor.py` retries a failed page up to 6×, but treats a 429 as Shopify-wide: it waits as
   long as `Retry-After` asks (once if nothing has loaded yet, at most 4 times a run) and then
-  stops. See "Shopify rate limiting" in `RETAILERS.md`. It **aborts without touching state** if
+  stops. `python3 monitor.py --wait` is the patient second try: one request every 10 minutes for
+  about 40 minutes. See "Shopify rate limiting" in `RETAILERS.md`. It **aborts without touching state** if
   any catalog comes back incomplete; a truncated pull would otherwise read as thousands of
   delistings.
 - A 1.5 s pause between pages is required — at least one retailer rate-limits without it.
