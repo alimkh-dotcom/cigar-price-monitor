@@ -87,6 +87,28 @@ What Shopify says:
 - The official Global Catalog is not a substitute: its rules cap price caching at
   10 minutes and forbid automated data collection.
 
+## iheart's Herf deals and Stick or Switch (both first seen 2026-12-23)
+
+**Herf deals** (https://iheartcigars.com/apps/herf/deals) are group prices: a deal
+goes ahead only if enough people join before its deadline. You check out at $0 and
+are charged only if it fills; one per person per deal. `./promos.py herf` reads the
+page in one request. The prices are not in `products.json`, so nothing else here
+can see them.
+- **"Save $X off $Y" overstates it.** Y is the crossed-out price. The Rare Pink
+  sampler claimed $65 off $164 while iheart was selling it at $149, so really $50.
+  The script prints iheart's actual price when the monitor's pull is fresh.
+- **Price a sampler or tin against in-stock singles before calling it good.** On
+  2026-12-23 the Rare Pink sampler at $99 beat $132.45 for the same five singles;
+  the OpusX Robusto tin of 3 at $99 lost to three singles at $30.65 ($91.95).
+- Adding the item from its ordinary product page costs full price.
+- The email gave a 1 PM ET deadline and the page 12 PM. Go by the page.
+- Size matters more than price for whether it fills: the 30-person deal filled in
+  about an hour while the two 50-person ones had 4 and 6.
+
+**Stick or Switch** (`/pages/stick-or-switch`) shows one personal offer a day, both
+seen at 25% off a 5-pack. "Risk it" swaps it for a second and final offer. It is
+tied to the visitor, so it cannot be monitored - only judged from a screenshot.
+
 ## The traps that have produced bad findings
 
 - **Inflated base.** A percentage off `compare_at_price` is meaningless if

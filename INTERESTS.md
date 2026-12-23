@@ -149,6 +149,13 @@ Report ANY movement, at any price, even outside a promo.
   both undercut everyone — **a restock at either is the event to report**, along
   with any Black Panther outside cigarsdirect.
 
+- **Joined a Herf deal 2026-12-23:** iheart's Taste of Fuente Rare Pink sampler,
+  $99 for one each of Work of Art, Signature, Short Story, Happy Endings and Queen
+  of Hearts. It needs 50 people by **Sat 2026-12-26, 12 PM ET**; he is charged only
+  if it fills. Report its count every run until then, and how it ended. Until it is
+  settled, do not pitch another Rare Pink sampler. If it fills, Sophisticated Hooker
+  is the only one of the six he still needs; if not, go back to Tampa's Sampler IV.
+
 For an untried Rare Pink vitola he would rather buy **singles or a Weekly Burn
 tier than a 5-pack**, so flag single-stick availability when it exists.
 

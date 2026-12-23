@@ -1,0 +1,38 @@
+{
+ "45748065075377": {
+  "claimed": 145.0,
+  "crew": "cmxyxu9s70001jm3mvn5n171f",
+  "filled": false,
+  "first_seen": "2026-12-23T19:18+00:00",
+  "joined": 7,
+  "needed": 50,
+  "price": 99.0,
+  "title": "OpusX Robusto Tin",
+  "variant": "Box of 3",
+  "when": "2026-12-26T17:00:00.000Z"
+ },
+ "46054131859633": {
+  "claimed": 270.0,
+  "crew": null,
+  "filled": true,
+  "first_seen": "2026-12-23T19:18+00:00",
+  "joined": 30,
+  "needed": 30,
+  "price": 199.0,
+  "title": "Andalusian Bull",
+  "variant": "Box of 10",
+  "when": "2026-12-23T17:25:14.435Z"
+ },
+ "47640860000433": {
+  "claimed": 164.0,
+  "crew": "cmxyxvnku000njm3my4xtfze3",
+  "filled": false,
+  "first_seen": "2026-12-23T19:18+00:00",
+  "joined": 6,
+  "needed": 50,
+  "price": 99.0,
+  "title": "Taste of Fuente Rare Pink - Sampler (5 Cigars)",
+  "variant": "5 Pack",
+  "when": "2026-12-26T17:00:00.000Z"
+ }
+}

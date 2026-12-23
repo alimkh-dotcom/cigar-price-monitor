@@ -240,6 +240,13 @@ prices too (against the other shops plus iheart). A variant **in stock at $0.00*
 reported as a broken listing and never used as a price - on 2026-10-23 the Destino al
 Siglo de Familias box of 13 (normally $535) listed at $0 and accepted an order.
 
+## Herf deals — `promos.py herf`
+
+iheart's group-price deals, which go ahead only if enough people join by a deadline. One
+request to a page that `products.json` does not cover. Live deals print every run with
+their join count; a deal that fills or disappears is reported once. Memory is in
+`archive/herf.json`. See "Herf deals" in `RETAILERS.md`.
+
 ## Pricing errors — `promos.py errors`
 
 The detector that was missing. Every other part of this repo reports **change**, so an

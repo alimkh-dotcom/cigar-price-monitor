@@ -3,6 +3,7 @@
 
     ./promos.py burn        # 10% at 5 sticks, 20% at 10 sticks; picks the best 5 and 10
     ./promos.py madness     # on-site markdowns that revert within ~24h; picks the best 5 and 10
+    ./promos.py herf        # group-price deals: how many have joined, what filled, what is new
 
 Each run compares against three things and says which one carried the pick:
   1. the other retailers (eight Shopify sites, luxurycigarclub, Tampa Sweethearts, Tobacconist of Greenwich), per stick, in stock only
@@ -14,7 +15,8 @@ produced most of the bad findings during manual work, so singles only ever match
 singles, names are compared in full, and samplers, accessories and small formats
 are excluded outright.
 """
-import json, gzip, os, re, sys, time, datetime, subprocess
+import json, gzip, html, os, re, sys, time, datetime, subprocess
+from zoneinfo import ZoneInfo
 from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import monitor as M
@@ -625,8 +627,120 @@ def render_errors(date, hits, prem, archive):
         L += [f"- {t} (live {archive[t]['first_seen']} → {archive[t]['last_seen']})" for t in gone]
     return "\n".join(L), new, gone
 
+# ------------------------------------------------------------------ herf deals
+# iheart's group prices, launched 2026-12-23. A deal goes ahead only if enough
+# people join before its deadline; nobody is charged otherwise. The price is on
+# this one page and nowhere in products.json, so monitor.py cannot see it.
+HERF_URL   = "https://iheartcigars.com/apps/herf/deals"
+HERF_STATE = os.path.join(ARCHIVE, "herf.json")
+
+def herf_page():
+    """The page's HTML, in one request. A refusal is reported, never retried."""
+    r = subprocess.run(["curl", "-sSL", "-m", "60", "-A", M.UA, "-w", "\n%{http_code}", HERF_URL],
+                       capture_output=True)
+    body, _, code = r.stdout.rpartition(b"\n")
+    status = code.decode("ascii", "replace").strip() or "?"
+    text = body.decode("utf-8", "replace")
+    if r.returncode or status != "200" or 'class="herf-deals"' not in text:
+        why = (M.fail_reason(r, body, status) if r.returncode or status != "200" or
+               M.CHALLENGE.search(text) else "HTTP 200, but the page layout has changed")
+        raise SystemExit(f"ABORT: could not read the Herf deals page ({why})")
+    return text
+
+def herf_parse(text):
+    """{variant id: deal}. Raises rather than returning a card it half understood."""
+    deals = {}
+    for card in re.findall(r'<li class="herf-deal\b.*?</li>', text, re.S):
+        def grab(rx):
+            m = re.search(rx, card, re.S)
+            return html.unescape(m.group(1)).strip() if m else None
+        num   = lambda x: float(x.replace(",", "")) if x else None
+        link  = grab(r'class="herf-deal__link" href="([^"]+)"')
+        line  = re.sub(r"<[^>]+>", "", grab(r'class="herf-deal__line">(.*?)</span>') or "")
+        count = re.search(r"([\d,]+)(?: of ([\d,]+))? joined", line)
+        vid   = re.search(r"variant=(\d+)", link or "")
+        d = dict(title=grab(r'class="herf-deal__title">([^<]*)'),
+                 variant=grab(r'class="herf-deal__variant">([^<]*)') or "",
+                 price=num(grab(r'class="herf-deal__price">\s*\$([\d.,]+)')),
+                 claimed=num(grab(r'class="herf-deal__save">[^<]*off \$([\d.,]+)')),
+                 when=grab(r'<time datetime="([^"]+)"'),
+                 crew=grab(r'data-herf-join="([^"]+)"'),
+                 filled="herf-deal--filled" in card)
+        if not (vid and count and d["title"] and d["price"] and d["when"]):
+            raise SystemExit("ABORT: could not read a card on the Herf deals page - layout changed")
+        d["joined"] = int(count.group(1).replace(",", ""))
+        d["needed"] = int((count.group(2) or count.group(1)).replace(",", ""))
+        deals[vid.group(1)] = d
+    # "No cards" must mean no deals, not cards this no longer recognises.
+    if len(deals) != text.count('class="herf-deal__title"'):
+        raise SystemExit("ABORT: some cards on the Herf deals page were not recognised - layout changed")
+    return deals
+
+def herf_when(iso):
+    t = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
+    return t, t.astimezone(ZoneInfo("America/New_York")).strftime("%a %b %-d, %-I:%M %p ET")
+
+def herf_value(vid, d):
+    """What the price is worth: per stick, and iheart's real price for the same
+    listing. The page's "Save $X off $Y" uses the crossed-out price, which on
+    2026-12-23 read $164 for a sampler iheart was selling at $149."""
+    q = M.qty(d["variant"])
+    out = [f"{money(d['price'])}" + (f" ({money(d['price'] / q)}/stick)" if q else "")]
+    src = fresh_cache()
+    if src:
+        real = json.load(gzip.open(src, "rt"))["cur"].get(f"iheart:{vid}")
+        if real:
+            out.append(f"iheart's normal price {money(real[0])}, so really "
+                       f"{money(real[0] - d['price'])} off")
+    return "; ".join(out)
+
+def herf_report(deals, seen, now):
+    """(text, new state). Live deals print every run; anything else prints once."""
+    live, news, state = [], [], {}
+    for vid, d in deals.items():
+        old = seen.get(vid)
+        if old and d["crew"] and old.get("crew") and d["crew"] != old["crew"]:
+            old = None                            # same cigar, a new round
+        when, shown = herf_when(d["when"])
+        name = f"{d['title']} [{d['variant']}]"
+        star = " ★" if INTEREST.search(d["title"]) else ""
+        state[vid] = dict(d, crew=d["crew"] or (old or {}).get("crew"),
+                          first_seen=(old or {}).get("first_seen", now.isoformat(timespec="minutes")))
+        if d["filled"]:
+            if not old or not old["filled"]:
+                news.append(f"- **FILLED**{star} — {name} at {money(d['price'])}, "
+                            f"{d['joined']} joined, {shown}")
+            continue
+        hours = (when - now).total_seconds() / 3600
+        moved = f", +{d['joined'] - old['joined']} since the last check" if old else ""
+        live.append(f"- {'**NEW** ' if not old else ''}{name}{star} — **{d['joined']} of "
+                    f"{d['needed']} joined**{moved}; ends {shown} ({max(hours, 0):.0f}h left). "
+                    f"{herf_value(vid, d)}")
+    for vid, old in seen.items():
+        if vid not in deals and not old["filled"]:
+            news.append(f"- **GONE, not shown as filled** — {old['title']} [{old['variant']}], "
+                        f"{old['joined']} of {old['needed']} at the last check, deadline "
+                        f"{herf_when(old['when'])[1]}. It probably did not go ahead")
+    # Always the Herf page: the ordinary product page sells at full price.
+    L = [f"# Herf deals — {now:%Y-%m-%d %H:%M} UTC", f"join only from {HERF_URL}"]
+    if news: L += ["\n## Finished since the last check"] + news
+    L += [f"\n## Live ({len(live)})"] + live if live else ["\nNo live Herf deals."]
+    return "\n".join(L), state
+
+def herf():
+    deals = herf_parse(herf_page())
+    seen = json.load(open(HERF_STATE)) if os.path.exists(HERF_STATE) else {}
+    text, state = herf_report(deals, seen, datetime.datetime.now(datetime.timezone.utc))
+    os.makedirs(ARCHIVE, exist_ok=True)
+    with open(HERF_STATE, "w") as f:
+        json.dump(state, f, indent=1, sort_keys=True)
+    print(text)
+    return 0
+
 # ------------------------------------------------------------------ main
 def main():
+    if sys.argv[1:] == ["herf"]:
+        return herf()
     if len(sys.argv) < 2 or sys.argv[1] not in PROMOS:
         print(__doc__); return 1
     promo = sys.argv[1]
