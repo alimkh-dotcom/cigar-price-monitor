@@ -6905,3 +6905,31 @@ previous run 2026-12-21T12:02:04+00:00 · 37,795 variants tracked
 
 ## New variants on existing products  (1)
 - `tobaccoreserve` Fuente Fuente Opus X Angel's Share PerfecXion X — Tin of 3 (Pre-Order) [Default Title] — $145.00
+
+
+---
+
+# Cigar price monitor — 2026-12-23T00:25:38+00:00
+previous run 2026-12-22T22:25:33+00:00 · 37,800 variants tracked
+
+## ⚑ Standing watch  (13)
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Double Robusto Single = $34.99/stick — $34.99
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X Fuente Fuente Single = $32.99/stick — $32.99
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X PerfecXion No. 2 Single = $39.99/stick — $39.99
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X PerfecXion No. 4 Single = $27.99/stick — $27.99
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X PerfecXion No. 77 Shark Single = $39.99/stick — $39.99
+- **OpusX** — NEW listing: `sunofagun` Arturo Fuente Opus X PerfecXion X Single = $39.99/stick — $39.99
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Petit Lancero Single = $31.99/stick — $31.99
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X ReXilient Churchill 7 x 48 — $64.99
+- **OpusX** — back IN STOCK: `sunofagun` Arturo Fuente Opus X Robusto Single = $34.99/stick — $34.99
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Piramide Box of 10 = $47.00/stick — $470.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Toro Box of 10 = $46.50/stick — $465.00
+- **OpusX** — NEW listing: `sunofagun` Fuente Fuente OpusX Society La Edición de la Sociedad Box of 20 = $87.50/stick — $1,750.00
+- **OpusX** — NEW listing: `sunofagun` Fuente Fuente OpusX Society La Edición de la Sociedad Single = $98.00/stick — $98.00
+
+## New products  (5)
+- `sunofagun` Fuente Fuente OpusX Society La Edición de la Sociedad [Box of 20] = $87.50/stick — $1,750.00
+- `sunofagun` Fuente Fuente OpusX Society La Edición de la Sociedad [Single] = $98.00/stick — $98.00
+- `sunofagun` Arturo Fuente Opus X PerfecXion No. 77 Shark [Single] = $39.99/stick — $39.99
+- `sunofagun` Arturo Fuente Opus X PerfecXion X [Single] = $39.99/stick — $39.99
+- `sunofagun` Arturo Fuente Opus X Fuente Fuente [Single] = $32.99/stick — $32.99
