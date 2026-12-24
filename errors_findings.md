@@ -1379,3 +1379,39 @@ rival prices are adjusted for each site's measured markup before comparing
 - Tatuaje Havana VI Angeles (live 2026-12-18 → 2026-12-21)
 - The Tabernacle Broadleaf Corona (live 2026-12-18 → 2026-12-21)
 - illusione OneOff Black Robusto (live 2026-12-18 → 2026-12-21)
+
+
+---
+
+# Pricing errors (iheart, greenwich) — 2026-12-24
+18 live · 0 new · 7 fixed since last run
+rival prices are adjusted for each site's measured markup before comparing
+
+## Still live (18)
+- **likely error** — Oliva Serie G Double Robusto [Box of 25] **$4.41/stick**, **57% under** the cheapest in stock among the retailers we track ($10.34 at cigarsdirect) · live since 2026-12-07
+- **likely error** — Tatuaje Havana VI Verocu Red No.5 [Single] **$4.75/stick**, **59% under** the cheapest in stock among the retailers we track ($11.50 at jackschwartz) · live since 2026-12-17
+- **likely error** — Lost & Found 22 Minutes to Midnight Criollo Classico Corona Extra [Box 20] **$8.00/stick**, **51% under** the cheapest in stock among the retailers we track ($16.20 at cigarsdirect) · live since 2026-12-08
+- **likely error** — Lost & Found 22 Minutes to Midnight Connecticut Radiante Robusto [Single] **$10.50/stick**, **50% under** the cheapest in stock among the retailers we track ($21.00 at cigarsdirect) · live since 2026-11-19
+- **likely error** — Long Live The King My Style Is Jalapeno [Box of 24] **$6.46/stick**, **50% under** the cheapest in stock among the retailers we track ($12.80 at cigarsdirect) · live since 2026-12-08
+- **likely error** — The King Is Dead Toro [Box 24] **$6.77/stick**, **49% under** the cheapest in stock among the retailers we track ($13.23 at cigarsdirect) · live since 2026-12-08
+- **likely error** — AJ Fernandez New World Dorado Figurado [Single] **$6.70/stick**, **44% under** the cheapest in stock among the retailers we track ($12.05 at tccigar) · live since 2026-10-22
+- **likely error** ★ — greenwich · Davidoff Millennium Lancero [Single] **$29.00/stick**, **47% under** the cheapest in stock among the retailers we track ($55.00 at iheart) · live since 2026-10-23
+- **likely error** — AJ Fernandez Dias de Gloria Brazil Corona [Box of 20] **$7.00/stick**, **44% under** the cheapest in stock among the retailers we track ($12.60 at cigarsdirect) · live since 2026-12-08
+- **likely error** — AJ Fernandez Dias de Gloria Brazil Figurado [Box of 20] **$7.75/stick**, **44% under** the cheapest in stock among the retailers we track ($13.95 at cigarsdirect) · live since 2026-12-08
+- **likely error** — Oliva Master Blends 3 Torpedo [Box of 20] **$7.98/stick**, **41% under** the cheapest in stock among the retailers we track ($13.45 at sunofagun) · live since 2026-12-08
+- **likely error** — AJ Fernandez New World Decenio Gordo [Box of 20] **$8.25/stick**, **39% under** the cheapest in stock among the retailers we track ($13.50 at cigarsdirect) · live since 2026-12-08
+- unusually cheap — M81 Corona Doble [Box of 20] **$6.60/stick**, **33% under** the cheapest in stock among the retailers we track ($9.89 at sunofagun) · live since 2026-12-08
+- unusually cheap — The Oscar Habano Toro [Box of 11] **$9.11/stick**, **33% under** the cheapest in stock among the retailers we track ($13.68 at cigarsdirect) · live since 2026-12-08
+- unusually cheap — The Oscar Habano Sixty [Box of 11] **$9.89/stick**, **33% under** the cheapest in stock among the retailers we track ($14.83 at cigarsdirect) · live since 2026-12-08
+- unusually cheap — AJ Fernandez Dias de Gloria Brazil Robusto [Box of 20] **$7.25/stick**, **27% under** the cheapest in stock among the retailers we track ($9.90 at tccigar) · live since 2026-12-08
+- unusually cheap — Oliva Master Blends 3 Churchill [Box of 20] **$9.50/stick**, **26% under** the cheapest in stock among the retailers we track ($12.90 at sunofagun) · live since 2026-12-09
+- unusually cheap — Signature Maduro Belicoso [Box of 20] **$13.50/stick**, **25% under** the cheapest in stock among the retailers we track ($18.10 at sunofagun) · live since 2026-12-05
+
+## Fixed or gone (7)
+- Lampert 1593 Edicion Oscura Toro (live 2026-12-15 → 2026-12-24)
+- Lost & Found 22 Minutes to Midnight Habano de Oro Robusto (live 2026-12-07 → 2026-12-24)
+- Quorum Maduro Churchill (live 2026-12-10 → 2026-12-24)
+- Rocky Patel Hamlet 2020 Robusto (live 2026-12-09 → 2026-12-24)
+- Rocky Patel Tavicusa Robusto (live 2026-12-09 → 2026-12-24)
+- Rocky Patel Tavicusa Sixty (live 2026-12-09 → 2026-12-24)
+- Tatuaje Havana VI Hermoso (live 2026-12-17 → 2026-12-24)

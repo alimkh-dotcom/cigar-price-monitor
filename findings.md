@@ -6991,3 +6991,42 @@ previous run 2026-12-23T22:25:31+00:00 · 37,844 variants tracked
 
 ## New products  (1)
 - `tobaccoreserve` Fuente Fuente Opus X Oro Oscuro PerfecXion X — Tin of 3 [Default Title] — $125.00
+
+
+---
+
+# Cigar price monitor — 2026-12-24T12:25:36+00:00
+previous run 2026-12-24T00:25:32+00:00 · 37,855 variants tracked
+
+## ⚑ Standing watch  (9)
+- **OpusX** — NEW listing: `greenwich` Fuente Fuente Opus X 20th Anniversary Robusto Tin of 3 Tin of 3 = $75.00/stick — $225.00
+- **OpusX** — NEW listing: `greenwich` Fuente Fuente Opus X 25th Anniversary Green Perfecxion X Tin of 3 = $73.33/stick — $220.00
+- **OpusX** — NEW listing: `greenwich` Fuente Fuente Opus X 25th Anniversary Green Reserva d'Chateau Tin of 3 = $78.33/stick — $235.00
+- **OpusX** — NEW listing: `greenwich` Fuente Fuente Opus X 25th Anniversary Green Robusto Tin of 3 = $70.00/stick — $210.00
+- **OpusX** — NEW listing: `greenwich` Fuente Fuente Opus X Holiday Collection Box of 15 = $50.00/stick — $750.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X The Lost City Double Robusto Tubo Box of 8 = $48.75/stick — $390.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X The Lost City Carlito's A / Box of 10 = $79.99/stick — $799.90
+- **OpusX Heaven & Earth** — NEW listing: `greenwich` Fuente Fuente Opus X 20th Anniversary Heaven and Earth Box of 20 = $80.00/stick — $1,600.00
+- **OpusX Heaven & Earth** — back IN STOCK: `greenwich` Fuente Fuente Opus X Heaven and Earth Opus XI Box of 11 = $72.27/stick — $795.00
+
+## New products  (14)
+- `greenwich` Arturo Fuente Don Carlos 90 Años Historia de Dos Capas (Box of 45) [Box of 45] = $45.00/stick — $2,025.00
+- `greenwich` Fuente Fuente Opus X 20th Anniversary Heaven and Earth [Box of 20] = $80.00/stick — $1,600.00
+- `greenwich` Arturo Fuente Don Carlos Sangre de Toro Robusto [Box of 20] = $50.00/stick — $1,000.00
+- `greenwich` Fuente Fuente Opus X Holiday Collection [Box of 15] = $50.00/stick — $750.00
+- `greenwich` Fuente Fuente Opus X ReXilient [5-Pack] = $100.00/stick — $500.00 _(out of stock)_
+- `greenwich` Fuente Fuente Opus X Toymaker Vintage El Gran Opus 2020 [Box of 5] = $90.00/stick — $450.00 _(out of stock)_
+- `greenwich` Fuente Fuente Opus X Toymaker Vintage Forbidden X Gran Robusto 2021 [Box of 5] = $80.00/stick — $400.00 _(out of stock)_
+- `greenwich` Fuente Fuente Opus X Toymaker Vintage Keeper of the Flame 2020 [Box of 5] = $80.00/stick — $400.00 _(out of stock)_
+- `greenwich` Fuente Fuente Opus X Toymaker Vintage Tauros the Bull [Box of 5] = $80.00/stick — $400.00 _(out of stock)_
+- `greenwich` Fuente Fuente Opus X Toymaker Vintage Forbidden X Belicoso [Box of 5] = $60.00/stick — $300.00 _(out of stock)_
+- `greenwich` Fuente Fuente Opus X 25th Anniversary Green Reserva d'Chateau [Tin of 3] = $78.33/stick — $235.00
+- `greenwich` Fuente Fuente Opus X 20th Anniversary Robusto Tin of 3 [Tin of 3] = $75.00/stick — $225.00
+- `greenwich` Fuente Fuente Opus X 25th Anniversary Green Perfecxion X [Tin of 3] = $73.33/stick — $220.00
+- `greenwich` Fuente Fuente Opus X 25th Anniversary Green Robusto [Tin of 3] = $70.00/stick — $210.00
+
+## Newly inflated variants  (4)
+- `tobaccoreserve` Fuente Fuente Opus X The Lost City [Carlito's A / Box of 10] = $79.99/stick — $595.94 → $799.90; now $79.99/stick vs $35.70 for its sibling
+- `iheart` AJ Fernandez New World Dorado Figurado [Box of 10] = $13.40/stick — $107.20 → $134.00; now $13.40/stick vs $6.70 for its sibling
+- `iheart` El Mago Triunfante [Box of 10] = $19.80/stick — $162.36 → $198.00; now $19.80/stick vs $16.50 for its sibling
+- `iheart` Macanudo Inspirado Toro (Green) [Box of 25] = $9.79/stick — $200.70 → $244.75; now $9.79/stick vs $7.85 for its sibling
