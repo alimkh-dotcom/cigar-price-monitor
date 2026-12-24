@@ -98,8 +98,13 @@ ignore this section.
 - `/collections/sale-eligible-items` appears to be the list it covers (1,388 products
   on 2026-12-24). Tins of 3 are inconsistent: the OpusX Robusto tin is not on it.
 - It makes iheart cheapest on **singles**, which its sales rarely touch. Judge a 5-pack
-  against past sales first: the Belicoso XXX 5-pack was $108.00 on Black Friday
-  against $112.50 now, and the Añejo 46 5-pack was $53.90 on 12-21 against $57.75.
+  against past sales first: the Belicoso XXX 5-pack was $108.00 on
+  12-18 to 12-21 against $112.50 now, and the Añejo 46 5-pack was $53.90 on 12-21
+  against $57.75.
+- **It covers none of the 55 samplers, so most now lose to their own cigars bought
+  as singles with the code** (Fuente Unicorns $187.00 against $142.50). Still
+  ahead on 12-24: Davidoff Discovery $87.00 (singles $92.70), Fuente Fan Favourites
+  $125.00 ($128.55), Taste of Meerapfel $185.00 ($229.50).
 
 ## iheart's Herf deals and Stick or Switch (both first seen 2026-12-23)
 
