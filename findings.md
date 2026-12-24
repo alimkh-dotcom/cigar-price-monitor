@@ -6979,3 +6979,15 @@ previous run 2026-12-23T00:25:38+00:00 · 37,843 variants tracked
 - `iheart` LE 2007 - Discontinued [Single] = $50.00/stick — $50.00
 - `sunofagun` La Flor Dominicana Ligero Cabinet L-400 Oscuro [5-Pack] = $9.99/stick — $49.95
 - _…14 more_
+
+
+---
+
+# Cigar price monitor — 2026-12-24T00:25:32+00:00
+previous run 2026-12-23T22:25:31+00:00 · 37,844 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X Oro Oscuro PerfecXion X — Tin of 3 Default Title — $125.00
+
+## New products  (1)
+- `tobaccoreserve` Fuente Fuente Opus X Oro Oscuro PerfecXion X — Tin of 3 [Default Title] — $125.00
