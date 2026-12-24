@@ -7030,3 +7030,18 @@ previous run 2026-12-24T00:25:32+00:00 · 37,855 variants tracked
 - `iheart` AJ Fernandez New World Dorado Figurado [Box of 10] = $13.40/stick — $107.20 → $134.00; now $13.40/stick vs $6.70 for its sibling
 - `iheart` El Mago Triunfante [Box of 10] = $19.80/stick — $162.36 → $198.00; now $19.80/stick vs $16.50 for its sibling
 - `iheart` Macanudo Inspirado Toro (Green) [Box of 25] = $9.79/stick — $200.70 → $244.75; now $9.79/stick vs $7.85 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-24T22:25:45+00:00
+previous run 2026-12-24T12:25:36+00:00 · 37,860 variants tracked
+
+## New products  (7)
+- `tccigar` Arturo Fuente Opus X Belicoso XXX [Box of 42] = $28.70/stick — $1,205.40 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X Perfecxion No. 2 [Box of 29] = $40.48/stick — $1,174.00 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X Fuente Fuente [Box of 32] = $30.35/stick — $971.20 _(out of stock)_
+- `mrbundles` Christmas Eve Bundle [Default Title] — $150.00
+- `tccigar` Arturo Fuente Opus X Perfecxion No. 2 [Single Cigar] = $40.45/stick — $40.45 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X Fuente Fuente [Single Cigar] = $30.35/stick — $30.35 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X Belicoso XXX [Single Cigar] = $28.70/stick — $28.70 _(out of stock)_
