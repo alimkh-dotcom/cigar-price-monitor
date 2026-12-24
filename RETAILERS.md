@@ -334,6 +334,11 @@ site-wide sale is 33% too high, and a comparison run straight off the snapshot
 will wrongly hand the win to another shop. Apply the multiplier yourself before
 ranking, and say which prices are shelf and which are after-code.
 
+**tccigar's 15% customer discount excludes Padrón.** Confirmed by Ali at checkout
+2026-12-24. Quote Padrón there at full price, and do not assume the discount covers
+OpusX or Destino al Siglo until a cart shows it. Free shipping starts at $76,
+otherwise $7.76.
+
 **tobaccoreserve stacks nothing.** `BLACKFRIDAY26` is 20% but excludes Opus;
 Opus takes `OPUS10` at 10%. Apply the better single code per line, never both.
 Whether `BLACKFRIDAY26` covers God of Fire KKP is unconfirmed - do not quote a
