@@ -7063,3 +7063,31 @@ previous run 2026-12-25T00:25:40+00:00 · 37,860 variants tracked
 ## ⚑ Standing watch  (2)
 - **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Lancero Default Title — $85.00
 - **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X Opus22 Box of 22 = $81.59/stick — $1,795.00
+
+
+---
+
+# Cigar price monitor — 2026-12-25T22:25:43+00:00
+previous run 2026-12-25T12:25:32+00:00 · 37,873 variants tracked
+
+## ⚑ Standing watch  (4)
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Vintage Lancero Pack Default Title — $425.00
+- **OpusX Heaven & Earth** — GONE from the catalogue (was $395.00): `tampa` FFOX Opus5 Red Set 
+- **OpusX Heaven & Earth** — GONE from the catalogue (was $395.00): `tampa` FFOX Opus6 Black Set 
+- **OpusX Heaven & Earth** — NEW listing: `cigargod` OPUSX CARLITO’S X RARE PURPLE PROMETHEUS RETRO BLACK EDITION Default Title — $150.00
+
+## New products  (14)
+- `tampa` FFOX Opus8 Macassar Set [] — $595.00
+- `tampa` God of Fire - Never Back Down- Gran Toro 56 [] — $559.50
+- `tampa` God of Fire - Never Back Down- Piramide 58 [] — $559.50
+- `tampa` God of Fire - Never Back Down-Toro Extra 54 [] — $559.50
+- `tobaccoreserve` Opus X Vintage Lancero Pack [Default Title] — $425.00
+- `tampa` FFOX Lost City Toro [Box of 10] = $41.85/stick — $418.50
+- `cigargod` Prometheus 35th Anniversary God of Fire Magma TR5 GREEN [Default Title] — $225.00
+- `cigargod` Prometheus 35th Anniversary God of Fire Magma TR5 RED [Default Title] — $225.00
+- `tampa` FFOX Lost City Toro [Pack of 5] = $44.18/stick — $220.88
+- `tampa` Don Carlos Edicion de Aniversario 5 Cigar Assortment Box [] — $208.95
+- `cigargod` OPUSX CARLITO’S X RARE PURPLE PROMETHEUS RETRO BLACK EDITION [Default Title] — $150.00
+- `tampa` Arturo Fuente Don Carlos "Eye of the Shark & Bull" Sampler [] — $140.00
+- `tampa` AF Don Carlos Sampler [] — $66.95
+- `tampa` FFOX Lost City Toro [Single] = $46.50/stick — $46.50
