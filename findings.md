@@ -7053,3 +7053,13 @@ previous run 2026-12-24T12:25:36+00:00 · 37,860 variants tracked
 previous run 2026-12-24T22:25:45+00:00 · 37,860 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-25T12:25:32+00:00
+previous run 2026-12-25T00:25:40+00:00 · 37,860 variants tracked
+
+## ⚑ Standing watch  (2)
+- **OpusX** — back IN STOCK: `tobaccoreserve` Fuente Fuente Opus X Lancero Default Title — $85.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X Opus22 Box of 22 = $81.59/stick — $1,795.00
