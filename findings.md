@@ -7045,3 +7045,11 @@ previous run 2026-12-24T12:25:36+00:00 · 37,860 variants tracked
 - `tccigar` Arturo Fuente Opus X Perfecxion No. 2 [Single Cigar] = $40.45/stick — $40.45 _(out of stock)_
 - `tccigar` Arturo Fuente Opus X Fuente Fuente [Single Cigar] = $30.35/stick — $30.35 _(out of stock)_
 - `tccigar` Arturo Fuente Opus X Belicoso XXX [Single Cigar] = $28.70/stick — $28.70 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-12-25T00:25:40+00:00
+previous run 2026-12-24T22:25:45+00:00 · 37,860 variants tracked
+
+**No actionable changes.**
