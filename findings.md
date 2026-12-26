@@ -7108,3 +7108,16 @@ previous run 2026-12-26T00:25:38+00:00 · 37,874 variants tracked
 
 ## New products  (1)
 - `greenwich` Fuente Opus X The Toymaker's Christmas Day 12-Cigar Sampler [12-Cigar Sampler] = $76.25/stick — $915.00 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-12-26T22:25:39+00:00
+previous run 2026-12-26T12:25:38+00:00 · 37,875 variants tracked
+
+## ⚑ Standing watch  (2)
+- **OpusX** — NEW listing: `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Perfecto (Pre-Order) Default Title — $120.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Opus X Pussy Juice (Pre-Order) Default Title — $650.00
+
+## New products  (1)
+- `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Perfecto (Pre-Order) [Default Title] — $120.00
