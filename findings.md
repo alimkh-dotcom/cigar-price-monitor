@@ -7099,3 +7099,12 @@ previous run 2026-12-25T12:25:32+00:00 · 37,873 variants tracked
 previous run 2026-12-25T22:25:43+00:00 · 37,873 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-26T12:25:38+00:00
+previous run 2026-12-26T00:25:38+00:00 · 37,874 variants tracked
+
+## New products  (1)
+- `greenwich` Fuente Opus X The Toymaker's Christmas Day 12-Cigar Sampler [12-Cigar Sampler] = $76.25/stick — $915.00 _(out of stock)_
