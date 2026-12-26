@@ -7091,3 +7091,11 @@ previous run 2026-12-25T12:25:32+00:00 · 37,873 variants tracked
 - `tampa` Arturo Fuente Don Carlos "Eye of the Shark & Bull" Sampler [] — $140.00
 - `tampa` AF Don Carlos Sampler [] — $66.95
 - `tampa` FFOX Lost City Toro [Single] = $46.50/stick — $46.50
+
+
+---
+
+# Cigar price monitor — 2026-12-26T00:25:38+00:00
+previous run 2026-12-25T22:25:43+00:00 · 37,873 variants tracked
+
+**No actionable changes.**
