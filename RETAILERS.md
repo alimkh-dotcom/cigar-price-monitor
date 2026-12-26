@@ -108,6 +108,8 @@ ignore this section.
 
 ## iheart's Herf deals and Stick or Switch (both first seen 2026-12-23)
 
+**The Herf check is off since 2026-12-26** (see INTERESTS.md). Kept for reference.
+
 **Herf deals** (https://iheartcigars.com/apps/herf/deals) are group prices: a deal
 goes ahead only if enough people join before its deadline. You check out at $0 and
 are charged only if it fills; one per person per deal. `./promos.py herf` reads the

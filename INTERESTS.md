@@ -6,6 +6,12 @@ Routine prompt. Keep it current; date every claim.
 
 Last confirmed with Ali: **2026-11-17**.
 
+## Checks turned off
+
+**Herf deals: OFF since 2026-12-26, at Ali's request.** Skip Step 4c of the Routine
+prompt: do not run `./promos.py herf`, and do not report Herf deals. Write
+`herf off` in the plumbing line. Turn it back on only if Ali asks.
+
 ## Hard constraint: it must ship to New York
 
 **Ali is in NY. A retailer that will not ship there is worth nothing to him, at
@@ -149,12 +155,9 @@ Report ANY movement, at any price, even outside a promo.
   both undercut everyone — **a restock at either is the event to report**, along
   with any Black Panther outside cigarsdirect.
 
-- **Joined a Herf deal 2026-12-23:** iheart's Taste of Fuente Rare Pink sampler,
-  $99 for one each of Work of Art, Signature, Short Story, Happy Endings and Queen
-  of Hearts. It needs 50 people by **Sat 2026-12-26, 12 PM ET**; he is charged only
-  if it fills. Report its count every run until then, and how it ended. Until it is
-  settled, do not pitch another Rare Pink sampler. If it fills, Sophisticated Hooker
-  is the only one of the six he still needs; if not, go back to Tampa's Sampler IV.
+- **Herf deal closed 2026-12-26: it did not fill** (Ali confirmed). iheart's $99
+  Taste of Fuente Rare Pink sampler was last seen at 28 of 50. Stop reporting it.
+  Back to Tampa's Rare Pink Sampler IV ($150.00, all six) as the way to buy the line.
 
 For an untried Rare Pink vitola he would rather buy **singles or a Weekly Burn
 tier than a 5-pack**, so flag single-stick availability when it exists.
