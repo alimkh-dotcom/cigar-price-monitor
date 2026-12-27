@@ -7129,3 +7129,14 @@ previous run 2026-12-26T12:25:38+00:00 · 37,875 variants tracked
 previous run 2026-12-26T22:25:39+00:00 · 37,875 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-27T12:25:34+00:00
+previous run 2026-12-27T00:25:44+00:00 · 37,875 variants tracked
+
+## ⚑ Standing watch  (3)
+- **OpusX** — back IN STOCK: `tobaccoreserve` Opus X ReXilient Churchill Single cigar = $125.00/stick — $125.00
+- **OpusX** — back IN STOCK: `tobaccoreserve` Opus X ReXilient Toro Single cigar = $150.00/stick — $150.00
+- **OpusX** — price cut 6% from $240.00: `tobaccoreserve` Opus X Romeo Santos Collaboration Cigar Default Title — $225.00
