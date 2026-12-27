@@ -7121,3 +7121,11 @@ previous run 2026-12-26T12:25:38+00:00 · 37,875 variants tracked
 
 ## New products  (1)
 - `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Perfecto (Pre-Order) [Default Title] — $120.00
+
+
+---
+
+# Cigar price monitor — 2026-12-27T00:25:44+00:00
+previous run 2026-12-26T22:25:39+00:00 · 37,875 variants tracked
+
+**No actionable changes.**
