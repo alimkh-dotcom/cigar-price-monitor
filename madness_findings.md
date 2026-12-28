@@ -2270,3 +2270,35 @@ compared against 10 retailers and 36 previous Monday Madness runs
 | 3 | Anejo Reserva No. 60 [5 Pack] | $104.00 → **$67.60** | $13.52 | -35% on-site ($104.00 → $67.60, compare_at); -35% vs $20.67/stick at sunofagun (in stock); first time discounted |
 | 4 | OpusX 20th Anniversary Power of The Dream [5 Pack] | $350.00 → **$250.00** | $50.00 | -29% on-site ($350.00 → $250.00, compare_at); -34% vs $76.20/stick at greenwich (in stock); also discounted on 2026-12-08 at $51.10 |
 | 5 | Liga Privada No.9 Toro [Box of 24] | $438.00 → **$284.70** | $11.86 | -35% on-site ($438.00 → $284.70, compare_at); -28% vs $16.54/stick at sunofagun (in stock); also discounted on 2026-12-08 at $11.86 |
+
+
+---
+
+# Monday Madness — 2026-12-28
+76 variants marked down on-site · these revert within ~24h
+compared against 10 retailers and 36 previous Monday Madness runs
+
+## Top 10 picks · $3,550.23 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Alma Fuerte Robustus I [Box 10] | $214.00 → **$132.68** | $13.27 | -38% on-site ($214.00 → $132.68, compare_at); -29% vs $18.80/stick at jackschwartz (in stock); also discounted on 2026-11-03 at $19.26 |
+| 2 | Liga Privada T52 Corona Doble [Box of 24] | $486.00 → **$315.90** | $13.16 | -35% on-site ($486.00 → $315.90, compare_at); -23% vs $17.16/stick at sunofagun (in stock); also discounted on 2026-11-24 at $18.23 |
+| 3 | Anejo Reserva No. 60 [5 Pack] | $104.00 → **$67.60** | $13.52 | -35% on-site ($104.00 → $67.60, compare_at); -35% vs $20.67/stick at sunofagun (in stock); first time discounted |
+| 4 | OpusX 20th Anniversary Power of The Dream [5 Pack] | $350.00 → **$250.00** | $50.00 | -29% on-site ($350.00 → $250.00, compare_at); -34% vs $76.20/stick at greenwich (in stock); also discounted on 2026-12-08 at $51.10 |
+| 5 | Liga Privada No.9 Toro [Box of 24] | $438.00 → **$284.70** | $11.86 | -35% on-site ($438.00 → $284.70, compare_at); -28% vs $16.54/stick at sunofagun (in stock); also discounted on 2026-12-08 at $11.86 |
+| 6 | Colorado Claro Aniversario No. 3 [5 Pack] | $186.00 → **$120.90** | $24.18 | -35% on-site ($186.00 → $120.90, compare_at); -35% vs $37.20/stick at greenwich (in stock); also discounted on 2026-11-03 at $26.04 |
+| 7 | Alma Fuerte Nestor IV Toro [Box of 10] | $235.00 → **$145.70** | $14.57 | -38% on-site ($235.00 → $145.70, compare_at); -25% vs $19.39/stick at sunofagun (in stock); also discounted on 2026-12-08 at $14.10 |
+| 8 | OpusX Perfecxion No.5 [5 Pack] | $160.00 → **$112.00** | $22.40 | -30% on-site ($160.00 → $112.00, compare_at); -28% vs $30.95/stick at greenwich (in stock); first time discounted |
+| 9 | OpusX Perfecxion 888 [Box of 24] | $1,185.00 → **$888.75** | $37.03 | -25% on-site ($1,185.00 → $888.75, compare_at); -22% vs $47.50/stick at greenwich (in stock); also discounted on 2026-11-03 at $39.50 |
+| 10 | OpusX Double Corona [Box of 32] | $1,760.00 → **$1,232.00** | $38.50 | -30% on-site ($1,760.00 → $1,232.00, compare_at); -16% vs $45.97/stick at greenwich (in stock); also discounted on 2026-11-16 at $41.25 |
+
+## Top 5 picks · $1,050.88 if you took every one
+
+| # | cigar | was → now | per stick | why |
+|---|---|---|---|---|
+| 1 | Alma Fuerte Robustus I [Box 10] | $214.00 → **$132.68** | $13.27 | -38% on-site ($214.00 → $132.68, compare_at); -29% vs $18.80/stick at jackschwartz (in stock); also discounted on 2026-11-03 at $19.26 |
+| 2 | Liga Privada T52 Corona Doble [Box of 24] | $486.00 → **$315.90** | $13.16 | -35% on-site ($486.00 → $315.90, compare_at); -23% vs $17.16/stick at sunofagun (in stock); also discounted on 2026-11-24 at $18.23 |
+| 3 | Anejo Reserva No. 60 [5 Pack] | $104.00 → **$67.60** | $13.52 | -35% on-site ($104.00 → $67.60, compare_at); -35% vs $20.67/stick at sunofagun (in stock); first time discounted |
+| 4 | OpusX 20th Anniversary Power of The Dream [5 Pack] | $350.00 → **$250.00** | $50.00 | -29% on-site ($350.00 → $250.00, compare_at); -34% vs $76.20/stick at greenwich (in stock); also discounted on 2026-12-08 at $51.10 |
+| 5 | Liga Privada No.9 Toro [Box of 24] | $438.00 → **$284.70** | $11.86 | -35% on-site ($438.00 → $284.70, compare_at); -28% vs $16.54/stick at sunofagun (in stock); also discounted on 2026-12-08 at $11.86 |
