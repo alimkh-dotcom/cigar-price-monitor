@@ -7156,3 +7156,16 @@ previous run 2026-12-27T12:25:34+00:00 · 37,875 variants tracked
 previous run 2026-12-27T22:25:32+00:00 · 37,875 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-28T12:25:33+00:00
+previous run 2026-12-28T00:25:29+00:00 · 37,880 variants tracked
+
+## New products  (5)
+- `tccigar` Arturo Fuente Opus X Petit Lancero [Box of 32] = $31.30/stick — $1,001.60 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X ReXilient Churchill [Box of 20] = $45.00/stick — $900.00 _(out of stock)_
+- `greenwich` La Flor Dominicana Andalusian Bull Maduro 12-Cigar Sampler [12-Cigar Sampler] = $33.25/stick — $399.00
+- `tccigar` Arturo Fuente Opus X ReXilient Churchill [Single Cigar] = $45.00/stick — $45.00 _(out of stock)_
+- `tccigar` Arturo Fuente Opus X Petit Lancero [Single Cigar] = $31.30/stick — $31.30 _(out of stock)_
