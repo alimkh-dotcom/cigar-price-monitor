@@ -7254,3 +7254,11 @@ previous run 2026-12-28T12:25:33+00:00 · 37,889 variants tracked
 - **33% under** `iheart` OpusX 20th Anniversary Believe [5 Pack] = $49.28/stick vs $74.00/stick at `greenwich` (Fuente Fuente Opus X 20th Anniversary Believe)
 - **28% under** `iheart` Lampert Ocean Breeze Gordito [5 Pack] = $8.60/stick vs $12.00/stick at `mrbundles` (Lampert Cigars Ocean Breeze Gordito)
 - **28% under** `iheart` Liga Privada No.9 Toro [Box of 24] = $11.86/stick vs $16.54/stick at `sunofagun` (Liga Privada No. 9 Toro)
+
+
+---
+
+# Cigar price monitor — 2026-12-29T00:25:39+00:00
+previous run 2026-12-28T22:25:30+00:00 · 37,889 variants tracked
+
+**No actionable changes.**
