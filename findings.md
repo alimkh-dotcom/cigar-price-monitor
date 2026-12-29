@@ -7262,3 +7262,16 @@ previous run 2026-12-28T12:25:33+00:00 · 37,889 variants tracked
 previous run 2026-12-28T22:25:30+00:00 · 37,889 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-29T12:25:32+00:00
+previous run 2026-12-29T00:25:39+00:00 · 37,894 variants tracked
+
+## New products  (5)
+- `tobaccoreserve` El Septimo Mi Familia [Sherry — Lancero 7½ x 40] — $87.50
+- `tobaccoreserve` El Septimo Mi Familia [Daniel — Churchill 7 x 47] — $87.50
+- `tobaccoreserve` El Septimo Mi Familia [William — Toro 6 x 54] — $87.50
+- `tobaccoreserve` El Septimo Mi Familia [Alexandra — Grand Robusto 5 x 56] — $87.50
+- `tobaccoreserve` El Septimo Mi Familia [Andrew — Robusto 5 x 52] — $87.50
