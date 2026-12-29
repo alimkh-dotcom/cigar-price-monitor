@@ -7275,3 +7275,43 @@ previous run 2026-12-29T00:25:39+00:00 · 37,894 variants tracked
 - `tobaccoreserve` El Septimo Mi Familia [William — Toro 6 x 54] — $87.50
 - `tobaccoreserve` El Septimo Mi Familia [Alexandra — Grand Robusto 5 x 56] — $87.50
 - `tobaccoreserve` El Septimo Mi Familia [Andrew — Robusto 5 x 52] — $87.50
+
+
+---
+
+# Cigar price monitor — 2026-12-29T22:25:41+00:00
+previous run 2026-12-29T12:25:32+00:00 · 37,904 variants tracked
+
+## ⚑ Standing watch  (9)
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Gods Whisper Default Title — $3,500.00
+- **OpusX** — price cut 17% from $300.00: `tobaccoreserve` Opus X LBMF Toymaker Sampler of 3 Default Title — $250.00
+- **OpusX** — NEW listing: `greenwich` Opus Xodus 2027 Experience Event Sponsor Package — $35,000.00
+- **OpusX** — NEW listing: `greenwich` Opus Xodus 2027 Experience Single Head of Table Seat — $3,500.00
+- **OpusX** — NEW listing: `greenwich` Opus Xodus 2027 Experience Single Seat — $1,750.00
+- **OpusX** — NEW listing: `greenwich` Opus Xodus 2027 Experience Table of 10 Seats — $17,500.00
+- **OpusX** — NEW listing: `greenwich` Opus Xodus 2027 Experience Table of 12 Seats — $21,000.00
+- **OpusX** — NEW listing: `greenwich` Opus Xodus 2027 Experience Table of 15 Seats — $26,250.00
+- **OpusX** — NEW listing: `greenwich` Opus Xodus 2027 Experience Table of 8 Seats — $14,000.00
+
+## New products  (14)
+- `greenwich` Opus Xodus 2027 Experience [Event Sponsor Package] — $35,000.00
+- `greenwich` Opus Xodus 2027 Experience [Table of 15 Seats] — $26,250.00
+- `greenwich` Opus Xodus 2027 Experience [Table of 12 Seats] — $21,000.00
+- `greenwich` Opus Xodus 2027 Experience [Table of 10 Seats] — $17,500.00
+- `greenwich` Opus Xodus 2027 Experience [Table of 8 Seats] — $14,000.00
+- `tobaccoreserve` Opus X Gods Whisper [Default Title] — $3,500.00
+- `greenwich` Opus Xodus 2027 Experience [Single Head of Table Seat] — $3,500.00
+- `greenwich` Opus Xodus 2027 Experience [Single Seat] — $1,750.00
+- `sunofagun` Plasencia El Año de la Cabra (Year of the Goat) 2027 [Box of 10] = $56.99/stick — $569.90
+- `mrbundles` LAMPERT LAWYER TORO [BOX OF 10] = $35.00/stick — $350.00
+- `sunofagun` Plasencia El Año de la Cabra (Year of the Goat) 2027 [5 Cigars] = $57.99/stick — $289.95
+- `mrbundles` LAMPERT LAWYER TORO [5 PACK] = $35.00/stick — $175.00
+- `tobaccoreserve` Davidoff Grand Cru Diademas Finas Limited Edition [Single cigar] = $60.00/stick — $60.00
+- `sunofagun` Plasencia El Año de la Cabra (Year of the Goat) 2027 [Single] = $59.99/stick — $59.99
+
+## Newly inflated variants  (5)
+- `iheart` Alma Fuerte Sixto II Hexagono [5 Pack] = $26.20/stick — $81.22 → $131.00; now $26.20/stick vs $20.96 for its sibling
+- `iheart` Alma del Fuego Candente Robusto [5 Pack] = $17.50/stick — $54.25 → $87.50; now $17.50/stick vs $14.00 for its sibling
+- `iheart` Grand Cru Robusto [5 Pack] = $27.90/stick — $90.68 → $139.50; now $27.90/stick vs $22.32 for its sibling
+- `iheart` illusione Epernay Le Taureau [Box of 5] = $14.40/stick — $50.40 → $72.00; now $14.40/stick vs $11.81 for its sibling
+- `iheart` Singularé Seven Horns (LE 2019) - Discontinued [5 Pack] = $20.00/stick — $70.00 → $100.00; now $20.00/stick vs $16.40 for its sibling
