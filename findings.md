@@ -7315,3 +7315,12 @@ previous run 2026-12-29T12:25:32+00:00 · 37,904 variants tracked
 - `iheart` Grand Cru Robusto [5 Pack] = $27.90/stick — $90.68 → $139.50; now $27.90/stick vs $22.32 for its sibling
 - `iheart` illusione Epernay Le Taureau [Box of 5] = $14.40/stick — $50.40 → $72.00; now $14.40/stick vs $11.81 for its sibling
 - `iheart` Singularé Seven Horns (LE 2019) - Discontinued [5 Pack] = $20.00/stick — $70.00 → $100.00; now $20.00/stick vs $16.40 for its sibling
+
+
+---
+
+# Cigar price monitor — 2026-12-30T00:25:47+00:00
+previous run 2026-12-29T22:25:41+00:00 · 37,905 variants tracked
+
+## New products  (1)
+- `jackschwartz` Opus X 25th Anniversary GREEN Perfecto X Tin of 3 [Tin of 3] = $75.00/stick — $225.00 _(out of stock)_
