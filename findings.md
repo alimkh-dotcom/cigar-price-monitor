@@ -7324,3 +7324,11 @@ previous run 2026-12-29T22:25:41+00:00 · 37,905 variants tracked
 
 ## New products  (1)
 - `jackschwartz` Opus X 25th Anniversary GREEN Perfecto X Tin of 3 [Tin of 3] = $75.00/stick — $225.00 _(out of stock)_
+
+
+---
+
+# Cigar price monitor — 2026-12-30T12:25:35+00:00
+previous run 2026-12-30T00:25:47+00:00 · 37,905 variants tracked
+
+**No actionable changes.**
