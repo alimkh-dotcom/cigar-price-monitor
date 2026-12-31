@@ -7332,3 +7332,79 @@ previous run 2026-12-29T22:25:41+00:00 · 37,905 variants tracked
 previous run 2026-12-30T00:25:47+00:00 · 37,905 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2026-12-31T12:25:43+00:00
+previous run 2026-12-30T12:25:35+00:00 · 37,942 variants tracked
+
+## ⚑ Standing watch  (20)
+- **OpusX** — NEW listing: `jackschwartz` Arturo Fuente OpusX Baby Shark Single = $32.00/stick — $32.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X Perfecxion X 5-Pack Pack of 5 = $45.00/stick — $225.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X Perfecxion X Box of 32 = $38.00/stick — $1,216.00
+- **OpusX** — back IN STOCK: `greenwich` Fuente Fuente Opus X Perfecxion X Tin of 3 = $41.33/stick — $124.00
+- **OpusX** — back IN STOCK: `jackschwartz` Lost City OpusX Carlito's A Single = $120.00/stick — $120.00
+- **OpusX** — price cut 89% from $3,500.00: `tobaccoreserve` Opus X 911 God's Whisper Unreleased (Pre-Order) Default Title — $400.00
+- **OpusX** — NEW listing: `jackschwartz` OpusX 20th Anniversary BLUE Robusto Tin of 3 Tin of 3 = $71.67/stick — $215.00
+- **OpusX** — NEW listing: `jackschwartz` OpusX 20th Anniversary Believe Single = $48.50/stick — $48.50
+- **OpusX** — NEW listing: `jackschwartz` OpusX 25th Aniversario Tributo Single = $75.00/stick — $75.00
+- **OpusX** — back IN STOCK: `jackschwartz` OpusX PerfecXion No. 2 Box of 29 = $33.79/stick — $980.00
+- **OpusX** — NEW listing: `jackschwartz` OpusX Perfecxion #77 Shark Single = $34.00/stick — $34.00
+- **OpusX** — NEW listing: `jackschwartz` OpusX Robusto Single = $28.00/stick — $28.00
+- **OpusX Heaven & Earth** — back IN STOCK: `jackschwartz` OpusX 20th Anniversary Heaven and Earth Single = $53.50/stick — $53.50
+- **Rare Pink** — NEW listing: `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts Box of 20 = $25.00/stick — $500.00
+- **Rare Pink** — NEW listing: `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts Single = $25.00/stick — $25.00
+- **Rare Pink** — back IN STOCK: `jackschwartz` Arturo Fuente Rare Pink Short Story Box of 25 = $13.24/stick — $331.00
+- **Rare Pink** — back IN STOCK: `jackschwartz` Arturo Fuente Rare Pink Short Story Single = $13.25/stick — $13.25
+- **Rare Pink** — back IN STOCK: `jackschwartz` Arturo Fuente Rare Pink Signature Box of 5 = $17.80/stick — $89.00
+- **Rare Pink** — NEW listing: `jackschwartz` Arturo Fuente Rare Pink Sophisticated Hooker Single = $35.00/stick — $35.00
+- **Rare Pink** — NEW listing: `jackschwartz` Arturo Fuente Rare Pink Work of Art Box of 25 = $18.40/stick — $460.00
+
+## Price drops ≥20%  (1)
+- **89%** **BIG** `tobaccoreserve` Opus X 911 God's Whisper Unreleased (Pre-Order) [Default Title] — $3,500.00 → **$400.00**
+
+## New products  (35)
+- `cigarsdirect` Davidoff Oro Blanco Special Reserve 111 Years Toro [Box of 10] = $750.00/stick — $7,500.00 _(out of stock)_
+- `jackschwartz` Don Carlos 90th Dos Capas [Box of 90] = $21.94/stick — $1,975.00 _(out of stock)_
+- `jackschwartz` OpusX 25th Aniversario Tributo [Box of 25] = $75.00/stick — $1,875.00 _(out of stock)_
+- `jackschwartz` OpusX Perfecxion #77 Shark [Box of 36] = $33.75/stick — $1,215.00 _(out of stock)_
+- `jackschwartz` OpusX 20th Anniversary Believe [Box of 20] = $48.26/stick — $965.25 _(out of stock)_
+- `jackschwartz` Arturo Fuente OpusX Baby Shark [Box of 30] = $31.67/stick — $950.00 _(out of stock)_
+- `jackschwartz` OpusX Robusto [Box of 29] = $28.39/stick — $823.18 _(out of stock)_
+- `jackschwartz` Arturo Fuente Rare Pink Sophisticated Hooker [Box of 20] = $37.50/stick — $750.00 _(out of stock)_
+- `cigarsdirect` Davidoff Oro Blanco Special Reserve 111 Years Toro [1 Cigar] = $750.00/stick — $750.00 _(out of stock)_
+- `jackschwartz` Arturo Fuente Hemingway Maduro Between the Lines [Box of 25] = $24.70/stick — $617.50 _(out of stock)_
+- `jackschwartz` Arturo Fuente Don Carlos Personal Reserve Eye of the Shark [Box of 20] = $27.00/stick — $540.00 _(out of stock)_
+- `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts [Box of 20] = $25.00/stick — $500.00
+- `jackschwartz` Arturo Fuente Don Carlos Personal Reserve Robusto [Box of 20] = $23.75/stick — $475.00 _(out of stock)_
+- `jackschwartz` Arturo Fuente Rare Pink Work of Art [Box of 25] = $18.40/stick — $460.00
+- `jackschwartz` OpusX 20th Anniversary BLUE Robusto Tin of 3 [Tin of 3] = $71.67/stick — $215.00
+- `jackschwartz` Arturo Fuente Don Carlos Personal Reserve Eye of the Shark [Box of 5] = $27.00/stick — $135.00
+- `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts [Box of 5] = $25.00/stick — $125.00 _(out of stock)_
+- `jackschwartz` Arturo Fuente Don Carlos Personal Reserve Robusto [Box of 5] = $24.40/stick — $122.00 _(out of stock)_
+- `jackschwartz` Don Carlos 90th Dos Capas [5-pack] = $20.00/stick — $100.00
+- `jackschwartz` OpusX Robusto [Tin of 3] = $31.67/stick — $95.00 _(out of stock)_
+- `jackschwartz` Arturo Fuente Rare Pink Work of Art [Box of 5] = $18.40/stick — $92.00 _(out of stock)_
+- `jackschwartz` OpusX 25th Aniversario Tributo [Single] = $75.00/stick — $75.00
+- `jackschwartz` Opus X 25th Anniversary Green PerfecXion X [Default Title] — $75.00 _(out of stock)_
+- `jackschwartz` OpusX 20th Anniversary Believe [Single] = $48.50/stick — $48.50
+- `jackschwartz` Arturo Fuente Rare Pink Sophisticated Hooker [Single] = $35.00/stick — $35.00
+- `jackschwartz` OpusX Perfecxion #77 Shark [Single] = $34.00/stick — $34.00
+- `jackschwartz` Arturo Fuente OpusX Baby Shark [Single] = $32.00/stick — $32.00
+- `jackschwartz` OpusX Robusto [Single] = $28.00/stick — $28.00
+- `jackschwartz` Arturo Fuente Don Carlos Personal Reserve Eye of the Shark [Single] = $27.00/stick — $27.00
+- `jackschwartz` Arturo Fuente Hemingway Maduro Between the Lines [Single] = $26.00/stick — $26.00
+- _…5 more_
+
+## New variants on existing products  (4)
+- `greenwich` Eladio Diaz Rare Finds — Titans of Tobacco Collection [Bundle of 10] = $45.00/stick — $450.00
+- `greenwich` Montecristo White Court [Box of 15] = $14.93/stick — $224.00
+- `cigargod` Privada Cigar Club LCA+: Condensed Milk [Box of 20] = $10.50/stick — $209.99
+- `cigargod` Privada Cigar Club LCA: Thai Tea 2026 [Box of 20] = $10.50/stick — $209.99
+
+## Cheaper than the same cigar elsewhere  (4) — _unverified, check the vitola_
+- **57% under** `jackschwartz` Arturo Fuente Don Carlos Personal Reserve Robusto [Single] = $24.45/stick vs $57.50/stick at `cigarsdirect` (Arturo Fuente Don Carlos Personal Reserve Robusto)
+- **30% under** `jackschwartz` Arturo Fuente Rare Pink Work of Art [Box of 25] = $18.40/stick vs $26.40/stick at `greenwich` (Arturo Fuente Rare Pink Vintage 1960s Series Work of Art)
+- **30% under** `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts [Box of 20] = $25.00/stick vs $35.50/stick at `greenwich` (Arturo Fuente Rare Pink Vintage 1960s Series Queen of Hearts)
+- **26% under** `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts [Single] = $25.00/stick vs $33.95/stick at `tccigar` (Arturo Fuente Rare Pink Queen of Hearts)
