@@ -184,11 +184,12 @@ FETCH_ERR = {}      # domain -> why its last failed fetch failed, for the ABORT 
 # The "caller" is not us alone. Cloud sessions share one block of outgoing
 # addresses with every other Claude user, so the allowance can be spent before our
 # first request, and it comes back when they go quiet: the four refusals of
-# 2026-12-21/23 had each cleared by the next check, 12-44 minutes later. Hence
-# --wait: one request every 10 minutes, about 40 minutes in all. See "Shopify rate
+# 2026-12-21/23 had each cleared by the next check, 12-44 minutes later, but on
+# 12-31 a 41-minute wait gave up 9 minutes before a request got through. Hence
+# --wait: one request every 10 minutes, about 90 minutes in all. See "Shopify rate
 # limiting" in RETAILERS.md.
 PATIENT = False                             # set by --wait
-WAIT_PLAN = [60, 600, 600, 600, 600]        # seconds between tries under --wait
+WAIT_PLAN = [60] + [600] * 9                 # seconds between tries under --wait
 LIMIT = {"waits": 0, "waited": 0, "loaded": False, "stopped": ""}
 
 def next_wait(asked):

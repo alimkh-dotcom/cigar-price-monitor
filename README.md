@@ -87,7 +87,7 @@ Only `state.json.gz` persists between runs; product names come from the live pul
 - `monitor.py` retries a failed page up to 6×, but treats a 429 as Shopify-wide: it waits as
   long as `Retry-After` asks (once if nothing has loaded yet, at most 4 times a run) and then
   stops. `python3 monitor.py --wait` is the patient second try: one request every 10 minutes for
-  about 40 minutes. See "Shopify rate limiting" in `RETAILERS.md`. It **aborts without touching state** if
+  about 90 minutes. See "Shopify rate limiting" in `RETAILERS.md`. It **aborts without touching state** if
   any catalog comes back incomplete; a truncated pull would otherwise read as thousands of
   delistings.
 - A 1.5 s pause between pages is required — at least one retailer rate-limits without it.

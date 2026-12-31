@@ -57,12 +57,18 @@ had cleared by the next check:
 | 12-22 12:02 | 12:35 | 33 min |
 | 12-23 12:25 | 12:37 | 12 min |
 
+**It got worse on 12-30 and 12-31.** Both 22:25 runs and the 12-31 00:25 run were
+lost, `--wait` included. On 12-31 the wait gave up at 23:18 and a single request
+loaded at 23:27, so the wait was lengthened from 41 to 91 minutes that day. This
+makes lost runs rarer; it cannot rule them out while we share addresses. The cure
+is to run from Ali's own computer (his own connection) or to register, below.
+
 The gap is when we next looked, so the real refusal may be shorter. Start time is
 not the cause: moving from :00 to :25 on 12-22 gave two good runs, then a refusal.
 
 What to do with it:
 - `./monitor.py` gives up after one 60-second wait. **`python3 monitor.py --wait`**
-  is the second try: one request every 10 minutes, about 40 minutes in all. The
+  is the second try: one request every 10 minutes, about 90 minutes in all. The
   Routine prompt says when to use it. Once per run, never in a loop.
 - Every `--wait` run adds a line to `run_failures.md`: how long it waited, or that
   it was refused throughout. Tune `WAIT_PLAN` from those lines, not from guesses.
