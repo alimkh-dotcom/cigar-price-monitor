@@ -7408,3 +7408,39 @@ previous run 2026-12-30T12:25:35+00:00 · 37,942 variants tracked
 - **30% under** `jackschwartz` Arturo Fuente Rare Pink Work of Art [Box of 25] = $18.40/stick vs $26.40/stick at `greenwich` (Arturo Fuente Rare Pink Vintage 1960s Series Work of Art)
 - **30% under** `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts [Box of 20] = $25.00/stick vs $35.50/stick at `greenwich` (Arturo Fuente Rare Pink Vintage 1960s Series Queen of Hearts)
 - **26% under** `jackschwartz` Arturo Fuente Rare Pink Queen Of Hearts [Single] = $25.00/stick vs $33.95/stick at `tccigar` (Arturo Fuente Rare Pink Queen of Hearts)
+
+
+---
+
+# Cigar price monitor — 2026-12-31T23:31:20+00:00
+previous run 2026-12-31T12:25:43+00:00 · 37,957 variants tracked
+
+## ⚑ Standing watch  (7)
+- **OpusX** — GONE from the catalogue (was $120.00): `tobaccoreserve` Fuente Fuente Opus X 25th Anniversary Perfecto (Pre-Order) Default Title
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X 20th Anniversary Hublot Exclusive - Ultra Rare Default Title — $450.00
+- **OpusX** — NEW listing: `tobaccoreserve` Opus X Forbidden X Maduro Robusto 2002 Release Default Title — $450.00
+- **OpusX** — NEW listing: `jackschwartz` OpusX Oro Oscuro Double Robusto Single = $40.00/stick — $40.00
+- **OpusX** — NEW listing: `jackschwartz` OpusX Oro Oscuro Robusto Single = $31.00/stick — $31.00
+- **OpusX Heaven & Earth** — NEW listing: `jackschwartz` Angel's Share Double Corona Single = $38.50/stick — $38.50
+- **OpusX Heaven & Earth** — NEW listing: `jackschwartz` OpusX Angel's Share Robusto Single = $29.35/stick — $29.35
+
+## New products  (16)
+- `jackschwartz` OpusX Oro Oscuro Double Robusto [Box of 42] = $40.00/stick — $1,680.00 _(out of stock)_
+- `jackschwartz` Angel's Share Double Corona [Box of 32] = $38.50/stick — $1,232.00 _(out of stock)_
+- `jackschwartz` OpusX Oro Oscuro Robusto [Box of 29] = $30.86/stick — $895.00 _(out of stock)_
+- `jackschwartz` OpusX Angel's Share Robusto [Box of 29] = $29.31/stick — $850.00 _(out of stock)_
+- `tampa` Hemingway Untold Story Maduro [Box of 25] = $18.72/stick — $467.95
+- `tobaccoreserve` Opus X Forbidden X Maduro Robusto 2002 Release [Default Title] — $450.00
+- `tobaccoreserve` Opus X 20th Anniversary Hublot Exclusive - Ultra Rare [Default Title] — $450.00
+- `tampa` Hemingway Untold Story Maduro [Pack of 10] = $20.46/stick — $204.63
+- `tampa` FFOX 20th Anniversary Believe Dream Sampler III (Blue Ribbon) [] — $192.00
+- `iheart` Sampler of the Month [SOTM] — $125.00 _(out of stock)_
+- `tampa` Hemingway Untold Story Maduro [Pack of 5] = $21.54/stick — $107.70
+- `jackschwartz` OpusX Angel's Share Robusto [Tin of 3] = $29.67/stick — $89.00 _(out of stock)_
+- `jackschwartz` OpusX Oro Oscuro Double Robusto [Single] = $40.00/stick — $40.00
+- `jackschwartz` Angel's Share Double Corona [Single] = $38.50/stick — $38.50
+- `jackschwartz` OpusX Oro Oscuro Robusto [Single] = $31.00/stick — $31.00
+- `jackschwartz` OpusX Angel's Share Robusto [Single] = $29.35/stick — $29.35
+
+## Cheaper than the same cigar elsewhere  (1) — _unverified, check the vitola_
+- **35% under** `jackschwartz` OpusX Angel's Share Robusto [Single] = $29.35/stick vs $45.00/stick at `iheart` (OpusX Angel's Share Robusto)
