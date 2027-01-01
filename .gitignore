@@ -1,3 +1,4 @@
 __pycache__/
 *.pyc
 snapshots/rivals.json.gz
+snapshots/limit_test_pages.json.gz
