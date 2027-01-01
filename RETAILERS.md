@@ -63,6 +63,15 @@ loaded at 23:27, so the wait was lengthened from 41 to 91 minutes that day. This
 makes lost runs rarer; it cannot rule them out while we share addresses. The cure
 is to run from Ali's own computer (his own connection) or to register, below.
 
+**2027-01-01: the longer wait did not help, and the address is not the whole story.**
+Two scheduled runs (04:25, 12:25 UTC) were refused for 90 minutes each. Twice that
+morning (14:03, 14:15 UTC) a brand-new session was refused while an older session
+loaded normally, both from the same 160.79.106.x addresses. The cause is unknown.
+Since then the schedule posts every run into ONE reused chat ("Cigar price reports")
+instead of starting a new session each time. This is a trial: judge it from
+`run_failures.md` after a few days. If that chat is refused too, stop adjusting the
+schedule; what is left is another machine or Anthropic support.
+
 The gap is when we next looked, so the real refusal may be shorter. Start time is
 not the cause: moving from :00 to :25 on 12-22 gave two good runs, then a refusal.
 
