@@ -474,3 +474,42 @@ compared against 10 retailers, iheart's own formats, and 9 previous Weekly Burn 
 ## Priced at or above the market even after 20% (2) — skip
 - Tatuaje Havana VI Serie E — $8.80 vs $6.75 at cigarsdirect
 - La Imperiosa Dukes — $9.40 vs $8.23 at tobaccoreserve
+
+
+---
+
+# Weekly Burn — 2027-01-01
+111 in-stock singles · tiers: 5 sticks = 10% off, 10 sticks = 20% off
+compared against 10 retailers, iheart's own formats, and 10 previous Weekly Burn runs
+
+## Best 10 — the 20% tier · $295.16 (list $368.95)
+
+| # | cigar | list | @20% | why |
+|---|---|---|---|---|
+| 1 | OpusX 20th Anniversary Power of The Dream | $70.00 | **$56.00** | -27% vs $77.00 at greenwich (in stock); same list price in 2 previous runs |
+| 2 | AJ Fernandez New World Dorado Figurado | $6.70 | **$5.36** | -56% vs $12.05 at tccigar (in stock); same list price in 1 previous run |
+| 3 | Davidoff Year of the Snake (LE 2025) | $70.00 | **$56.00** | sole in-stock source; nearest listing $75.86 at cigarsdirect (out of stock); same list price in 3 previous runs |
+| 4 | Hemingway Classic Maduro | $13.50 | **$10.80** | -23% vs $13.99 at cigarsdirect (in stock); same list price in 3 previous runs |
+| 5 | OpusX Love Affair | $31.00 | **$24.80** | sole in-stock source; nearest listing $25.00 at jackschwartz (out of stock); same list price in 1 previous run |
+| 6 | VSG Belicoso No.1 | $16.00 | **$12.80** | -21% vs $16.25 at cigarsdirect (in stock); same list price in 1 previous run |
+| 7 | Winston Churchill Robusto | $24.10 | **$19.28** | -20% vs $24.10 at cigarsdirect (in stock); first appearance |
+| 8 | OpusX Super Belicoso | $39.65 | **$31.72** | sole in-stock source; nearest listing $26.75 at jackschwartz (out of stock); first appearance |
+| 9 | Davidoff Master Edition 2013 - "Club House" To | $80.00 | **$64.00** | no listing at all at the other retailers; same list price in 1 previous run |
+| 10 | Liga Privada 10 Aniversario Seleccion Mercado  | $18.00 | **$14.40** | no listing at all at the other retailers; first appearance; shorter than a toro |
+
+## Best 5 — the 10% tier · $172.08 (list $191.20)
+
+| # | cigar | list | @10% | why |
+|---|---|---|---|---|
+| 1 | OpusX 20th Anniversary Power of The Dream | $70.00 | **$63.00** | -27% vs $77.00 at greenwich (in stock); same list price in 2 previous runs |
+| 2 | AJ Fernandez New World Dorado Figurado | $6.70 | **$6.03** | -56% vs $12.05 at tccigar (in stock); same list price in 1 previous run |
+| 3 | Davidoff Year of the Snake (LE 2025) | $70.00 | **$63.00** | sole in-stock source; nearest listing $75.86 at cigarsdirect (out of stock); same list price in 3 previous runs |
+| 4 | Hemingway Classic Maduro | $13.50 | **$12.15** | -23% vs $13.99 at cigarsdirect (in stock); same list price in 3 previous runs |
+| 5 | OpusX Love Affair | $31.00 | **$27.90** | sole in-stock source; nearest listing $25.00 at jackschwartz (out of stock); same list price in 1 previous run |
+
+## Priced at or above the market even after 20% (5) — skip
+- Alma Fuerte Colorado Claro Robustus II — $18.40 vs $13.99 at sunofagun
+- Crowned Heads Moonflower Toro — $10.80 vs $9.45 at tobaccoreserve
+- OpusX 20th Anniversary Believe — $51.20 vs $48.50 at jackschwartz
+- Lampert 1675 Edicion Azul Robusto — $10.40 vs $10.15 at jackschwartz
+- Casa Cuba Doble Cinco — $12.34 vs $12.06 at greenwich
