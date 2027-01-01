@@ -7468,3 +7468,11 @@ previous run 2026-12-31T23:31:20+00:00 · 37,959 variants tracked
 - `sunofagun` Arturo Fuente Rosado Sungrown Magnum R 56 [Single] = $12.99/stick — $10.79 → $12.99; now $12.99/stick vs $10.51 for its sibling
 - `sunofagun` Undercrown El Tigre Dominicano Corona Viva [Single] = $12.99/stick — $10.79 → $12.99; now $12.99/stick vs $9.95 for its sibling
 - `sunofagun` Blackened S84 Robusto [Single] = $11.99/stick — $9.99 → $11.99; now $11.99/stick vs $9.79 for its sibling
+
+
+---
+
+# Cigar price monitor — 2027-01-01T16:48:02+00:00
+previous run 2027-01-01T14:02:56+00:00 · 37,959 variants tracked
+
+**No actionable changes.**
