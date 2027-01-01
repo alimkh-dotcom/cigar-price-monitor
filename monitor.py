@@ -174,6 +174,7 @@ def matchtokens(full):
 # Committed, unlike the terminal output: a scheduled run's session cannot be read
 # afterwards, so an abort that is only printed leaves nothing to diagnose from.
 FAILLOG = os.path.join(HERE, "run_failures.md")
+ADDRLOG = os.path.join(HERE, "run_addresses.log")
 FETCH_ERR = {}      # domain -> why its last failed fetch failed, for the ABORT line
 
 # Shopify limits automated clients per caller, ACROSS shops: on 2026-12-22 all
@@ -199,12 +200,32 @@ def next_wait(asked):
         return max(asked, WAIT_PLAN[n]) if n < len(WAIT_PLAN) and asked <= 900 else None
     return asked if n < (4 if LIMIT["loaded"] else 1) and asked <= 90 else None
 
-def address_block():
-    """The /24 we go out from, for the failure log: is it the shared block again?"""
-    r = subprocess.run(["curl", "-sS", "-m", "15", "-A", UA,
-                        "https://www.cloudflare.com/cdn-cgi/trace"], capture_output=True)
-    m = re.search(r"^ip=(\d+\.\d+\.\d+)\.", r.stdout.decode("ascii", "replace"), re.M)
-    return m.group(1) + ".x" if m else "unknown"
+def addresses(n=6):
+    """The outgoing addresses this machine is using, for the logs, e.g. "160.79.106.76,98".
+
+    Each connection can leave from a different one, so ask a few times. These are
+    Anthropic's shared addresses, not Ali's. On 2027-01-01 the chats that got through
+    and the ones refused showed different addresses; ADDRLOG is there to test that.
+    Never let this stop a run: any trouble just reads "unknown"."""
+    seen = set()
+    for _ in range(n):
+        r = subprocess.run(["curl", "-sS", "-m", "10", "-A", UA,
+                            "https://www.cloudflare.com/cdn-cgi/trace"], capture_output=True)
+        m = re.search(r"^ip=(\d+\.\d+\.\d+)\.(\d+)\s*$", r.stdout.decode("ascii", "replace"), re.M)
+        if m:
+            seen.add((m.group(1), int(m.group(2))))
+    nets = defaultdict(list)
+    for net, last in sorted(seen):
+        nets[net].append(str(last))
+    return " ".join(f"{net}.{','.join(v)}" for net, v in nets.items()) or "unknown"
+
+def log_addresses(ts, result, where):
+    """One line per run, good or refused, so the two can be compared."""
+    try:
+        with open(ADDRLOG, "a") as f:
+            f.write(f"{ts} {'wait ' if PATIENT else 'plain'} {result:7} {where}\n")
+    except OSError as e:
+        print(f"  address log not written: {e}", file=sys.stderr)
 
 def fail_reason(r, body, status):
     """One short line saying why a response was not a product page.
@@ -659,13 +680,15 @@ def report(cur, names, prev, prev_ts, ts, prev_names=None):
 def main():
     ts = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     cur, names, bad = scrape()
+    where = addresses()
+    log_addresses(ts, "REFUSED" if LIMIT["stopped"] else "failed" if bad else "ok", where)
     if bad:
         why = "; ".join(f"{s} ({FETCH_ERR.get(SITES[s], 'no reason recorded')})" for s in bad)
         print(f"ABORT: {len(bad)} of {len(SITES)} catalogs incomplete: {why}; "
               f"state not updated", file=sys.stderr)
         with open(FAILLOG, "a") as f:
             f.write(f"- **{ts}**{' (--wait)' if PATIENT else ''} — {len(bad)} of {len(SITES)} "
-                    f"catalogs incomplete: {why}; sent from {address_block()}\n")
+                    f"catalogs incomplete: {why}; sent from {where}\n")
         print(f"# Cigar price monitor — {ts}\n\n**Run aborted** — could not fully "
               f"fetch {len(bad)} of {len(SITES)}: {why}. State left untouched; next run will diff normally.")
         return 2
@@ -674,7 +697,7 @@ def main():
         ts = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
         with open(FAILLOG, "a") as f:
             f.write(f"- **{ts}** (--wait) — recovered: all {len(SITES)} catalogs loaded "
-                    f"after waiting {LIMIT['waited'] // 60} min; sent from {address_block()}\n")
+                    f"after waiting {LIMIT['waited'] // 60} min; sent from {where}\n")
 
     # RIVALS stays Shopify-only: promos.py loads Tampa and Greenwich itself and
     # would double-count them. Write it before folding the snapshots in.

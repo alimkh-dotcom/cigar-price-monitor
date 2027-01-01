@@ -75,6 +75,7 @@ the *other* retailer is expensive, not that this one is a steal.
 | `monitor.py` | the whole pipeline |
 | `snapshots/state.json.gz` | last run's prices, names stripped (~212 KB) |
 | `findings.md` | append-only log of every report |
+| `run_addresses.log` | one line per monitor run: ok or refused, and the cloud addresses it went out from |
 | `run_failures.md` | one line per aborted monitor run (which shops failed and why) and per `--wait` run (how long it waited) |
 
 Only `state.json.gz` persists between runs; product names come from the live pull.

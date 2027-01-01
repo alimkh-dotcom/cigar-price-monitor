@@ -66,7 +66,12 @@ is to run from Ali's own computer (his own connection) or to register, below.
 **2027-01-01: the longer wait did not help, and the address is not the whole story.**
 Two scheduled runs (04:25, 12:25 UTC) were refused for 90 minutes each. Twice that
 morning (14:03, 14:15 UTC) a brand-new session was refused while an older session
-loaded normally, both from the same 160.79.106.x addresses. The cause is unknown.
+loaded normally, with an identical request. The addresses seen did not overlap (through
+on .76 .98 .119 .120 .122, refused on .84 .91 .126), but that looks like chance: minutes
+later the same older session showed .81 .89 .92 .109 .111. Addresses change per connection
+across a wide range, which makes a fixed "bad address" unlikely. Cause still unknown.
+`run_addresses.log` records every run, ok or refused, to settle it. Never restart chats
+to hunt for one that works.
 Since then the schedule posts every run into ONE reused chat ("Cigar price reports")
 instead of starting a new session each time. This is a trial: judge it from
 `run_failures.md` after a few days. If that chat is refused too, stop adjusting the
