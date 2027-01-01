@@ -636,7 +636,7 @@ HERF_STATE = os.path.join(ARCHIVE, "herf.json")
 
 def herf_page():
     """The page's HTML, in one request. A refusal is reported, never retried."""
-    r = subprocess.run(["curl", "-sSL", "-m", "60", "-A", M.UA, "-w", "\n%{http_code}", HERF_URL],
+    r = subprocess.run([M.CURL, "-sSL", "-m", "60", "-A", M.UA, "-w", "\n%{http_code}", HERF_URL],
                        capture_output=True)
     body, _, code = r.stdout.rpartition(b"\n")
     status = code.decode("ascii", "replace").strip() or "?"

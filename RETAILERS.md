@@ -37,48 +37,37 @@ in-stock Black Pink at a sane price), so **if it ever ships to NY it is worth
 re-adding** — that is one line back into `sites.json`, since the `CIGAR_ONLY`
 whitelist and `variant_qty()` it needed are still in `monitor.py`, marked dormant.
 
-## Shopify rate limiting — why whole runs abort (updated 2026-12-23)
+## Shopify rate limiting — why whole runs aborted (cause found 2027-01-01)
 
 All eight tracked Shopify shops, and luxurycigarclub, sit behind **one** Shopify
 bot limit. When it is hit, every shop answers the first request with `HTTP 429:
 local_rate_limited` (or a bot-check page) and the run saves nothing.
 
-**Most likely cause: we share our outgoing addresses.** Cloud sessions go out
-through one block of Anthropic addresses (160.79.104.0/21), picked per connection,
-that every Claude customer shares. Other people's traffic can use up Shopify's
-allowance before our first request. Measured: the 2026-12-22 12:02 run was refused
-on every shop and every retry, so it is not one bad address; and all four refusals
-had cleared by the next check:
+**The cause was our copy of curl.** In December 2026 Claude's cloud machines began
+putting a modified curl first on the path: `/usr/local/bin/curl`, same version number,
+different TLS library. A server can tell them apart from the first message of the
+connection, whatever the user agent says. Shopify refuses that build nearly every time
+and answers Ubuntu's own `/usr/bin/curl` normally. Measured 2027-01-01 18:56-18:59 UTC
+on one new machine, same request and user agent, taking turns:
 
-| refused (UTC) | next check that loaded | gap |
+| | TLS library | iheart |
 |---|---|---|
-| 12-21 22:01 | 22:24 | 23 min |
-| 12-22 00:01 | 00:45 | 44 min |
-| 12-22 12:02 | 12:35 | 33 min |
-| 12-23 12:25 | 12:37 | 12 min |
+| `/usr/local/bin/curl` | OpenSSL 3.5.10 | 429, 429, 429 |
+| `/usr/bin/curl` | OpenSSL 3.0.13 | 200, 200, 200 |
 
-**It got worse on 12-30 and 12-31.** Both 22:25 runs and the 12-31 00:25 run were
-lost, `--wait` included. On 12-31 the wait gave up at 23:18 and a single request
-loaded at 23:27, so the wait was lengthened from 41 to 91 minutes that day. This
-makes lost runs rarer; it cannot rule them out while we share addresses. The cure
-is to run from Ali's own computer (his own connection) or to register, below.
-
-**2027-01-01: the longer wait did not help, and the address is not the whole story.**
-Two scheduled runs (04:25, 12:25 UTC) were refused for 90 minutes each. Twice that
-morning (14:03, 14:15 UTC) a brand-new session was refused while an older session
-loaded normally, with an identical request. The addresses seen did not overlap (through
-on .76 .98 .119 .120 .122, refused on .84 .91 .126), but that looks like chance: minutes
-later the same older session showed .81 .89 .92 .109 .111. Addresses change per connection
-across a wide range, which makes a fixed "bad address" unlikely. Cause still unknown.
-`run_addresses.log` records every run, ok or refused, to settle it. Never restart chats
-to hunt for one that works.
-Since then the schedule posts every run into ONE reused chat ("Cigar price reports")
-instead of starting a new session each time. This is a trial: judge it from
-`run_failures.md` after a few days. If that chat is refused too, stop adjusting the
-schedule; what is left is another machine or Anthropic support.
-
-The gap is when we next looked, so the real refusal may be shorter. Start time is
-not the cause: moving from :00 to :25 on 12-22 gave two good runs, then a refusal.
+- The old chat that kept getting through runs on an older machine image without the
+  modified copy. New chats get the new image. Checked in both, minutes apart: the stock
+  curl looks identical from either, and iheart answered it in both.
+- Likely reason: that build looks identical from every Claude cloud machine, so
+  Shopify counts them all as one caller. This part is inference.
+- **Fixed by calling `/usr/bin/curl` by full path** (`CURL` in `monitor.py`). Same user
+  agent, pacing and back-off as before, and a 429 to it still stops the run.
+- **Fetching a Shopify page by hand? Type `/usr/bin/curl`, never plain `curl`.**
+- If refusals return, first compare the TLS library in `run_addresses.log` with the
+  table above: the machine's own curl may have been replaced too.
+- Disproved, do not revisit: shared outgoing addresses (both copies use the same
+  ones), start time, longer waits, new chat against reused chat. The early "it cleared
+  by the next check" evidence misled us because those checks ran in the old chat.
 
 What to do with it:
 - `./monitor.py` gives up after one 60-second wait. **`python3 monitor.py --wait`**
@@ -101,8 +90,8 @@ What Shopify says:
 - **Staff, 2026-11-03:** registering only affects the limit. `products.json` is
   still under Shopify's API terms, and registration does not authorize product
   indexing. https://community.shopify.dev/t/39291
-- Being registered would have us judged as ourselves rather than by the shared
-  address, so it is the lasting fix. It needs Ali: a Shopify account, a public web
+- Being registered would have us judged as ourselves, so it is the fallback if the
+  stock curl is ever refused too. It needs Ali: a Shopify account, a public web
   address, and a straight answer from Shopify on those terms first.
 - The official Global Catalog is not a substitute: its rules cap price caching at
   10 minutes and forbid automated data collection.

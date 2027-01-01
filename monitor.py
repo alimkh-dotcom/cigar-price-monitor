@@ -23,6 +23,12 @@ GREENWICH = os.path.join(HERE, "snapshots", "greenwich.json.gz")
 # looks for, so claiming to be Chrome was both dishonest and the thing tripping
 # the check. Do NOT put anything identifying the user in here.
 UA = "cigar-price-monitor/1.0"
+# Use the machine's own curl, by full path. Since December 2026 Claude's cloud
+# containers put a modified build first on PATH (/usr/local/bin/curl, same version
+# but a different TLS library). Shopify answers that one "429 local_rate_limited"
+# nearly every time and the stock one normally, from the same machine, address
+# block and minute. See "Shopify rate limiting" in RETAILERS.md.
+CURL = "/usr/bin/curl" if os.access("/usr/bin/curl", os.X_OK) else "curl"
 # Text that means we were served a challenge page instead of data. Detected so it
 # reports as a challenge rather than an opaque parse failure - and so nobody is
 # tempted to answer it. If this fires, the shop is refusing automated access and
@@ -182,12 +188,9 @@ FETCH_ERR = {}      # domain -> why its last failed fetch failed, for the ABORT 
 # 429 from one shop is an answer for every shop. Wait, and if we are still refused
 # stop the whole run - the old loop tried each remaining shop six times.
 #
-# The "caller" is not us alone. Cloud sessions share one block of outgoing
-# addresses with every other Claude user, so the allowance can be spent before our
-# first request, and it comes back when they go quiet: the four refusals of
-# 2026-12-21/23 had each cleared by the next check, 12-44 minutes later, but on
-# 12-31 a 41-minute wait gave up 9 minutes before a request got through. Hence
-# --wait: one request every 10 minutes, about 90 minutes in all. See "Shopify rate
+# The refusals of 2026-12-21 to 2027-01-01 came from the modified curl described at
+# CURL above, not from the shared addresses first suspected. --wait stays for a real
+# limit: one request every 10 minutes, about 90 minutes in all. See "Shopify rate
 # limiting" in RETAILERS.md.
 PATIENT = False                             # set by --wait
 WAIT_PLAN = [60] + [600] * 9                 # seconds between tries under --wait
@@ -204,12 +207,12 @@ def addresses(n=6):
     """The outgoing addresses this machine is using, for the logs, e.g. "160.79.106.76,98".
 
     Each connection can leave from a different one, so ask a few times. These are
-    Anthropic's shared addresses, not Ali's. On 2027-01-01 the chats that got through
-    and the ones refused showed different addresses; ADDRLOG is there to test that.
+    Anthropic's shared addresses, not Ali's. They did not decide who was refused on
+    2027-01-01 (curl_build() did) but stay in the log to compare runs by.
     Never let this stop a run: any trouble just reads "unknown"."""
     seen = set()
     for _ in range(n):
-        r = subprocess.run(["curl", "-sS", "-m", "10", "-A", UA,
+        r = subprocess.run([CURL, "-sS", "-m", "10", "-A", UA,
                             "https://www.cloudflare.com/cdn-cgi/trace"], capture_output=True)
         m = re.search(r"^ip=(\d+\.\d+\.\d+)\.(\d+)\s*$", r.stdout.decode("ascii", "replace"), re.M)
         if m:
@@ -218,6 +221,13 @@ def addresses(n=6):
     for net, last in sorted(seen):
         nets[net].append(str(last))
     return " ".join(f"{net}.{','.join(v)}" for net, v in nets.items()) or "unknown"
+
+def curl_build():
+    """The TLS library behind CURL, for the logs, e.g. "OpenSSL/3.0.13". If refusals
+    return, look here first: the machine's stock curl may have been replaced too."""
+    out = subprocess.run([CURL, "--version"], capture_output=True).stdout
+    m = re.search(r"\b\w*SSL/\S+|GnuTLS/\S+", out.decode("ascii", "replace"))
+    return m.group(0) if m else "unknown TLS library"
 
 def log_addresses(ts, result, where):
     """One line per run, good or refused, so the two can be compared."""
@@ -248,7 +258,7 @@ def get_products(url, who, what):
         return [], False
     failures, tries = 0, 6
     while True:
-        r = subprocess.run(["curl", "-sS", "-m", "90", "-A", UA, "-w",
+        r = subprocess.run([CURL, "-sS", "-m", "90", "-A", UA, "-w",
                             "\n%{http_code}|%header{retry-after}|%header{x-request-id}|%header{cf-ray}",
                             url], capture_output=True)
         body, _, meta = r.stdout.rpartition(b"\n")
@@ -680,7 +690,7 @@ def report(cur, names, prev, prev_ts, ts, prev_names=None):
 def main():
     ts = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     cur, names, bad = scrape()
-    where = addresses()
+    where = f"{addresses()} using {curl_build()}"
     log_addresses(ts, "REFUSED" if LIMIT["stopped"] else "failed" if bad else "ok", where)
     if bad:
         why = "; ".join(f"{s} ({FETCH_ERR.get(SITES[s], 'no reason recorded')})" for s in bad)
