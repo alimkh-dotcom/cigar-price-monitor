@@ -7444,3 +7444,27 @@ previous run 2026-12-31T12:25:43+00:00 · 37,957 variants tracked
 
 ## Cheaper than the same cigar elsewhere  (1) — _unverified, check the vitola_
 - **35% under** `jackschwartz` OpusX Angel's Share Robusto [Single] = $29.35/stick vs $45.00/stick at `iheart` (OpusX Angel's Share Robusto)
+
+
+---
+
+# Cigar price monitor — 2027-01-01T14:02:56+00:00
+previous run 2026-12-31T23:31:20+00:00 · 37,959 variants tracked
+
+## ⚑ Standing watch  (2)
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Rare Pink Vintage 1960s Series Sophisticated Hooker Box of 20 = $50.00/stick — $1,000.00
+- **Rare Pink** — back IN STOCK: `greenwich` Arturo Fuente Rare Pink Vintage 1960s Series Sophisticated Hooker Single = $50.00/stick — $50.00
+
+## New products  (2)
+- `tobaccoreserve` Liga Privada H99 Toro Oscuro [Single cigar] = $20.00/stick — $20.00
+- `tobaccoreserve` Liga Privada No. 9 Toro Oscuro [Single cigar] = $20.00/stick — $20.00
+
+## Newly inflated variants  (8)
+- `sunofagun` Undercrown Shade Robusto [Single] = $10.99/stick — $8.99 → $10.99; now $10.99/stick vs $8.37 for its sibling
+- `sunofagun` Arturo Fuente Rosado Sungrown Magnum R 44 [Single] = $11.99/stick — $9.89 → $11.99; now $11.99/stick vs $9.11 for its sibling
+- `sunofagun` AJ Fernandez New World Connecticut Toro [Single] = $10.99/stick — $9.09 → $10.99; now $10.99/stick vs $9.19 for its sibling
+- `sunofagun` Oliva Serie G Aged Cameroon Robusto [Single] = $9.99/stick — $8.29 → $9.99; now $9.99/stick vs $7.55 for its sibling
+- `sunofagun` Arturo Fuente Rosado Sungrown Magnum R 58 [Single] = $12.99/stick — $10.79 → $12.99; now $12.99/stick vs $10.51 for its sibling
+- `sunofagun` Arturo Fuente Rosado Sungrown Magnum R 56 [Single] = $12.99/stick — $10.79 → $12.99; now $12.99/stick vs $10.51 for its sibling
+- `sunofagun` Undercrown El Tigre Dominicano Corona Viva [Single] = $12.99/stick — $10.79 → $12.99; now $12.99/stick vs $9.95 for its sibling
+- `sunofagun` Blackened S84 Robusto [Single] = $11.99/stick — $9.99 → $11.99; now $11.99/stick vs $9.79 for its sibling
