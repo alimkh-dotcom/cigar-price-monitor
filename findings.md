@@ -7484,3 +7484,18 @@ previous run 2027-01-01T14:02:56+00:00 · 37,959 variants tracked
 previous run 2027-01-01T16:48:02+00:00 · 37,959 variants tracked
 
 **No actionable changes.**
+
+
+---
+
+# Cigar price monitor — 2027-01-02T04:25:53+00:00
+previous run 2027-01-01T19:11:41+00:00 · 37,960 variants tracked
+
+## ⚑ Standing watch  (1)
+- **OpusX** — price cut 24% from $720.00: `tobaccoreserve` Arturo Fuente Opus X Summer of Love Sampler (10 Cigars) Box of 10 = $55.00/stick — $550.00
+
+## Price drops ≥20%  (1)
+- **24%** `tobaccoreserve` Arturo Fuente Opus X Summer of Love Sampler (10 Cigars) [Box of 10] = $55.00/stick — $720.00 → **$550.00**
+
+## New products  (1)
+- `tobaccoreserve` Casa Fuente Double Robusto [Default Title] — $36.00
